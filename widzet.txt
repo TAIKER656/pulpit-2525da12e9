@@ -4,8 +4,8 @@
 //   duży       -> C "Tablica"
 //   blokada: okrągły -> pierścień kanału (parametr: PF / SZ / LCB / TTD, domyślnie PF)
 //   blokada: prostokątny -> suma 14 dni + hity
-const URL_STATS = "https://pulpit-2525da12e9.vercel.app/stats.json";
-const URL_PANEL = "https://pulpit-2525da12e9.vercel.app/";
+const URL_STATS = "https://taiker656.github.io/pulpit-2525da12e9/stats.json";
+const URL_PANEL = "https://taiker656.github.io/pulpit-2525da12e9/";
 const K = ["PF", "SZ", "LCB", "TTD"];
 const KOL = { PF: "#ffffff", SZ: "#7fd4ff", LCB: "#3b8dff", TTD: "#4cf2ff" };
 const BG = new Color("#03070d"), HUD = new Color("#7fd4ff"), MUTE = new Color("#8aa0b4"), INK = new Color("#f2fbff"), WARN = "#ffb347";
