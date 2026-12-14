@@ -1,5 +1,5 @@
 {
- "aktualizacja": "2026-12-14 05:57",
+ "aktualizacja": "2026-12-14 05:58",
  "okno_dni": 14,
  "fb_zrodlo": "reczne 12.12 13:10 (Business Suite)",
  "kanaly": {
@@ -186,7 +186,7 @@
    "wysw": 0,
    "zapis": 18,
    "udost": 0,
-   "sr_s": null
+   "sr_s": 19
   },
   {
    "kanal": "PF",
@@ -218,7 +218,7 @@
    "wysw": 0,
    "zapis": 2,
    "udost": 2,
-   "sr_s": 17
+   "sr_s": null
   },
   {
    "kanal": "PF",
@@ -257,7 +257,7 @@
    "platforma": "YT",
    "data": "2026-12-03",
    "tytul": "Ta rura omija Rosję i niesie ok. 40% polskiego gazu. Jak działa Balti…",
-   "wysw": 31210,
+   "wysw": 31204,
    "kom": 30,
    "link": "https://youtu.be/7bnX13oTV7A"
   },
@@ -434,11 +434,11 @@
    "platforma": "YT",
    "czas": "2026-12-04T19:25:21Z",
    "autor": "M.",
-   "tekst": "Chamskie kłamstwa , nikt nie wstrzymywał  dostaw gazu , rządzący Polską sami zrezygnowali z dostaw z Rosji .Ich szalona polityka doprowadza społeczeństwo do bi…",
+   "tekst": "",
    "film": "Ta rura omija Rosję i niesie ok. 40% polskiego ga…",
    "odp": false,
    "link": "https://www.youtube.com/watch?v=7bnX13oTV7A&lc=UgydrOqk9pM0rTgkuot4AaABAg",
-   "stan": "czeka"
+   "stan": "hejt"
   },
   {
    "kanal": "TTD",
@@ -456,11 +456,11 @@
    "platforma": "YT",
    "czas": "2026-12-04T15:51:32Z",
    "autor": "L.",
-   "tekst": "grajcie z Rosją jak do tej pory a wkrótce z rury wypłynie słona woda! dupolizcy jankesów!!!!!",
+   "tekst": "",
    "film": "Ta rura omija Rosję i niesie ok. 40% polskiego ga…",
    "odp": false,
    "link": "https://www.youtube.com/watch?v=7bnX13oTV7A&lc=UgyuzA2w1zDJ8YQQEVR4AaABAg",
-   "stan": "czeka"
+   "stan": "hejt"
   },
   {
    "kanal": "TTD",
