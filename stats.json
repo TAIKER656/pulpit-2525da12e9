@@ -1,5 +1,5 @@
 {
- "aktualizacja": "2026-12-14 15:12",
+ "aktualizacja": "2026-12-14 18:10",
  "okno_dni": 14,
  "fb_zrodlo": "reczne 12.12 13:10 (Business Suite)",
  "kanaly": {
@@ -18,7 +18,7 @@
     "subs": 35
    },
    "ig": {
-    "obserw": 384
+    "obserw": 386
    }
   },
   "LCB": {
@@ -39,6 +39,27 @@
  },
  "rolki": [
   {
+   "kanal": "LCB",
+   "platforma": "IG",
+   "data": "2026-12-14",
+   "tytul": "Co gdyby Polska dziś wyszła z Unii? Sprawdziłem, ile kosztowałoby to…",
+   "kom": 1,
+   "link": "https://www.instagram.com/reel/Dg71VMoCL5i/",
+   "wysw": 61,
+   "zapis": 0,
+   "udost": 0,
+   "sr_s": 16
+  },
+  {
+   "kanal": "LCB",
+   "platforma": "YT",
+   "data": "2026-12-14",
+   "tytul": "Co gdyby Polska wyszła z Unii? Sprawdziłem Twój portfel #shorts",
+   "wysw": 6,
+   "kom": 1,
+   "link": "https://youtu.be/21nD8m-3KHc"
+  },
+  {
    "kanal": "PF",
    "platforma": "FB",
    "data": "2026-12-11",
@@ -57,7 +78,7 @@
    "tytul": "„Siema mordzia, strzelimy po browarku?” Tak to się często zaczyna 👇",
    "kom": 3,
    "link": "https://www.instagram.com/reel/Dg0G9ozFhGb/",
-   "wysw": 2532,
+   "wysw": 2541,
    "zapis": 5,
    "udost": 85,
    "sr_s": 18
@@ -67,7 +88,7 @@
    "platforma": "YT",
    "data": "2026-12-11",
    "tytul": "„Strzelimy po browarku?” Tak to się zaczyna #shorts",
-   "wysw": 1176,
+   "wysw": 1175,
    "kom": 2,
    "link": "https://youtu.be/1IbTrGRs18Y"
   },
@@ -123,9 +144,9 @@
    "tytul": "Paliłeś zioło w liceum? Twoje dziecko może trafić na coś dużo mocniej…",
    "kom": 14,
    "link": "https://www.instagram.com/reel/DgsYiq1iTYR/",
-   "wysw": 5261,
+   "wysw": 5271,
    "zapis": 18,
-   "udost": 141,
+   "udost": 142,
    "sr_s": 19
   },
   {
@@ -257,7 +278,7 @@
    "platforma": "YT",
    "data": "2026-12-03",
    "tytul": "Ta rura omija Rosję i niesie ok. 40% polskiego gazu. Jak działa Balti…",
-   "wysw": 31244,
+   "wysw": 31246,
    "kom": 30,
    "link": "https://youtu.be/7bnX13oTV7A"
   },
@@ -307,7 +328,7 @@
    "tytul": "Mefedron po trzech miesiącach. Część 2 👇",
    "kom": 1,
    "link": "https://www.instagram.com/reel/DgaXD1EFHZi/",
-   "wysw": 2241,
+   "wysw": 2259,
    "zapis": 4,
    "udost": 50,
    "sr_s": 25
@@ -317,7 +338,7 @@
    "platforma": "YT",
    "data": "2026-12-01",
    "tytul": "Mefedron po 3 miesiącach: co dzieje się z ciałem i mózgiem? Cz. 2 #sh…",
-   "wysw": 239,
+   "wysw": 240,
    "kom": 1,
    "link": "https://youtu.be/L-71NiboY-E"
   },
