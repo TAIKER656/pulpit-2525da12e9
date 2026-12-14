@@ -1,5 +1,5 @@
 {
- "aktualizacja": "2026-12-14 05:50",
+ "aktualizacja": "2026-12-14 05:57",
  "okno_dni": 14,
  "fb_zrodlo": "reczne 12.12 13:10 (Business Suite)",
  "kanaly": {
@@ -79,7 +79,7 @@
    "link": "https://www.instagram.com/reel/Dg0G9ozFhGb/",
    "wysw": 0,
    "zapis": 5,
-   "udost": 0,
+   "udost": 85,
    "sr_s": null
   },
   {
@@ -218,7 +218,7 @@
    "wysw": 0,
    "zapis": 2,
    "udost": 2,
-   "sr_s": null
+   "sr_s": 17
   },
   {
    "kanal": "PF",
@@ -257,7 +257,7 @@
    "platforma": "YT",
    "data": "2026-12-03",
    "tytul": "Ta rura omija Rosję i niesie ok. 40% polskiego gazu. Jak działa Balti…",
-   "wysw": 31204,
+   "wysw": 31210,
    "kom": 30,
    "link": "https://youtu.be/7bnX13oTV7A"
   },
@@ -302,18 +302,6 @@
   },
   {
    "kanal": "SZ",
-   "platforma": "IG",
-   "data": "2026-12-01",
-   "tytul": "Mefedron po trzech miesiącach. Część 2 👇",
-   "kom": 1,
-   "link": "https://www.instagram.com/reel/DgaXD1EFHZi/",
-   "wysw": 2227,
-   "zapis": 4,
-   "udost": 0,
-   "sr_s": null
-  },
-  {
-   "kanal": "SZ",
    "platforma": "YT",
    "data": "2026-12-01",
    "tytul": "Mefedron po 3 miesiącach: co dzieje się z ciałem i mózgiem? Cz. 2 #sh…",
@@ -329,6 +317,18 @@
    "wysw": 45,
    "kom": 1,
    "link": "https://youtu.be/4D5I7GRGAOY"
+  },
+  {
+   "kanal": "SZ",
+   "platforma": "IG",
+   "data": "2026-12-01",
+   "tytul": "Mefedron po trzech miesiącach. Część 2 👇",
+   "kom": 1,
+   "link": "https://www.instagram.com/reel/DgaXD1EFHZi/",
+   "wysw": 0,
+   "zapis": 4,
+   "udost": 0,
+   "sr_s": null
   },
   {
    "kanal": "LCB",
@@ -371,6 +371,162 @@
    "zapis": 5,
    "udost": 0,
    "sr_s": null
+  }
+ ],
+ "komentarze": [
+  {
+   "kanal": "SZ",
+   "platforma": "YT",
+   "czas": "2026-12-12T12:55:44Z",
+   "autor": "Z.",
+   "tekst": "",
+   "film": "„Strzelimy po browarku?” Tak to się zaczyna #shor…",
+   "odp": false,
+   "link": "https://www.youtube.com/watch?v=1IbTrGRs18Y&lc=UgywNzBd8E_LNhTtPgx4AaABAg",
+   "stan": "hejt"
+  },
+  {
+   "kanal": "TTD",
+   "platforma": "YT",
+   "czas": "2026-12-09T14:41:15Z",
+   "autor": "H.",
+   "tekst": "",
+   "film": "Ta rura omija Rosję i niesie ok. 40% polskiego ga…",
+   "odp": false,
+   "link": "https://www.youtube.com/watch?v=7bnX13oTV7A&lc=UgwrT9d9S8fog3iEloh4AaABAg",
+   "stan": "hejt"
+  },
+  {
+   "kanal": "SZ",
+   "platforma": "YT",
+   "czas": "2026-12-09T07:55:43Z",
+   "autor": "Z.",
+   "tekst": "😂😂😂",
+   "film": "Marihuana mocniejsza, niż myślisz. Co dziś może t…",
+   "odp": false,
+   "link": "https://www.youtube.com/watch?v=KoDFVe8CV40&lc=UgzACd1fQh4PPbaVL0N4AaABAg",
+   "stan": "czeka"
+  },
+  {
+   "kanal": "TTD",
+   "platforma": "YT",
+   "czas": "2026-12-06T19:03:03Z",
+   "autor": "J.",
+   "tekst": "",
+   "film": "Ta rura omija Rosję i niesie ok. 40% polskiego ga…",
+   "odp": false,
+   "link": "https://www.youtube.com/watch?v=7bnX13oTV7A&lc=UgwPMiOJS7AZ9E_0CM54AaABAg",
+   "stan": "hejt"
+  },
+  {
+   "kanal": "PF",
+   "platforma": "YT",
+   "czas": "2026-12-04T19:44:15Z",
+   "autor": "D.",
+   "tekst": "4.000",
+   "film": "Ile zostaje z wypłaty w Norwegii po mieszkaniu? P…",
+   "odp": true,
+   "link": "https://www.youtube.com/watch?v=NUEwA0c5T68&lc=Ugw5Nc2DMX--9xbVxP54AaABAg",
+   "stan": "odp"
+  },
+  {
+   "kanal": "TTD",
+   "platforma": "YT",
+   "czas": "2026-12-04T19:25:21Z",
+   "autor": "M.",
+   "tekst": "Chamskie kłamstwa , nikt nie wstrzymywał  dostaw gazu , rządzący Polską sami zrezygnowali z dostaw z Rosji .Ich szalona polityka doprowadza społeczeństwo do bi…",
+   "film": "Ta rura omija Rosję i niesie ok. 40% polskiego ga…",
+   "odp": false,
+   "link": "https://www.youtube.com/watch?v=7bnX13oTV7A&lc=UgydrOqk9pM0rTgkuot4AaABAg",
+   "stan": "czeka"
+  },
+  {
+   "kanal": "TTD",
+   "platforma": "YT",
+   "czas": "2026-12-04T18:58:09Z",
+   "autor": "A.",
+   "tekst": "",
+   "film": "Ta rura omija Rosję i niesie ok. 40% polskiego ga…",
+   "odp": false,
+   "link": "https://www.youtube.com/watch?v=7bnX13oTV7A&lc=UgweoV7WDckCObq-3dZ4AaABAg",
+   "stan": "hejt"
+  },
+  {
+   "kanal": "TTD",
+   "platforma": "YT",
+   "czas": "2026-12-04T15:51:32Z",
+   "autor": "L.",
+   "tekst": "grajcie z Rosją jak do tej pory a wkrótce z rury wypłynie słona woda! dupolizcy jankesów!!!!!",
+   "film": "Ta rura omija Rosję i niesie ok. 40% polskiego ga…",
+   "odp": false,
+   "link": "https://www.youtube.com/watch?v=7bnX13oTV7A&lc=UgyuzA2w1zDJ8YQQEVR4AaABAg",
+   "stan": "czeka"
+  },
+  {
+   "kanal": "TTD",
+   "platforma": "YT",
+   "czas": "2026-12-04T11:08:30Z",
+   "autor": "A.",
+   "tekst": "Dlaczego kłamiesz że Rosja zakręciła gaz dla Polski .",
+   "film": "Ta rura omija Rosję i niesie ok. 40% polskiego ga…",
+   "odp": true,
+   "link": "https://www.youtube.com/watch?v=7bnX13oTV7A&lc=UgwYDXtfr7Bxpvo23wN4AaABAg",
+   "stan": "odp"
+  },
+  {
+   "kanal": "TTD",
+   "platforma": "YT",
+   "czas": "2026-12-04T11:02:02Z",
+   "autor": "W.",
+   "tekst": "",
+   "film": "Ta rura omija Rosję i niesie ok. 40% polskiego ga…",
+   "odp": false,
+   "link": "https://www.youtube.com/watch?v=7bnX13oTV7A&lc=Ugxyq58LLim4WuWLrpl4AaABAg",
+   "stan": "hejt"
+  },
+  {
+   "kanal": "TTD",
+   "platforma": "YT",
+   "czas": "2026-12-04T06:40:03Z",
+   "autor": "R.",
+   "tekst": "Wszystko fajnie, tylko czemu nadal płacimy tyle za gaz, że ogrzewanie wychodzi drożej jak węglem?",
+   "film": "Ta rura omija Rosję i niesie ok. 40% polskiego ga…",
+   "odp": true,
+   "link": "https://www.youtube.com/watch?v=7bnX13oTV7A&lc=Ugx3rmgKSTfuXNoiG_54AaABAg",
+   "stan": "odp"
+  },
+  {
+   "kanal": "TTD",
+   "platforma": "YT",
+   "czas": "2026-12-04T05:54:31Z",
+   "autor": "T.",
+   "tekst": "",
+   "film": "Ta rura omija Rosję i niesie ok. 40% polskiego ga…",
+   "odp": false,
+   "link": "https://www.youtube.com/watch?v=7bnX13oTV7A&lc=UgyV8NYgyfgXnRqsLQN4AaABAg",
+   "stan": "hejt"
+  },
+  {
+   "kanal": "TTD",
+   "platforma": "YT",
+   "czas": "2026-12-04T01:57:05Z",
+   "autor": "R.",
+   "tekst": "Tylko ile kosztuje",
+   "film": "Ta rura omija Rosję i niesie ok. 40% polskiego ga…",
+   "odp": false,
+   "link": "https://www.youtube.com/watch?v=7bnX13oTV7A&lc=UgxytmSjeXp3gD5oZeJ4AaABAg",
+   "stan": "czeka"
+  },
+  {
+   "kanal": "PF",
+   "platforma": "YT",
+   "czas": "2026-12-01T08:26:47Z",
+   "autor": "R.",
+   "tekst": "Goowno prawda 36% podatku policz qrva",
+   "film": "Minimalna stawka w Norwegii 2026: ile zostaje na…",
+   "odp": false,
+   "link": "https://www.youtube.com/watch?v=0_7iVQVnUV0&lc=Ugzz8XlSMK5Ebcfpkbl4AaABAg",
+   "stan": "czeka"
   }
  ],
  "bledy": []
