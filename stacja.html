@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Stacja · makieta</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Saira:wdth,wght@75..100,300..700&family=Share+Tech+Mono&display=swap">
+<style>
+:root{--bg:#01040a;--cy:64,170,255;--hud:#7fd4ff;--white:#f2fbff;--mute:#6f93b3;--g:#3dff8f;--warn:#ffb347;--red:#ff5a5a;
+  --f:"Saira",system-ui,sans-serif;--m:"Share Tech Mono",ui-monospace,monospace}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background:radial-gradient(900px 600px at 50% 40%,#0b1a2a,#04070c 70%);color:#e6f6ff;font-family:var(--f);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;padding:24px 12px}
+h1{font-stretch:75%;letter-spacing:.3em;font-weight:600;font-size:18px;margin:0;color:var(--hud);text-transform:uppercase}
+p.note{margin:0;color:var(--mute);font-size:13px;text-align:center;max-width:820px}
+/* device */
+.dev{position:relative;padding:22px 22px 30px;border-radius:18px;background:linear-gradient(160deg,#1a1f27,#07090d);box-shadow:0 30px 80px rgba(0,0,0,.7),inset 0 0 0 1px #2c333d;transform:perspective(1400px) rotateX(6deg);max-width:100%}
+.dev::after{content:"";position:absolute;left:50%;bottom:10px;width:60px;height:4px;margin-left:-30px;border-radius:3px;background:#2a313b}
+.scr{position:relative;width:800px;height:480px;overflow:hidden;border-radius:4px;background:radial-gradient(700px 420px at 50% 35%,#071c30,#020810 70%,#01040a);transform-origin:top left}
+@media (max-width:860px){.scr{width:800px;transform:scale(calc((100vw - 70px)/800))}.dev{width:calc(100vw - 24px);height:calc((100vw - 70px)*0.6 + 52px)}}
+.scan{position:absolute;inset:0;pointer-events:none;background:repeating-linear-gradient(0deg,rgba(var(--cy),.035) 0 1px,transparent 1px 3px);z-index:5}
+.grid{position:absolute;left:-30%;right:-30%;bottom:-20%;height:60%;transform:perspective(400px) rotateX(70deg);transform-origin:50% 100%;background-image:linear-gradient(rgba(var(--cy),.18) 1px,transparent 1px),linear-gradient(90deg,rgba(var(--cy),.18) 1px,transparent 1px);background-size:40px 40px;-webkit-mask-image:linear-gradient(to top,#000,transparent 80%);mask-image:linear-gradient(to top,#000,transparent 80%);animation:fl 5s linear infinite}
+@keyframes fl{to{background-position:0 40px,0 0}}
+/* status bar */
+.sb{position:absolute;top:0;left:0;right:0;height:34px;display:flex;align-items:center;justify-content:space-between;padding:0 16px;font-family:var(--m);font-size:12px;letter-spacing:.14em;color:var(--hud);z-index:4;border-bottom:1px solid rgba(var(--cy),.25)}
+.sb .l::before{content:"";display:inline-block;width:6px;height:6px;margin-right:8px;background:var(--g);box-shadow:0 0 8px var(--g);animation:bl 1.4s steps(2) infinite}
+@keyframes bl{50%{opacity:.2}}
+.glow{color:var(--white);text-shadow:-1px 0 rgba(var(--cy),.9),1.5px 0 rgba(61,255,143,.6),0 0 16px rgba(var(--cy),.45)}
+/* pages */
+.pg{position:absolute;inset:34px 0 56px 0;padding:14px 18px;opacity:0;transform:translateY(8px) scale(.985);transition:opacity .45s,transform .45s;pointer-events:none;z-index:3}
+.pg.on{opacity:1;transform:none;pointer-events:auto}
+.fr{position:relative;padding:12px 14px;clip-path:polygon(10px 0,100% 0,100% calc(100% - 10px),calc(100% - 10px) 100%,0 100%,0 10px);background:linear-gradient(180deg,rgba(8,30,58,.55),rgba(1,6,14,.75));}
+.fr::before{content:"";position:absolute;inset:0;clip-path:inherit;padding:1px;background:linear-gradient(135deg,rgba(120,205,255,.8),rgba(80,180,255,.25) 40%,rgba(80,180,255,.25) 70%,rgba(61,255,143,.7));-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;pointer-events:none}
+.lab{font-family:var(--m);font-size:10.5px;letter-spacing:.18em;color:var(--mute);text-transform:uppercase}
+.big{font-stretch:75%;font-weight:300;line-height:1}
+/* dock */
+.dock{position:absolute;left:0;right:0;bottom:0;height:56px;display:flex;justify-content:center;gap:6px;align-items:center;z-index:4;border-top:1px solid rgba(var(--cy),.25);background:rgba(1,6,14,.6)}
+.dock button{background:none;border:1px solid rgba(var(--cy),.3);color:var(--mute);font-family:var(--m);font-size:11px;letter-spacing:.14em;padding:8px 14px;cursor:pointer;clip-path:polygon(6px 0,100% 0,100% calc(100% - 6px),calc(100% - 6px) 100%,0 100%,0 6px);transition:.3s}
+.dock button.on{background:var(--hud);color:#01040a;box-shadow:0 0 16px rgba(var(--cy),.8)}
+/* weather */
+.w-row{display:grid;grid-template-columns:1.15fr 1fr 1fr;gap:12px;height:100%}
+.ring{position:relative;width:150px;height:150px;margin:6px auto}
+.ring svg{width:100%;height:100%;overflow:visible}
+.ring .c{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.kv{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px}
+.kv div{border-top:1px dashed rgba(var(--cy),.25);padding-top:5px}
+.kv b{display:block;font-family:var(--m);font-weight:400;font-size:18px;color:var(--white)}
+.alert{margin-top:8px;font-family:var(--m);font-size:11px;letter-spacing:.1em;color:var(--warn);border:1px solid var(--warn);padding:4px 8px;transform:skewX(-12deg);display:inline-block}
+.alert span{display:inline-block;transform:skewX(12deg)}
+.fc{display:flex;justify-content:space-between;margin-top:10px}
+.fc div{text-align:center;font-family:var(--m);font-size:11px;color:var(--mute)}
+.fc b{display:block;font-size:15px;color:var(--white);font-weight:400;margin-top:3px}
+canvas.spark{width:100%;height:46px;display:block;margin-top:8px}
+/* spotify */
+.sp{display:grid;grid-template-columns:220px 1fr;gap:20px;align-items:center;height:100%}
+.cover{width:220px;height:220px;position:relative;background:conic-gradient(from 200deg,#1db954,#0b3d2a,#7fd4ff,#1db954);clip-path:polygon(14px 0,100% 0,100% calc(100% - 14px),calc(100% - 14px) 100%,0 100%,0 14px);image-rendering:pixelated}
+.cover::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,rgba(0,0,0,.25) 0 2px,transparent 2px 5px)}
+.vinyl{position:absolute;right:-40px;top:20px;width:180px;height:180px;border-radius:50%;background:repeating-radial-gradient(#0a0a0a 0 2px,#151515 2px 4px);z-index:-1;animation:sp 4s linear infinite}
+@keyframes sp{to{transform:rotate(360deg)}}
+.prog{height:4px;background:rgba(var(--cy),.2);margin:14px 0 6px;position:relative}
+.prog i{position:absolute;left:0;top:0;bottom:0;width:38%;background:#1db954;box-shadow:0 0 10px #1db954;animation:pr 30s linear infinite}
+@keyframes pr{from{width:10%}to{width:95%}}
+.ctl{display:flex;gap:14px;margin-top:14px}
+.ctl span{width:46px;height:46px;display:grid;place-items:center;border:1px solid rgba(var(--cy),.5);font-size:18px;clip-path:polygon(8px 0,100% 0,100% calc(100% - 8px),calc(100% - 8px) 100%,0 100%,0 8px)}
+.ctl span.p{background:#1db954;color:#01040a;border:none;box-shadow:0 0 18px #1db954}
+.eq{display:flex;gap:3px;align-items:flex-end;height:40px;margin-top:16px}
+.eq i{width:6px;background:linear-gradient(to top,#1db954,var(--hud));animation:eq .9s ease-in-out infinite alternate}
+@keyframes eq{from{height:10%}to{height:100%}}
+/* radio */
+.st{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:10px}
+.st .fr{cursor:pointer}
+.st .fr.on{box-shadow:inset 0 0 0 1px var(--g)}
+.tuner{height:60px;margin-top:6px;position:relative;background:repeating-linear-gradient(90deg,rgba(var(--cy),.5) 0 1px,transparent 1px 12px);-webkit-mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent);mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent)}
+.tuner::after{content:"";position:absolute;left:46%;top:-4px;bottom:-4px;width:2px;background:var(--red);box-shadow:0 0 10px var(--red)}
+/* kanaly */
+.ch{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:8px}
+/* rotacja */
+.rot{display:grid;grid-template-columns:1.3fr 1fr;gap:14px;height:100%}
+.cnt{display:flex;gap:10px;margin-top:12px}
+.cnt div{flex:1;text-align:center}
+.cnt b{display:block;font-family:var(--m);font-weight:400;font-size:46px;color:var(--white);text-shadow:0 0 14px rgba(var(--cy),.6)}
+.fx div{display:flex;justify-content:space-between;border-top:1px dashed rgba(var(--cy),.25);padding:8px 0;font-family:var(--m)}
+.fx b{color:var(--white);font-weight:400}
+.up{color:var(--g)}.dn{color:var(--red)}
+.gl{animation:gl .22s steps(2) 1}
+@keyframes gl{0%{transform:translate(3px,0);filter:hue-rotate(60deg)}50%{transform:translate(-4px,0)}100%{transform:none;filter:none}}
+</style>
+</head>
+<body>
+<h1 class="glow">Stacja · makieta ekranu 800×480</h1>
+<p class="note">Tak będzie wyglądał program na wyświetlaczu. Ekrany przełączają się same co kilka sekund, możesz też klikać na dole. Liczby są przykładowe.</p>
+<div class="dev"><div class="scr" id="scr">
+  <div class="grid"></div><div class="scan"></div>
+  <div class="sb"><span class="l">STACJA · ONLINE</span><span id="clk">--:--</span><span>MIJAS · 22°C · WI-FI ▮▮▮</span></div>
+
+  <!-- 1 POGODA -->
+  <section class="pg on" data-n="POGODA">
+    <div class="w-row">
+      <div class="fr"><div class="lab">Dom · salon</div>
+        <div class="ring"><svg viewBox="0 0 150 150"><circle cx="75" cy="75" r="62" fill="none" stroke="rgba(64,170,255,.15)" stroke-width="10"/><circle cx="75" cy="75" r="62" fill="none" stroke="#7fd4ff" stroke-width="10" stroke-dasharray="390" stroke-dashoffset="150" transform="rotate(-90 75 75)" style="filter:drop-shadow(0 0 6px #7fd4ff)"/><circle cx="75" cy="75" r="48" fill="none" stroke="rgba(61,255,143,.15)" stroke-width="6"/><circle cx="75" cy="75" r="48" fill="none" stroke="#3dff8f" stroke-width="6" stroke-dasharray="302" stroke-dashoffset="120" transform="rotate(-90 75 75)"/></svg>
+          <div class="c"><span class="big glow" style="font-size:46px">21,4°</span><span class="lab">wilg. 58%</span></div></div>
+        <div class="kv"><div><span class="lab">Powietrze</span><b style="color:var(--g)">DOBRE</b></div><div><span class="lab">Ciśnienie</span><b>1016 hPa</b></div></div>
+      </div>
+      <div class="fr"><div class="lab">Dwór · balkon</div>
+        <div class="big glow" style="font-size:64px;margin-top:10px">16,8°</div>
+        <div class="lab" style="margin-top:4px">odczuwalna 15° · wilg. 71%</div>
+        <canvas class="spark" id="sp1"></canvas><div class="lab">ciśnienie 24 h ↘ spada</div>
+        <div class="alert"><span>⚠ IDZIE ZMIANA POGODY</span></div>
+      </div>
+      <div class="fr"><div class="lab">Prognoza</div>
+        <div style="display:flex;justify-content:space-between;margin-top:8px"><div><div class="lab">Mijas</div><div class="big glow" style="font-size:40px">☀ 22°</div></div><div style="text-align:right"><div class="lab">Stord</div><div class="big glow" style="font-size:40px">☂ 4°</div></div></div>
+        <div class="fc"><div>WT<b>21°</b></div><div>ŚR<b>19°</b></div><div>CZW<b>18°</b></div><div>PT<b>20°</b></div></div>
+        <div class="lab" style="margin-top:12px">Wiatr Stord 14 m/s · deszcz 8 mm</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2 SPOTIFY -->
+  <section class="pg" data-n="SPOTIFY">
+    <div class="sp">
+      <div style="position:relative"><div class="vinyl"></div><div class="cover"></div></div>
+      <div><div class="lab" style="color:#1db954">● TERAZ GRA · MAC W SALONIE</div>
+        <div class="big glow" style="font-size:42px;margin-top:8px">Tresor Nights</div>
+        <div style="font-size:18px;color:var(--mute);margin-top:4px">Berlin Techno · Paponesqu playlist</div>
+        <div class="prog"><i></i></div><div class="lab" style="display:flex;justify-content:space-between"><span>2:14</span><span>6:02</span></div>
+        <div class="ctl"><span>⏮</span><span class="p">⏸</span><span>⏭</span><span>🔉</span><span>🔊</span></div>
+        <div class="eq" id="eq"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3 RADIO -->
+  <section class="pg" data-n="RADIO">
+    <div class="fr"><div class="lab">Radio internetowe · na żywo</div>
+      <div style="display:flex;justify-content:space-between;align-items:flex-end"><div class="big glow" style="font-size:52px">RMF FM</div><div class="lab" style="color:var(--g)">● 128 kbps · głośność 60%</div></div>
+      <div class="tuner"></div></div>
+    <div class="st">
+      <div class="fr on"><div class="lab">01</div><b>RMF FM</b></div><div class="fr"><div class="lab">02</div><b>Trójka</b></div><div class="fr"><div class="lab">03</div><b>Radio Norge</b></div>
+      <div class="fr"><div class="lab">04</div><b>Cadena 100</b></div><div class="fr"><div class="lab">05</div><b>Radio 357</b></div><div class="fr"><div class="lab">06</div><b>Techno · Berlin</b></div>
+    </div>
+  </section>
+
+  <!-- 4 KANAŁY -->
+  <section class="pg" data-n="KANAŁY">
+    <div class="lab">Pulpit kanałów · 14 dni</div>
+    <div class="ch">
+      <div class="fr"><div class="lab">PF</div><div class="big glow" style="font-size:40px">129k</div><div class="lab">śr. 18 s · HIT</div></div>
+      <div class="fr"><div class="lab">SZ</div><div class="big glow" style="font-size:40px">12k</div><div class="lab">IG 141 udost.</div></div>
+      <div class="fr"><div class="lab">LCB</div><div class="big glow" style="font-size:40px">17k</div><div class="lab" style="color:var(--warn)">⚠ śr. 10 s</div></div>
+      <div class="fr"><div class="lab">TTD</div><div class="big glow" style="font-size:40px">44k</div><div class="lab">YT Baltic Pipe 31k</div></div>
+    </div>
+    <div class="fr" style="margin-top:12px"><div class="lab">Dziś 17:00 na antenie</div><div style="font-size:20px;margin-top:6px">PF · Emerytura od 62 lat &nbsp;·&nbsp; LCB · Co gdyby Polska wyszła z Unii?</div></div>
+  </section>
+
+  <!-- 5 ROTACJA -->
+  <section class="pg" data-n="ROTACJA">
+    <div class="rot">
+      <div class="fr"><div class="lab">Do powrotu do domu</div>
+        <div class="cnt"><div><b id="dd">08</b><span class="lab">dni</span></div><div><b id="hh">14</b><span class="lab">godz.</span></div><div><b id="mm">32</b><span class="lab">min</span></div></div>
+        <div class="lab" style="margin-top:14px">Stord → Bergen → Málaga · 22.12</div>
+        <canvas class="spark" id="sp2"></canvas>
+      </div>
+      <div class="fr fx"><div class="lab">Kursy · NBP / Norges Bank</div>
+        <div><span>NOK → PLN</span><b>0,3612 <span class="up">▲</span></b></div>
+        <div><span>EUR → PLN</span><b>4,2210 <span class="dn">▼</span></b></div>
+        <div><span>EUR → NOK</span><b>11,69 <span class="up">▲</span></b></div>
+        <div><span>Przelew 10 000 kr</span><b>≈ 3 612 zł</b></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="dock" id="dock"></div>
+</div></div>
+<script>
+const pgs=[...document.querySelectorAll('.pg')],dock=document.getElementById('dock');let cur=0,auto;
+pgs.forEach((p,i)=>{const b=document.createElement('button');b.textContent=p.dataset.n;b.onclick=()=>{show(i);clearInterval(auto);};dock.appendChild(b);});
+function show(i){pgs[cur].classList.remove('on');cur=i;pgs[cur].classList.add('on');[...dock.children].forEach((b,j)=>b.classList.toggle('on',j===i));}
+show(0);auto=setInterval(()=>show((cur+1)%pgs.length),6000);
+function tick(){const n=new Date();document.getElementById('clk').textContent=n.toLocaleTimeString('pl-PL');}tick();setInterval(tick,1000);
+const eq=document.getElementById('eq');for(let i=0;i<28;i++){const x=document.createElement('i');x.style.animationDelay=(Math.random()*.9)+'s';x.style.animationDuration=(.5+Math.random()*.7)+'s';eq.appendChild(x);}
+function spark(id,col,down){const c=document.getElementById(id),d=devicePixelRatio||1;c.width=c.clientWidth*d;c.height=c.clientHeight*d;const x=c.getContext('2d');x.strokeStyle=col;x.lineWidth=1.6*d;x.shadowColor=col;x.shadowBlur=6*d;x.beginPath();
+  for(let i=0;i<=48;i++){const v=.5+.25*Math.sin(i/6)+(down?i/96:-i/200)+Math.random()*.05;x.lineTo(i/48*c.width,v*c.height*.8);}x.stroke();}
+spark('sp1','#7fd4ff',true);spark('sp2','#3dff8f',false);
+setInterval(()=>{const s=document.getElementById('scr');s.classList.add('gl');setTimeout(()=>s.classList.remove('gl'),230);},2500+Math.random()*2000);
+</script>
+</body>
+</html>

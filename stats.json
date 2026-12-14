@@ -1,0 +1,377 @@
+{
+ "aktualizacja": "2026-12-14 03:48",
+ "okno_dni": 14,
+ "fb_zrodlo": "reczne 12.12 13:10 (Business Suite)",
+ "kanaly": {
+  "PF": {
+   "nazwa": "Pasywna fikcja",
+   "yt": {
+    "subs": 48
+   },
+   "ig": {
+    "obserw": 180
+   }
+  },
+  "SZ": {
+   "nazwa": "Strażnicy Zdrowia",
+   "yt": {
+    "subs": 35
+   },
+   "ig": {
+    "obserw": 382
+   }
+  },
+  "LCB": {
+   "nazwa": "Linia Czasu B",
+   "yt": {
+    "subs": 37
+   },
+   "ig": {
+    "obserw": 22
+   }
+  },
+  "TTD": {
+   "nazwa": "Tak to działa TV",
+   "yt": {
+    "subs": 62
+   }
+  }
+ },
+ "rolki": [
+  {
+   "kanal": "PF",
+   "platforma": "FB",
+   "data": "2026-12-11",
+   "tytul": "Nowa karta podatkowa: sprawdź jedną liczbę",
+   "wysw": 21408,
+   "sr_s": 18,
+   "udost": 5,
+   "zapis": 56,
+   "kom": 3,
+   "link": "https://www.facebook.com/reel/1873172907035385"
+  },
+  {
+   "kanal": "SZ",
+   "platforma": "IG",
+   "data": "2026-12-11",
+   "tytul": "„Siema mordzia, strzelimy po browarku?” Tak to się często zaczyna 👇",
+   "kom": 3,
+   "link": "https://www.instagram.com/reel/Dg0G9ozFhGb/",
+   "wysw": 2507,
+   "zapis": 5,
+   "udost": 85,
+   "sr_s": 18
+  },
+  {
+   "kanal": "SZ",
+   "platforma": "YT",
+   "data": "2026-12-11",
+   "tytul": "„Strzelimy po browarku?” Tak to się zaczyna #shorts",
+   "wysw": 1176,
+   "kom": 2,
+   "link": "https://youtu.be/1IbTrGRs18Y"
+  },
+  {
+   "kanal": "SZ",
+   "platforma": "FB",
+   "data": "2026-12-11",
+   "tytul": "Strzelimy po browarku?",
+   "wysw": 632,
+   "sr_s": 11,
+   "udost": 0,
+   "kom": 1,
+   "link": "https://www.facebook.com/reel/2334015664060279"
+  },
+  {
+   "kanal": "PF",
+   "platforma": "FB",
+   "data": "2026-12-10",
+   "tytul": "Dagpenger i święta w Polsce",
+   "wysw": 2930,
+   "sr_s": 11,
+   "udost": 1,
+   "zapis": 0,
+   "kom": 1,
+   "link": "https://www.facebook.com/reel/3074174819588603"
+  },
+  {
+   "kanal": "PF",
+   "platforma": "FB",
+   "data": "2026-12-09",
+   "tytul": "Bank odmówił konta z D-numerem",
+   "wysw": 2334,
+   "sr_s": 8,
+   "udost": 1,
+   "zapis": 1,
+   "kom": 1
+  },
+  {
+   "kanal": "LCB",
+   "platforma": "FB",
+   "data": "2026-12-08",
+   "tytul": "Co gdyby Królewiec należał do Polski?",
+   "wysw": 7239,
+   "sr_s": 10,
+   "udost": 1,
+   "zapis": 2,
+   "kom": 2
+  },
+  {
+   "kanal": "SZ",
+   "platforma": "IG",
+   "data": "2026-12-08",
+   "tytul": "Paliłeś zioło w liceum? Twoje dziecko może trafić na coś dużo mocniej…",
+   "kom": 14,
+   "link": "https://www.instagram.com/reel/DgsYiq1iTYR/",
+   "wysw": 5244,
+   "zapis": 18,
+   "udost": 141,
+   "sr_s": 19
+  },
+  {
+   "kanal": "TTD",
+   "platforma": "FB",
+   "data": "2026-12-08",
+   "tytul": "Tunel pod Świną",
+   "wysw": 1965,
+   "sr_s": 16,
+   "udost": 0,
+   "kom": 3
+  },
+  {
+   "kanal": "LCB",
+   "platforma": "IG",
+   "data": "2026-12-08",
+   "tytul": "Co gdyby Królewiec należał do Polski? Jeździłbyś tam na weekend jak d…",
+   "kom": 1,
+   "link": "https://www.instagram.com/reel/DgsYooKlEjx/",
+   "wysw": 1517,
+   "zapis": 0,
+   "udost": 0,
+   "sr_s": 20
+  },
+  {
+   "kanal": "LCB",
+   "platforma": "YT",
+   "data": "2026-12-08",
+   "tytul": "Co gdyby Królewiec należał do Polski? Poczdam 1945 #shorts",
+   "wysw": 1296,
+   "kom": 1,
+   "link": "https://youtu.be/uS9qrn9c6Ww"
+  },
+  {
+   "kanal": "TTD",
+   "platforma": "YT",
+   "data": "2026-12-08",
+   "tytul": "Statki nad głową, Ty pod dnem. Jak zbudowano tunel pod Świną? #shorts",
+   "wysw": 752,
+   "kom": 1,
+   "link": "https://youtu.be/h9NkMtvsEMY"
+  },
+  {
+   "kanal": "PF",
+   "platforma": "FB",
+   "data": "2026-12-08",
+   "tytul": "Wy wybieracie, co zbuduję",
+   "wysw": 621,
+   "sr_s": 3,
+   "udost": 0,
+   "zapis": 0,
+   "kom": 1
+  },
+  {
+   "kanal": "SZ",
+   "platforma": "YT",
+   "data": "2026-12-08",
+   "tytul": "Marihuana mocniejsza, niż myślisz. Co dziś może trafić do Twojego dzi…",
+   "wysw": 508,
+   "kom": 2,
+   "link": "https://youtu.be/KoDFVe8CV40"
+  },
+  {
+   "kanal": "PF",
+   "platforma": "FB",
+   "data": "2026-12-07",
+   "tytul": "Emerytura z Norwegii: dopłata ok. 1 400 zł",
+   "wysw": 51835,
+   "sr_s": 17,
+   "udost": 108,
+   "zapis": 2,
+   "kom": 195
+  },
+  {
+   "kanal": "PF",
+   "platforma": "IG",
+   "data": "2026-12-07",
+   "tytul": "Emerytura z Norwegii: podatku dwa razy nie zapłacisz. Ale w kwietniu…",
+   "kom": 1,
+   "link": "https://www.instagram.com/reel/Dgpz0URDyFm/",
+   "wysw": 1179,
+   "zapis": 2,
+   "udost": 2,
+   "sr_s": 17
+  },
+  {
+   "kanal": "PF",
+   "platforma": "YT",
+   "data": "2026-12-07",
+   "tytul": "Emerytura z Norwegii: podatek dwa razy? Nie. Ale w kwietniu dopłata 1…",
+   "wysw": 116,
+   "kom": 1,
+   "link": "https://youtu.be/c-yyu9enH1w"
+  },
+  {
+   "kanal": "PF",
+   "platforma": "FB",
+   "data": "2026-12-04",
+   "tytul": "Ile zostaje po mieszkaniu",
+   "wysw": 43844,
+   "sr_s": 17,
+   "udost": 21,
+   "zapis": 0,
+   "kom": 77
+  },
+  {
+   "kanal": "PF",
+   "platforma": "IG",
+   "data": "2026-12-04",
+   "tytul": "Minimalna stawka na budowie w Norwegii to ok. 34 500 koron na rękę. I…",
+   "kom": 1,
+   "link": "https://www.instagram.com/reel/DgiFav0HIDI/",
+   "wysw": 1588,
+   "zapis": 0,
+   "udost": 0,
+   "sr_s": 22
+  },
+  {
+   "kanal": "PF",
+   "platforma": "YT",
+   "data": "2026-12-04",
+   "tytul": "Ile zostaje z wypłaty w Norwegii po mieszkaniu? Pokój, Bergen, Oslo #…",
+   "wysw": 1168,
+   "kom": 3,
+   "link": "https://youtu.be/NUEwA0c5T68"
+  },
+  {
+   "kanal": "TTD",
+   "platforma": "YT",
+   "data": "2026-12-03",
+   "tytul": "Ta rura omija Rosję i niesie ok. 40% polskiego gazu. Jak działa Balti…",
+   "wysw": 31204,
+   "kom": 30,
+   "link": "https://youtu.be/7bnX13oTV7A"
+  },
+  {
+   "kanal": "TTD",
+   "platforma": "FB",
+   "data": "2026-12-03",
+   "tytul": "Baltic Pipe: rura, która omija Rosję",
+   "wysw": 9998,
+   "sr_s": 25
+  },
+  {
+   "kanal": "LCB",
+   "platforma": "FB",
+   "data": "2026-12-03",
+   "tytul": "Co gdyby Polska sama sprzedawała węgiel?",
+   "wysw": 3228,
+   "sr_s": 17,
+   "udost": 3,
+   "kom": 2
+  },
+  {
+   "kanal": "LCB",
+   "platforma": "YT",
+   "data": "2026-12-03",
+   "tytul": "Co gdyby Polska sama sprzedawała węgiel? Tajny protokół z 1945 #shorts",
+   "wysw": 1563,
+   "kom": 1,
+   "link": "https://youtu.be/qzkbIh_Tupg"
+  },
+  {
+   "kanal": "LCB",
+   "platforma": "IG",
+   "data": "2026-12-03",
+   "tytul": "Co gdyby Polska po wojnie sama sprzedawała węgiel? Pod filmem o Unii…",
+   "kom": 0,
+   "link": "https://www.instagram.com/reel/DgfgnqPCnL_/",
+   "wysw": 1307,
+   "zapis": 2,
+   "udost": 1,
+   "sr_s": 33
+  },
+  {
+   "kanal": "SZ",
+   "platforma": "IG",
+   "data": "2026-12-01",
+   "tytul": "Mefedron po trzech miesiącach. Część 2 👇",
+   "kom": 1,
+   "link": "https://www.instagram.com/reel/DgaXD1EFHZi/",
+   "wysw": 2227,
+   "zapis": 4,
+   "udost": 50,
+   "sr_s": 25
+  },
+  {
+   "kanal": "SZ",
+   "platforma": "YT",
+   "data": "2026-12-01",
+   "tytul": "Mefedron po 3 miesiącach: co dzieje się z ciałem i mózgiem? Cz. 2 #sh…",
+   "wysw": 236,
+   "kom": 1,
+   "link": "https://youtu.be/L-71NiboY-E"
+  },
+  {
+   "kanal": "TTD",
+   "platforma": "YT",
+   "data": "2026-12-01",
+   "tytul": "Telefon zhakowany bez jednego kliknięcia. Jak działa Pegasus? #shorts",
+   "wysw": 45,
+   "kom": 1,
+   "link": "https://youtu.be/4D5I7GRGAOY"
+  },
+  {
+   "kanal": "PF",
+   "platforma": "IG",
+   "data": "2026-11-30",
+   "tytul": "Moja rata w Norwegii skoczyła z 10 700 do prawie 17 000 koron. A 17 g…",
+   "kom": 1,
+   "link": "https://www.instagram.com/reel/DgXyNbXDLgy/",
+   "wysw": 2051,
+   "zapis": 3,
+   "udost": 17,
+   "sr_s": 19
+  },
+  {
+   "kanal": "LCB",
+   "platforma": "IG",
+   "data": "2026-11-30",
+   "tytul": "Co gdyby nie było prywatyzacji lat 90.? Pod filmem o Unii pisaliście,…",
+   "kom": 1,
+   "link": "https://www.instagram.com/reel/DgXyQXbgbnw/",
+   "wysw": 1142,
+   "zapis": 5,
+   "udost": 0,
+   "sr_s": 18
+  },
+  {
+   "kanal": "LCB",
+   "platforma": "YT",
+   "data": "2026-11-30",
+   "tytul": "Co gdyby nie było prywatyzacji? Czy to Unia zniszczyła zakłady? #shor…",
+   "wysw": 252,
+   "kom": 1,
+   "link": "https://youtu.be/1ejhrRGwB3s"
+  },
+  {
+   "kanal": "PF",
+   "platforma": "YT",
+   "data": "2026-11-30",
+   "tytul": "Moja rata w Norwegii: z 10 700 na prawie 17 000 koron. Dwa domy, cz.…",
+   "wysw": 68,
+   "kom": 1,
+   "link": "https://youtu.be/DhUnZD6aj0E"
+  }
+ ],
+ "bledy": []
+}
