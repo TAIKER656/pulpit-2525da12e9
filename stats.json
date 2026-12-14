@@ -1,5 +1,5 @@
 {
- "aktualizacja": "2026-12-14 06:00",
+ "aktualizacja": "2026-12-14 15:12",
  "okno_dni": 14,
  "fb_zrodlo": "reczne 12.12 13:10 (Business Suite)",
  "kanaly": {
@@ -18,7 +18,7 @@
     "subs": 35
    },
    "ig": {
-    "obserw": 382
+    "obserw": 384
    }
   },
   "LCB": {
@@ -52,6 +52,18 @@
   },
   {
    "kanal": "SZ",
+   "platforma": "IG",
+   "data": "2026-12-11",
+   "tytul": "„Siema mordzia, strzelimy po browarku?” Tak to się często zaczyna 👇",
+   "kom": 3,
+   "link": "https://www.instagram.com/reel/Dg0G9ozFhGb/",
+   "wysw": 2532,
+   "zapis": 5,
+   "udost": 85,
+   "sr_s": 18
+  },
+  {
+   "kanal": "SZ",
    "platforma": "YT",
    "data": "2026-12-11",
    "tytul": "„Strzelimy po browarku?” Tak to się zaczyna #shorts",
@@ -69,18 +81,6 @@
    "udost": 0,
    "kom": 1,
    "link": "https://www.facebook.com/reel/2334015664060279"
-  },
-  {
-   "kanal": "SZ",
-   "platforma": "IG",
-   "data": "2026-12-11",
-   "tytul": "„Siema mordzia, strzelimy po browarku?” Tak to się często zaczyna 👇",
-   "kom": 3,
-   "link": "https://www.instagram.com/reel/Dg0G9ozFhGb/",
-   "wysw": 0,
-   "zapis": 5,
-   "udost": 85,
-   "sr_s": null
   },
   {
    "kanal": "PF",
@@ -117,6 +117,18 @@
    "kom": 2
   },
   {
+   "kanal": "SZ",
+   "platforma": "IG",
+   "data": "2026-12-08",
+   "tytul": "Paliłeś zioło w liceum? Twoje dziecko może trafić na coś dużo mocniej…",
+   "kom": 14,
+   "link": "https://www.instagram.com/reel/DgsYiq1iTYR/",
+   "wysw": 5261,
+   "zapis": 18,
+   "udost": 141,
+   "sr_s": 19
+  },
+  {
    "kanal": "TTD",
    "platforma": "FB",
    "data": "2026-12-08",
@@ -136,7 +148,7 @@
    "wysw": 1517,
    "zapis": 0,
    "udost": 0,
-   "sr_s": null
+   "sr_s": 20
   },
   {
    "kanal": "LCB",
@@ -152,7 +164,7 @@
    "platforma": "YT",
    "data": "2026-12-08",
    "tytul": "Statki nad głową, Ty pod dnem. Jak zbudowano tunel pod Świną? #shorts",
-   "wysw": 752,
+   "wysw": 756,
    "kom": 1,
    "link": "https://youtu.be/h9NkMtvsEMY"
   },
@@ -177,18 +189,6 @@
    "link": "https://youtu.be/KoDFVe8CV40"
   },
   {
-   "kanal": "SZ",
-   "platforma": "IG",
-   "data": "2026-12-08",
-   "tytul": "Paliłeś zioło w liceum? Twoje dziecko może trafić na coś dużo mocniej…",
-   "kom": 14,
-   "link": "https://www.instagram.com/reel/DgsYiq1iTYR/",
-   "wysw": 0,
-   "zapis": 18,
-   "udost": 0,
-   "sr_s": null
-  },
-  {
    "kanal": "PF",
    "platforma": "FB",
    "data": "2026-12-07",
@@ -201,24 +201,24 @@
   },
   {
    "kanal": "PF",
+   "platforma": "IG",
+   "data": "2026-12-07",
+   "tytul": "Emerytura z Norwegii: podatku dwa razy nie zapłacisz. Ale w kwietniu…",
+   "kom": 1,
+   "link": "https://www.instagram.com/reel/Dgpz0URDyFm/",
+   "wysw": 1179,
+   "zapis": 2,
+   "udost": 2,
+   "sr_s": 17
+  },
+  {
+   "kanal": "PF",
    "platforma": "YT",
    "data": "2026-12-07",
    "tytul": "Emerytura z Norwegii: podatek dwa razy? Nie. Ale w kwietniu dopłata 1…",
    "wysw": 116,
    "kom": 1,
    "link": "https://youtu.be/c-yyu9enH1w"
-  },
-  {
-   "kanal": "PF",
-   "platforma": "IG",
-   "data": "2026-12-07",
-   "tytul": "Emerytura z Norwegii: podatku dwa razy nie zapłacisz. Ale w kwietniu…",
-   "kom": 1,
-   "link": "https://www.instagram.com/reel/Dgpz0URDyFm/",
-   "wysw": 0,
-   "zapis": 2,
-   "udost": 2,
-   "sr_s": null
   },
   {
    "kanal": "PF",
@@ -241,7 +241,7 @@
    "wysw": 1588,
    "zapis": 0,
    "udost": 0,
-   "sr_s": null
+   "sr_s": 22
   },
   {
    "kanal": "PF",
@@ -257,7 +257,7 @@
    "platforma": "YT",
    "data": "2026-12-03",
    "tytul": "Ta rura omija Rosję i niesie ok. 40% polskiego gazu. Jak działa Balti…",
-   "wysw": 31204,
+   "wysw": 31244,
    "kom": 30,
    "link": "https://youtu.be/7bnX13oTV7A"
   },
@@ -295,17 +295,29 @@
    "tytul": "Co gdyby Polska po wojnie sama sprzedawała węgiel? Pod filmem o Unii…",
    "kom": 0,
    "link": "https://www.instagram.com/reel/DgfgnqPCnL_/",
-   "wysw": 0,
+   "wysw": 1307,
    "zapis": 2,
-   "udost": 0,
-   "sr_s": null
+   "udost": 1,
+   "sr_s": 33
+  },
+  {
+   "kanal": "SZ",
+   "platforma": "IG",
+   "data": "2026-12-01",
+   "tytul": "Mefedron po trzech miesiącach. Część 2 👇",
+   "kom": 1,
+   "link": "https://www.instagram.com/reel/DgaXD1EFHZi/",
+   "wysw": 2241,
+   "zapis": 4,
+   "udost": 50,
+   "sr_s": 25
   },
   {
    "kanal": "SZ",
    "platforma": "YT",
    "data": "2026-12-01",
    "tytul": "Mefedron po 3 miesiącach: co dzieje się z ciałem i mózgiem? Cz. 2 #sh…",
-   "wysw": 236,
+   "wysw": 239,
    "kom": 1,
    "link": "https://youtu.be/L-71NiboY-E"
   },
@@ -319,16 +331,28 @@
    "link": "https://youtu.be/4D5I7GRGAOY"
   },
   {
-   "kanal": "SZ",
+   "kanal": "PF",
    "platforma": "IG",
-   "data": "2026-12-01",
-   "tytul": "Mefedron po trzech miesiącach. Część 2 👇",
+   "data": "2026-11-30",
+   "tytul": "Moja rata w Norwegii skoczyła z 10 700 do prawie 17 000 koron. A 17 g…",
    "kom": 1,
-   "link": "https://www.instagram.com/reel/DgaXD1EFHZi/",
-   "wysw": 0,
-   "zapis": 4,
+   "link": "https://www.instagram.com/reel/DgXyNbXDLgy/",
+   "wysw": 2051,
+   "zapis": 3,
+   "udost": 17,
+   "sr_s": 19
+  },
+  {
+   "kanal": "LCB",
+   "platforma": "IG",
+   "data": "2026-11-30",
+   "tytul": "Co gdyby nie było prywatyzacji lat 90.? Pod filmem o Unii pisaliście,…",
+   "kom": 1,
+   "link": "https://www.instagram.com/reel/DgXyQXbgbnw/",
+   "wysw": 1142,
+   "zapis": 5,
    "udost": 0,
-   "sr_s": null
+   "sr_s": 18
   },
   {
    "kanal": "LCB",
@@ -347,30 +371,6 @@
    "wysw": 68,
    "kom": 1,
    "link": "https://youtu.be/DhUnZD6aj0E"
-  },
-  {
-   "kanal": "PF",
-   "platforma": "IG",
-   "data": "2026-11-30",
-   "tytul": "Moja rata w Norwegii skoczyła z 10 700 do prawie 17 000 koron. A 17 g…",
-   "kom": 1,
-   "link": "https://www.instagram.com/reel/DgXyNbXDLgy/",
-   "wysw": 0,
-   "zapis": 3,
-   "udost": 0,
-   "sr_s": null
-  },
-  {
-   "kanal": "LCB",
-   "platforma": "IG",
-   "data": "2026-11-30",
-   "tytul": "Co gdyby nie było prywatyzacji lat 90.? Pod filmem o Unii pisaliście,…",
-   "kom": 1,
-   "link": "https://www.instagram.com/reel/DgXyQXbgbnw/",
-   "wysw": 0,
-   "zapis": 5,
-   "udost": 0,
-   "sr_s": null
   }
  ],
  "komentarze": [
