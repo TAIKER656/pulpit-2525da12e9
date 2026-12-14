@@ -1,5 +1,5 @@
 {
- "aktualizacja": "2026-12-14 05:58",
+ "aktualizacja": "2026-12-14 05:59",
  "okno_dni": 14,
  "fb_zrodlo": "reczne 12.12 13:10 (Business Suite)",
  "kanaly": {
@@ -186,7 +186,7 @@
    "wysw": 0,
    "zapis": 18,
    "udost": 0,
-   "sr_s": 19
+   "sr_s": null
   },
   {
    "kanal": "PF",
