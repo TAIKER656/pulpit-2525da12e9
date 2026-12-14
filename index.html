@@ -186,6 +186,8 @@ h2{font-stretch:75%;font-weight:600;font-size:16px;letter-spacing:.32em;text-tra
 .ks.czeka{color:var(--warn);animation:pul 1.6s ease-in-out infinite}.ks.odp{color:var(--green)}.ks.hejt{color:var(--mute);border-style:dashed}
 @keyframes pul{50%{box-shadow:0 0 12px var(--warn)}}
 @media (max-width:640px){.kr{grid-template-columns:64px minmax(0,1fr) 92px}.kr .ka{display:none}}
+.mlogo{display:block;width:30px;height:30px;padding:1px;margin-bottom:4px;background:linear-gradient(135deg,var(--acc),rgba(var(--cy),.4));clip-path:polygon(6px 0,100% 0,100% calc(100% - 6px),calc(100% - 6px) 100%,0 100%,0 6px)}
+.mlogo img{display:block;width:100%;height:100%;image-rendering:pixelated;clip-path:inherit}
 /* ===== pixel layer ===== */
 .pxn{display:block;image-rendering:pixelated}
 .emb{width:24px;height:24px;image-rendering:pixelated;flex:none}
@@ -543,7 +545,7 @@ function board(R){
   ranked.forEach((r,i)=>{const em=el('em');const b=el('b');const[c,l]=st(r.sr_s);const u=safe(r.link);
     const t=u?el('a',{href:u,target:'_blank',rel:'noopener',text:r.tytul||'rolka'}):el('span',{text:r.tytul||'rolka'});
     tl.appendChild(el('div',{class:'tr2',style:'--acc:var(--'+r.kanal.toLowerCase()+')'},[el('span',{class:'n',text:String(i+1).padStart(2,'0')}),
-      el('span',{class:'k',text:r.kanal},[el('small',{text:r.platforma+' '+dPL(r.data)})]),
+      el('span',{class:'k'},[mlogo(r.kanal),el('small',{text:r.platforma+' '+dPL(r.data)})]),
       el('div',{class:'t'},[t,el('div',{class:'m',text:'UDOST '+fmt(r.udost)+' // ZAPIS '+fmt(r.zapis)+' // KOM '+fmt(r.kom)})]),
       el('div',{class:'v'},[b,el('i',{},[em])]),el('span',{class:'st '+c},[r.sr_s>=17?star():null,r.sr_s!=null?l+' '+r.sr_s+'s':l])]));
     count(b,r.wysw);later(()=>em.style.transform='scaleX('+Math.max(.02,r.wysw/mx)+')');});
@@ -551,6 +553,7 @@ function board(R){
 
 
 let KF=store.get('kf')||'czeka';
+const mlogo=k=>el('span',{class:'mlogo',title:KAN[k]||k},[el('img',{src:'logo/'+k.toLowerCase()+'.png',alt:k})]);
 function komentarze(){const box=$('kom');box.textContent='';const all=(DATA.komentarze||[]).filter(c=>PLAT==='ALL'||c.platforma===PLAT);
   const L=KF==='czeka'?all.filter(c=>c.stan==='czeka'):all;
   [...$('kfil').children].forEach(b=>{b.setAttribute('aria-pressed',b.dataset.f===KF);if(b.dataset.f==='czeka')b.textContent='Czeka na odpowiedź ('+all.filter(c=>c.stan==='czeka').length+')';});
@@ -558,7 +561,7 @@ function komentarze(){const box=$('kom');box.textContent='';const all=(DATA.kome
   L.slice(0,25).forEach(c=>{const u=safe(c.link);const txt=c.stan==='hejt'?'(treść ukryta: wulgaryzmy / polityka)':c.tekst;
     const t=u?el('a',{href:u,target:'_blank',rel:'noopener',text:txt}):el('span',{text:txt});
     box.appendChild(el('div',{class:'kr',style:'--acc:var(--'+c.kanal.toLowerCase()+')'},[
-      el('span',{class:'kk',text:c.kanal},[el('small',{text:c.platforma+' · '+dPL(c.czas.slice(0,10))})]),
+      el('span',{class:'kk'},[mlogo(c.kanal),el('small',{text:c.platforma+' · '+dPL(c.czas.slice(0,10))})]),
       el('span',{class:'ka',text:c.autor}),
       el('div',{class:'kt'},[t,el('small',{text:'pod: '+c.film})]),
       el('span',{class:'ks '+c.stan,text:c.stan==='czeka'?'⚠ CZEKA':c.stan==='odp'?'✓ ODP.':'POMINIĘTY'})]));});}
