@@ -1,5 +1,5 @@
 {
- "aktualizacja": "2026-12-15 18:10",
+ "aktualizacja": "2026-12-15 19:05",
  "okno_dni": 14,
  "fb_zrodlo": "reczne 12.12 13:10 (Business Suite)",
  "kanaly": {
@@ -14,9 +14,6 @@
   },
   "SZ": {
    "nazwa": "Strażnicy Zdrowia",
-   "yt": {
-    "subs": 35
-   },
    "ig": {
     "obserw": 392
    }
@@ -45,19 +42,10 @@
    "tytul": "„Jutro sprawdzian? Weź, to krajówka. Nie zaśniesz do rana.” Tak to cz…",
    "kom": 1,
    "link": "https://www.instagram.com/reel/Dg-aNfrCVU6/",
-   "wysw": 391,
-   "zapis": 1,
+   "wysw": 799,
+   "zapis": 2,
    "udost": 0,
-   "sr_s": 18
-  },
-  {
-   "kanal": "SZ",
-   "platforma": "YT",
-   "data": "2026-12-15",
-   "tytul": "„Weź, to krajówka” przed sprawdzianem. Co robi amfetamina #shorts",
-   "wysw": 0,
-   "kom": 1,
-   "link": "https://youtu.be/FzRfMDac-4k"
+   "sr_s": 19
   },
   {
    "kanal": "LCB",
@@ -66,7 +54,7 @@
    "tytul": "Co gdyby Polska dziś wyszła z Unii? Sprawdziłem, ile kosztowałoby to…",
    "kom": 7,
    "link": "https://www.instagram.com/reel/Dg71VMoCL5i/",
-   "wysw": 2026,
+   "wysw": 2033,
    "zapis": 2,
    "udost": 0,
    "sr_s": 23
@@ -76,7 +64,7 @@
    "platforma": "YT",
    "data": "2026-12-14",
    "tytul": "Co gdyby Polska wyszła z Unii? Sprawdziłem Twój portfel #shorts",
-   "wysw": 1784,
+   "wysw": 1814,
    "kom": 16,
    "link": "https://youtu.be/21nD8m-3KHc"
   },
@@ -99,19 +87,10 @@
    "tytul": "„Siema mordzia, strzelimy po browarku?” Tak to się często zaczyna 👇",
    "kom": 3,
    "link": "https://www.instagram.com/reel/Dg0G9ozFhGb/",
-   "wysw": 2678,
+   "wysw": 2687,
    "zapis": 5,
    "udost": 85,
    "sr_s": 18
-  },
-  {
-   "kanal": "SZ",
-   "platforma": "YT",
-   "data": "2026-12-11",
-   "tytul": "„Strzelimy po browarku?” Tak to się zaczyna #shorts",
-   "wysw": 1176,
-   "kom": 2,
-   "link": "https://youtu.be/1IbTrGRs18Y"
   },
   {
    "kanal": "SZ",
@@ -165,7 +144,7 @@
    "tytul": "Paliłeś zioło w liceum? Twoje dziecko może trafić na coś dużo mocniej…",
    "kom": 14,
    "link": "https://www.instagram.com/reel/DgsYiq1iTYR/",
-   "wysw": 5321,
+   "wysw": 5324,
    "zapis": 18,
    "udost": 142,
    "sr_s": 20
@@ -220,15 +199,6 @@
    "udost": 0,
    "zapis": 0,
    "kom": 1
-  },
-  {
-   "kanal": "SZ",
-   "platforma": "YT",
-   "data": "2026-12-08",
-   "tytul": "Marihuana mocniejsza, niż myślisz. Co dziś może trafić do Twojego dzi…",
-   "wysw": 515,
-   "kom": 2,
-   "link": "https://youtu.be/KoDFVe8CV40"
   },
   {
    "kanal": "PF",
@@ -349,19 +319,10 @@
    "tytul": "Mefedron po trzech miesiącach. Część 2 👇",
    "kom": 1,
    "link": "https://www.instagram.com/reel/DgaXD1EFHZi/",
-   "wysw": 2297,
+   "wysw": 2302,
    "zapis": 4,
    "udost": 50,
    "sr_s": 25
-  },
-  {
-   "kanal": "SZ",
-   "platforma": "YT",
-   "data": "2026-12-01",
-   "tytul": "Mefedron po 3 miesiącach: co dzieje się z ciałem i mózgiem? Cz. 2 #sh…",
-   "wysw": 259,
-   "kom": 1,
-   "link": "https://youtu.be/L-71NiboY-E"
   },
   {
    "kanal": "TTD",
@@ -518,17 +479,6 @@
    "stan": "hejt"
   },
   {
-   "kanal": "PF",
-   "platforma": "YT",
-   "czas": "2026-12-04T19:44:15Z",
-   "autor": "D.",
-   "tekst": "4.000",
-   "film": "Ile zostaje z wypłaty w Norwegii po mieszkaniu? P…",
-   "odp": true,
-   "link": "https://www.youtube.com/watch?v=NUEwA0c5T68&lc=Ugw5Nc2DMX--9xbVxP54AaABAg",
-   "stan": "odp"
-  },
-  {
    "kanal": "TTD",
    "platforma": "YT",
    "czas": "2026-12-04T19:25:21Z",
@@ -615,18 +565,10 @@
    "odp": false,
    "link": "https://www.youtube.com/watch?v=7bnX13oTV7A&lc=UgxytmSjeXp3gD5oZeJ4AaABAg",
    "stan": "czeka"
-  },
-  {
-   "kanal": "PF",
-   "platforma": "YT",
-   "czas": "2026-12-01T08:26:47Z",
-   "autor": "R.",
-   "tekst": "",
-   "film": "Minimalna stawka w Norwegii 2026: ile zostaje na…",
-   "odp": false,
-   "link": "https://www.youtube.com/watch?v=0_7iVQVnUV0&lc=Ugzz8XlSMK5Ebcfpkbl4AaABAg",
-   "stan": "hejt"
   }
  ],
- "bledy": []
+ "bledy": [
+  "YT SZ: TimeoutError [Errno 60] Operation timed out",
+  "KOM YT PF: URLError <urlopen error [Errno 54] Connection reset by peer>"
+ ]
 }
