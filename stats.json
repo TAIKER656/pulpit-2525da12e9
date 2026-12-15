@@ -1,5 +1,5 @@
 {
- "aktualizacja": "2026-12-15 19:05",
+ "aktualizacja": "2026-12-15 23:28",
  "okno_dni": 14,
  "fb_zrodlo": "reczne 12.12 13:10 (Business Suite)",
  "kanaly": {
@@ -13,10 +13,7 @@
    }
   },
   "SZ": {
-   "nazwa": "Strażnicy Zdrowia",
-   "ig": {
-    "obserw": 392
-   }
+   "nazwa": "Strażnicy Zdrowia"
   },
   "LCB": {
    "nazwa": "Linia Czasu B",
@@ -36,25 +33,13 @@
  },
  "rolki": [
   {
-   "kanal": "SZ",
-   "platforma": "IG",
-   "data": "2026-12-15",
-   "tytul": "„Jutro sprawdzian? Weź, to krajówka. Nie zaśniesz do rana.” Tak to cz…",
-   "kom": 1,
-   "link": "https://www.instagram.com/reel/Dg-aNfrCVU6/",
-   "wysw": 799,
-   "zapis": 2,
-   "udost": 0,
-   "sr_s": 19
-  },
-  {
    "kanal": "LCB",
    "platforma": "IG",
    "data": "2026-12-14",
    "tytul": "Co gdyby Polska dziś wyszła z Unii? Sprawdziłem, ile kosztowałoby to…",
    "kom": 7,
    "link": "https://www.instagram.com/reel/Dg71VMoCL5i/",
-   "wysw": 2033,
+   "wysw": 2052,
    "zapis": 2,
    "udost": 0,
    "sr_s": 23
@@ -64,8 +49,8 @@
    "platforma": "YT",
    "data": "2026-12-14",
    "tytul": "Co gdyby Polska wyszła z Unii? Sprawdziłem Twój portfel #shorts",
-   "wysw": 1814,
-   "kom": 16,
+   "wysw": 1894,
+   "kom": 18,
    "link": "https://youtu.be/21nD8m-3KHc"
   },
   {
@@ -79,18 +64,6 @@
    "zapis": 56,
    "kom": 3,
    "link": "https://www.facebook.com/reel/1873172907035385"
-  },
-  {
-   "kanal": "SZ",
-   "platforma": "IG",
-   "data": "2026-12-11",
-   "tytul": "„Siema mordzia, strzelimy po browarku?” Tak to się często zaczyna 👇",
-   "kom": 3,
-   "link": "https://www.instagram.com/reel/Dg0G9ozFhGb/",
-   "wysw": 2687,
-   "zapis": 5,
-   "udost": 85,
-   "sr_s": 18
   },
   {
    "kanal": "SZ",
@@ -138,18 +111,6 @@
    "kom": 2
   },
   {
-   "kanal": "SZ",
-   "platforma": "IG",
-   "data": "2026-12-08",
-   "tytul": "Paliłeś zioło w liceum? Twoje dziecko może trafić na coś dużo mocniej…",
-   "kom": 14,
-   "link": "https://www.instagram.com/reel/DgsYiq1iTYR/",
-   "wysw": 5324,
-   "zapis": 18,
-   "udost": 142,
-   "sr_s": 20
-  },
-  {
    "kanal": "TTD",
    "platforma": "FB",
    "data": "2026-12-08",
@@ -176,7 +137,7 @@
    "platforma": "YT",
    "data": "2026-12-08",
    "tytul": "Co gdyby Królewiec należał do Polski? Poczdam 1945 #shorts",
-   "wysw": 1298,
+   "wysw": 1299,
    "kom": 1,
    "link": "https://youtu.be/uS9qrn9c6Ww"
   },
@@ -185,7 +146,7 @@
    "platforma": "YT",
    "data": "2026-12-08",
    "tytul": "Statki nad głową, Ty pod dnem. Jak zbudowano tunel pod Świną? #shorts",
-   "wysw": 758,
+   "wysw": 759,
    "kom": 1,
    "link": "https://youtu.be/h9NkMtvsEMY"
   },
@@ -269,7 +230,7 @@
    "platforma": "YT",
    "data": "2026-12-03",
    "tytul": "Ta rura omija Rosję i niesie ok. 40% polskiego gazu. Jak działa Balti…",
-   "wysw": 31289,
+   "wysw": 31291,
    "kom": 30,
    "link": "https://youtu.be/7bnX13oTV7A"
   },
@@ -313,18 +274,6 @@
    "sr_s": 33
   },
   {
-   "kanal": "SZ",
-   "platforma": "IG",
-   "data": "2026-12-01",
-   "tytul": "Mefedron po trzech miesiącach. Część 2 👇",
-   "kom": 1,
-   "link": "https://www.instagram.com/reel/DgaXD1EFHZi/",
-   "wysw": 2302,
-   "zapis": 4,
-   "udost": 50,
-   "sr_s": 25
-  },
-  {
    "kanal": "TTD",
    "platforma": "YT",
    "data": "2026-12-01",
@@ -342,9 +291,9 @@
    "autor": "L.",
    "tekst": "Tylko w Polsce",
    "film": "Co gdyby Polska wyszła z Unii? Sprawdziłem Twój p…",
-   "odp": false,
+   "odp": true,
    "link": "https://www.youtube.com/watch?v=21nD8m-3KHc&lc=Ugxrfq8AfnNesXPAiVV4AaABAg",
-   "stan": "czeka"
+   "stan": "odp"
   },
   {
    "kanal": "LCB",
@@ -353,9 +302,9 @@
    "autor": "N.",
    "tekst": "Sciema",
    "film": "Co gdyby Polska wyszła z Unii? Sprawdziłem Twój p…",
-   "odp": false,
+   "odp": true,
    "link": "https://www.youtube.com/watch?v=21nD8m-3KHc&lc=UgzpQkSeaR-DCI9X1Xt4AaABAg",
-   "stan": "czeka"
+   "stan": "odp"
   },
   {
    "kanal": "LCB",
@@ -479,6 +428,17 @@
    "stan": "hejt"
   },
   {
+   "kanal": "PF",
+   "platforma": "YT",
+   "czas": "2026-12-04T19:44:15Z",
+   "autor": "D.",
+   "tekst": "4.000",
+   "film": "Ile zostaje z wypłaty w Norwegii po mieszkaniu? P…",
+   "odp": true,
+   "link": "https://www.youtube.com/watch?v=NUEwA0c5T68&lc=Ugw5Nc2DMX--9xbVxP54AaABAg",
+   "stan": "odp"
+  },
+  {
    "kanal": "TTD",
    "platforma": "YT",
    "czas": "2026-12-04T19:25:21Z",
@@ -565,10 +525,21 @@
    "odp": false,
    "link": "https://www.youtube.com/watch?v=7bnX13oTV7A&lc=UgxytmSjeXp3gD5oZeJ4AaABAg",
    "stan": "czeka"
+  },
+  {
+   "kanal": "PF",
+   "platforma": "YT",
+   "czas": "2026-12-01T08:26:47Z",
+   "autor": "R.",
+   "tekst": "",
+   "film": "Minimalna stawka w Norwegii 2026: ile zostaje na…",
+   "odp": false,
+   "link": "https://www.youtube.com/watch?v=0_7iVQVnUV0&lc=Ugzz8XlSMK5Ebcfpkbl4AaABAg",
+   "stan": "hejt"
   }
  ],
  "bledy": [
-  "YT SZ: TimeoutError [Errno 60] Operation timed out",
-  "KOM YT PF: URLError <urlopen error [Errno 54] Connection reset by peer>"
+  "YT SZ: URLError <urlopen error [Errno 49] Can't assign requested address>",
+  "IG SZ: IgError GET https://graph.instagram.com/v23.0/me -> blad sieci: [Errno 8] nodename nor s"
  ]
 }
