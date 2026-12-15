@@ -1,5 +1,5 @@
 {
- "aktualizacja": "2026-12-15 13:16",
+ "aktualizacja": "2026-12-15 18:10",
  "okno_dni": 14,
  "fb_zrodlo": "reczne 12.12 13:10 (Business Suite)",
  "kanaly": {
@@ -18,7 +18,7 @@
     "subs": 35
    },
    "ig": {
-    "obserw": 390
+    "obserw": 392
    }
   },
   "LCB": {
@@ -27,7 +27,7 @@
     "subs": 37
    },
    "ig": {
-    "obserw": 23
+    "obserw": 24
    }
   },
   "TTD": {
@@ -39,13 +39,34 @@
  },
  "rolki": [
   {
+   "kanal": "SZ",
+   "platforma": "IG",
+   "data": "2026-12-15",
+   "tytul": "„Jutro sprawdzian? Weź, to krajówka. Nie zaśniesz do rana.” Tak to cz…",
+   "kom": 1,
+   "link": "https://www.instagram.com/reel/Dg-aNfrCVU6/",
+   "wysw": 391,
+   "zapis": 1,
+   "udost": 0,
+   "sr_s": 18
+  },
+  {
+   "kanal": "SZ",
+   "platforma": "YT",
+   "data": "2026-12-15",
+   "tytul": "„Weź, to krajówka” przed sprawdzianem. Co robi amfetamina #shorts",
+   "wysw": 0,
+   "kom": 1,
+   "link": "https://youtu.be/FzRfMDac-4k"
+  },
+  {
    "kanal": "LCB",
    "platforma": "IG",
    "data": "2026-12-14",
    "tytul": "Co gdyby Polska dziś wyszła z Unii? Sprawdziłem, ile kosztowałoby to…",
    "kom": 7,
    "link": "https://www.instagram.com/reel/Dg71VMoCL5i/",
-   "wysw": 1839,
+   "wysw": 2026,
    "zapis": 2,
    "udost": 0,
    "sr_s": 23
@@ -55,7 +76,7 @@
    "platforma": "YT",
    "data": "2026-12-14",
    "tytul": "Co gdyby Polska wyszła z Unii? Sprawdziłem Twój portfel #shorts",
-   "wysw": 1554,
+   "wysw": 1784,
    "kom": 16,
    "link": "https://youtu.be/21nD8m-3KHc"
   },
@@ -78,7 +99,7 @@
    "tytul": "„Siema mordzia, strzelimy po browarku?” Tak to się często zaczyna 👇",
    "kom": 3,
    "link": "https://www.instagram.com/reel/Dg0G9ozFhGb/",
-   "wysw": 2652,
+   "wysw": 2678,
    "zapis": 5,
    "udost": 85,
    "sr_s": 18
@@ -144,7 +165,7 @@
    "tytul": "Paliłeś zioło w liceum? Twoje dziecko może trafić na coś dużo mocniej…",
    "kom": 14,
    "link": "https://www.instagram.com/reel/DgsYiq1iTYR/",
-   "wysw": 5308,
+   "wysw": 5321,
    "zapis": 18,
    "udost": 142,
    "sr_s": 20
@@ -328,7 +349,7 @@
    "tytul": "Mefedron po trzech miesiącach. Część 2 👇",
    "kom": 1,
    "link": "https://www.instagram.com/reel/DgaXD1EFHZi/",
-   "wysw": 2289,
+   "wysw": 2297,
    "zapis": 4,
    "udost": 50,
    "sr_s": 25
@@ -338,7 +359,7 @@
    "platforma": "YT",
    "data": "2026-12-01",
    "tytul": "Mefedron po 3 miesiącach: co dzieje się z ciałem i mózgiem? Cz. 2 #sh…",
-   "wysw": 257,
+   "wysw": 259,
    "kom": 1,
    "link": "https://youtu.be/L-71NiboY-E"
   },
