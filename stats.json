@@ -1,5 +1,5 @@
 {
- "aktualizacja": "2026-12-15 08:11",
+ "aktualizacja": "2026-12-15 13:16",
  "okno_dni": 14,
  "fb_zrodlo": "reczne 12.12 13:10 (Business Suite)",
  "kanaly": {
@@ -45,7 +45,7 @@
    "tytul": "Co gdyby Polska dziś wyszła z Unii? Sprawdziłem, ile kosztowałoby to…",
    "kom": 7,
    "link": "https://www.instagram.com/reel/Dg71VMoCL5i/",
-   "wysw": 1663,
+   "wysw": 1839,
    "zapis": 2,
    "udost": 0,
    "sr_s": 23
@@ -55,8 +55,8 @@
    "platforma": "YT",
    "data": "2026-12-14",
    "tytul": "Co gdyby Polska wyszła z Unii? Sprawdziłem Twój portfel #shorts",
-   "wysw": 1242,
-   "kom": 12,
+   "wysw": 1554,
+   "kom": 16,
    "link": "https://youtu.be/21nD8m-3KHc"
   },
   {
@@ -78,7 +78,7 @@
    "tytul": "„Siema mordzia, strzelimy po browarku?” Tak to się często zaczyna 👇",
    "kom": 3,
    "link": "https://www.instagram.com/reel/Dg0G9ozFhGb/",
-   "wysw": 2612,
+   "wysw": 2652,
    "zapis": 5,
    "udost": 85,
    "sr_s": 18
@@ -144,10 +144,10 @@
    "tytul": "Paliłeś zioło w liceum? Twoje dziecko może trafić na coś dużo mocniej…",
    "kom": 14,
    "link": "https://www.instagram.com/reel/DgsYiq1iTYR/",
-   "wysw": 5288,
+   "wysw": 5308,
    "zapis": 18,
    "udost": 142,
-   "sr_s": 19
+   "sr_s": 20
   },
   {
    "kanal": "TTD",
@@ -166,7 +166,7 @@
    "tytul": "Co gdyby Królewiec należał do Polski? Jeździłbyś tam na weekend jak d…",
    "kom": 1,
    "link": "https://www.instagram.com/reel/DgsYooKlEjx/",
-   "wysw": 1518,
+   "wysw": 1519,
    "zapis": 0,
    "udost": 0,
    "sr_s": 20
@@ -205,7 +205,7 @@
    "platforma": "YT",
    "data": "2026-12-08",
    "tytul": "Marihuana mocniejsza, niż myślisz. Co dziś może trafić do Twojego dzi…",
-   "wysw": 512,
+   "wysw": 515,
    "kom": 2,
    "link": "https://youtu.be/KoDFVe8CV40"
   },
@@ -316,7 +316,7 @@
    "tytul": "Co gdyby Polska po wojnie sama sprzedawała węgiel? Pod filmem o Unii…",
    "kom": 0,
    "link": "https://www.instagram.com/reel/DgfgnqPCnL_/",
-   "wysw": 1307,
+   "wysw": 1308,
    "zapis": 2,
    "udost": 1,
    "sr_s": 33
@@ -328,7 +328,7 @@
    "tytul": "Mefedron po trzech miesiącach. Część 2 👇",
    "kom": 1,
    "link": "https://www.instagram.com/reel/DgaXD1EFHZi/",
-   "wysw": 2280,
+   "wysw": 2289,
    "zapis": 4,
    "udost": 50,
    "sr_s": 25
@@ -338,7 +338,7 @@
    "platforma": "YT",
    "data": "2026-12-01",
    "tytul": "Mefedron po 3 miesiącach: co dzieje się z ciałem i mózgiem? Cz. 2 #sh…",
-   "wysw": 255,
+   "wysw": 257,
    "kom": 1,
    "link": "https://youtu.be/L-71NiboY-E"
   },
@@ -353,6 +353,39 @@
   }
  ],
  "komentarze": [
+  {
+   "kanal": "LCB",
+   "platforma": "YT",
+   "czas": "2026-12-15T11:48:09Z",
+   "autor": "L.",
+   "tekst": "Tylko w Polsce",
+   "film": "Co gdyby Polska wyszła z Unii? Sprawdziłem Twój p…",
+   "odp": false,
+   "link": "https://www.youtube.com/watch?v=21nD8m-3KHc&lc=Ugxrfq8AfnNesXPAiVV4AaABAg",
+   "stan": "czeka"
+  },
+  {
+   "kanal": "LCB",
+   "platforma": "YT",
+   "czas": "2026-12-15T08:38:06Z",
+   "autor": "N.",
+   "tekst": "Sciema",
+   "film": "Co gdyby Polska wyszła z Unii? Sprawdziłem Twój p…",
+   "odp": false,
+   "link": "https://www.youtube.com/watch?v=21nD8m-3KHc&lc=UgzpQkSeaR-DCI9X1Xt4AaABAg",
+   "stan": "czeka"
+  },
+  {
+   "kanal": "LCB",
+   "platforma": "YT",
+   "czas": "2026-12-15T07:49:55Z",
+   "autor": "W.",
+   "tekst": "Niemcy płacą Reparacje wojenne  i w dupie można mieć Unię.  Polacy wracają do kraju to kto będzie pracował w krajach Unii.  A Polska jest  Niepodległa, Suweren…",
+   "film": "Co gdyby Polska wyszła z Unii? Sprawdziłem Twój p…",
+   "odp": false,
+   "link": "https://www.youtube.com/watch?v=21nD8m-3KHc&lc=UgxP1jScggRgNr-7E0V4AaABAg",
+   "stan": "czeka"
+  },
   {
    "kanal": "LCB",
    "platforma": "YT",
