@@ -1,5 +1,5 @@
 {
- "aktualizacja": "2026-12-15 04:54",
+ "aktualizacja": "2026-12-15 08:11",
  "okno_dni": 14,
  "fb_zrodlo": "reczne 12.12 13:10 (Business Suite)",
  "kanaly": {
@@ -40,24 +40,24 @@
  "rolki": [
   {
    "kanal": "LCB",
-   "platforma": "YT",
-   "data": "2026-12-14",
-   "tytul": "Co gdyby Polska wyszła z Unii? Sprawdziłem Twój portfel #shorts",
-   "wysw": 1182,
-   "kom": 11,
-   "link": "https://youtu.be/21nD8m-3KHc"
-  },
-  {
-   "kanal": "LCB",
    "platforma": "IG",
    "data": "2026-12-14",
    "tytul": "Co gdyby Polska dziś wyszła z Unii? Sprawdziłem, ile kosztowałoby to…",
-   "kom": 1,
+   "kom": 7,
    "link": "https://www.instagram.com/reel/Dg71VMoCL5i/",
-   "wysw": 1171,
+   "wysw": 1663,
    "zapis": 2,
    "udost": 0,
    "sr_s": 23
+  },
+  {
+   "kanal": "LCB",
+   "platforma": "YT",
+   "data": "2026-12-14",
+   "tytul": "Co gdyby Polska wyszła z Unii? Sprawdziłem Twój portfel #shorts",
+   "wysw": 1242,
+   "kom": 12,
+   "link": "https://youtu.be/21nD8m-3KHc"
   },
   {
    "kanal": "PF",
@@ -78,7 +78,7 @@
    "tytul": "„Siema mordzia, strzelimy po browarku?” Tak to się często zaczyna 👇",
    "kom": 3,
    "link": "https://www.instagram.com/reel/Dg0G9ozFhGb/",
-   "wysw": 2601,
+   "wysw": 2612,
    "zapis": 5,
    "udost": 85,
    "sr_s": 18
@@ -88,7 +88,7 @@
    "platforma": "YT",
    "data": "2026-12-11",
    "tytul": "„Strzelimy po browarku?” Tak to się zaczyna #shorts",
-   "wysw": 1175,
+   "wysw": 1176,
    "kom": 2,
    "link": "https://youtu.be/1IbTrGRs18Y"
   },
@@ -205,7 +205,7 @@
    "platforma": "YT",
    "data": "2026-12-08",
    "tytul": "Marihuana mocniejsza, niż myślisz. Co dziś może trafić do Twojego dzi…",
-   "wysw": 511,
+   "wysw": 512,
    "kom": 2,
    "link": "https://youtu.be/KoDFVe8CV40"
   },
@@ -328,7 +328,7 @@
    "tytul": "Mefedron po trzech miesiącach. Część 2 👇",
    "kom": 1,
    "link": "https://www.instagram.com/reel/DgaXD1EFHZi/",
-   "wysw": 2277,
+   "wysw": 2280,
    "zapis": 4,
    "udost": 50,
    "sr_s": 25
@@ -338,7 +338,7 @@
    "platforma": "YT",
    "data": "2026-12-01",
    "tytul": "Mefedron po 3 miesiącach: co dzieje się z ciałem i mózgiem? Cz. 2 #sh…",
-   "wysw": 253,
+   "wysw": 255,
    "kom": 1,
    "link": "https://youtu.be/L-71NiboY-E"
   },
@@ -371,9 +371,9 @@
    "autor": "M.",
    "tekst": "Bzura. Na wyjściu byśmy tylko skorzystali. Ale UNI na to nie stać. Bo to nie my ale oni by nam musieli oddać.",
    "film": "Co gdyby Polska wyszła z Unii? Sprawdziłem Twój p…",
-   "odp": false,
+   "odp": true,
    "link": "https://www.youtube.com/watch?v=21nD8m-3KHc&lc=UgztPrGsdLeAbGYFmrV4AaABAg",
-   "stan": "czeka"
+   "stan": "odp"
   },
   {
    "kanal": "LCB",
