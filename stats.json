@@ -1,5 +1,5 @@
 {
- "aktualizacja": "2026-12-16 13:34",
+ "aktualizacja": "2026-12-16 18:10",
  "okno_dni": 14,
  "fb_zrodlo": "reczne 12.12 13:10 (Business Suite)",
  "kanaly": {
@@ -18,13 +18,16 @@
     "subs": 36
    },
    "ig": {
-    "obserw": 400
+    "obserw": 402
    }
   },
   "LCB": {
    "nazwa": "Linia Czasu B",
    "yt": {
     "subs": 37
+   },
+   "ig": {
+    "obserw": 24
    }
   },
   "TTD": {
@@ -36,15 +39,45 @@
  },
  "rolki": [
   {
+   "kanal": "PF",
+   "platforma": "IG",
+   "data": "2026-12-16",
+   "tytul": "",
+   "kom": 0,
+   "link": "https://www.instagram.com/reel/DhA-7SFnKLW/",
+   "wysw": 48,
+   "zapis": 0,
+   "udost": 0,
+   "sr_s": 14
+  },
+  {
+   "kanal": "TTD",
+   "platforma": "YT",
+   "data": "2026-12-16",
+   "tytul": "Co siedzi w wycięciu MacBooka? Kamera, czujnik i dioda #shorts",
+   "wysw": 9,
+   "kom": 1,
+   "link": "https://youtu.be/UhNeQFvi1fo"
+  },
+  {
+   "kanal": "PF",
+   "platforma": "YT",
+   "data": "2026-12-16",
+   "tytul": "Norgespris wygasa 31.12. Zamów od nowa, nowy termin 20 stycznia #shor…",
+   "wysw": 8,
+   "kom": 1,
+   "link": "https://youtu.be/S1JZRmy88i8"
+  },
+  {
    "kanal": "SZ",
    "platforma": "IG",
    "data": "2026-12-15",
    "tytul": "„Jutro sprawdzian? Weź, to krajówka. Nie zaśniesz do rana.” Tak to cz…",
    "kom": 1,
    "link": "https://www.instagram.com/reel/Dg-aNfrCVU6/",
-   "wysw": 3599,
-   "zapis": 22,
-   "udost": 272,
+   "wysw": 4123,
+   "zapis": 23,
+   "udost": 301,
    "sr_s": 22
   },
   {
@@ -52,7 +85,7 @@
    "platforma": "YT",
    "data": "2026-12-15",
    "tytul": "„Weź, to krajówka” przed sprawdzianem. Co robi amfetamina #shorts",
-   "wysw": 142,
+   "wysw": 216,
    "kom": 2,
    "link": "https://youtu.be/FzRfMDac-4k"
   },
@@ -61,9 +94,21 @@
    "platforma": "YT",
    "data": "2026-12-14",
    "tytul": "Co gdyby Polska wyszła z Unii? Sprawdziłem Twój portfel #shorts",
-   "wysw": 2168,
-   "kom": 20,
+   "wysw": 2236,
+   "kom": 21,
    "link": "https://youtu.be/21nD8m-3KHc"
+  },
+  {
+   "kanal": "LCB",
+   "platforma": "IG",
+   "data": "2026-12-14",
+   "tytul": "Co gdyby Polska dziś wyszła z Unii? Sprawdziłem, ile kosztowałoby to…",
+   "kom": 7,
+   "link": "https://www.instagram.com/reel/Dg71VMoCL5i/",
+   "wysw": 2073,
+   "zapis": 2,
+   "udost": 0,
+   "sr_s": 23
   },
   {
    "kanal": "PF",
@@ -84,7 +129,7 @@
    "tytul": "„Siema mordzia, strzelimy po browarku?” Tak to się często zaczyna 👇",
    "kom": 3,
    "link": "https://www.instagram.com/reel/Dg0G9ozFhGb/",
-   "wysw": 2739,
+   "wysw": 2759,
    "zapis": 6,
    "udost": 87,
    "sr_s": 18
@@ -150,7 +195,7 @@
    "tytul": "Paliłeś zioło w liceum? Twoje dziecko może trafić na coś dużo mocniej…",
    "kom": 14,
    "link": "https://www.instagram.com/reel/DgsYiq1iTYR/",
-   "wysw": 5371,
+   "wysw": 5395,
    "zapis": 19,
    "udost": 143,
    "sr_s": 20
@@ -167,10 +212,22 @@
   },
   {
    "kanal": "LCB",
+   "platforma": "IG",
+   "data": "2026-12-08",
+   "tytul": "Co gdyby Królewiec należał do Polski? Jeździłbyś tam na weekend jak d…",
+   "kom": 1,
+   "link": "https://www.instagram.com/reel/DgsYooKlEjx/",
+   "wysw": 1519,
+   "zapis": 0,
+   "udost": 0,
+   "sr_s": 20
+  },
+  {
+   "kanal": "LCB",
    "platforma": "YT",
    "data": "2026-12-08",
    "tytul": "Co gdyby Królewiec należał do Polski? Poczdam 1945 #shorts",
-   "wysw": 1300,
+   "wysw": 1301,
    "kom": 1,
    "link": "https://youtu.be/uS9qrn9c6Ww"
   },
@@ -199,7 +256,7 @@
    "platforma": "YT",
    "data": "2026-12-08",
    "tytul": "Marihuana mocniejsza, niż myślisz. Co dziś może trafić do Twojego dzi…",
-   "wysw": 521,
+   "wysw": 522,
    "kom": 2,
    "link": "https://youtu.be/KoDFVe8CV40"
   },
@@ -221,7 +278,7 @@
    "tytul": "Emerytura z Norwegii: podatku dwa razy nie zapłacisz. Ale w kwietniu…",
    "kom": 1,
    "link": "https://www.instagram.com/reel/Dgpz0URDyFm/",
-   "wysw": 1182,
+   "wysw": 1184,
    "zapis": 2,
    "udost": 2,
    "sr_s": 17
@@ -253,7 +310,7 @@
    "tytul": "Minimalna stawka na budowie w Norwegii to ok. 34 500 koron na rękę. I…",
    "kom": 1,
    "link": "https://www.instagram.com/reel/DgiFav0HIDI/",
-   "wysw": 1591,
+   "wysw": 1592,
    "zapis": 0,
    "udost": 0,
    "sr_s": 22
@@ -272,7 +329,7 @@
    "platforma": "YT",
    "data": "2026-12-03",
    "tytul": "Ta rura omija Rosję i niesie ok. 40% polskiego gazu. Jak działa Balti…",
-   "wysw": 31291,
+   "wysw": 31292,
    "kom": 30,
    "link": "https://youtu.be/7bnX13oTV7A"
   },
@@ -302,6 +359,18 @@
    "wysw": 1563,
    "kom": 1,
    "link": "https://youtu.be/qzkbIh_Tupg"
+  },
+  {
+   "kanal": "LCB",
+   "platforma": "IG",
+   "data": "2026-12-03",
+   "tytul": "Co gdyby Polska po wojnie sama sprzedawała węgiel? Pod filmem o Unii…",
+   "kom": 0,
+   "link": "https://www.instagram.com/reel/DgfgnqPCnL_/",
+   "wysw": 1308,
+   "zapis": 2,
+   "udost": 1,
+   "sr_s": 33
   }
  ],
  "komentarze": [
@@ -356,9 +425,9 @@
    "autor": "W.",
    "tekst": "Niemcy płacą Reparacje wojenne  i w dupie można mieć Unię.  Polacy wracają do kraju to kto będzie pracował w krajach Unii.  A Polska jest  Niepodległa, Suweren…",
    "film": "Co gdyby Polska wyszła z Unii? Sprawdziłem Twój p…",
-   "odp": false,
+   "odp": true,
    "link": "https://www.youtube.com/watch?v=21nD8m-3KHc&lc=UgxP1jScggRgNr-7E0V4AaABAg",
-   "stan": "czeka"
+   "stan": "odp"
   },
   {
    "kanal": "LCB",
@@ -570,7 +639,5 @@
    "stan": "czeka"
   }
  ],
- "bledy": [
-  "IG LCB: IgError GET https://graph.instagram.com/v23.0/me -> timeout polaczenia: The read operati"
- ]
+ "bledy": []
 }
