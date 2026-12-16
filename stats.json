@@ -1,5 +1,5 @@
 {
- "aktualizacja": "2026-12-15 23:28",
+ "aktualizacja": "2026-12-16 13:34",
  "okno_dni": 14,
  "fb_zrodlo": "reczne 12.12 13:10 (Business Suite)",
  "kanaly": {
@@ -9,19 +9,22 @@
     "subs": 48
    },
    "ig": {
-    "obserw": 180
+    "obserw": 181
    }
   },
   "SZ": {
-   "nazwa": "Strażnicy Zdrowia"
+   "nazwa": "Strażnicy Zdrowia",
+   "yt": {
+    "subs": 36
+   },
+   "ig": {
+    "obserw": 400
+   }
   },
   "LCB": {
    "nazwa": "Linia Czasu B",
    "yt": {
     "subs": 37
-   },
-   "ig": {
-    "obserw": 24
    }
   },
   "TTD": {
@@ -33,24 +36,33 @@
  },
  "rolki": [
   {
-   "kanal": "LCB",
+   "kanal": "SZ",
    "platforma": "IG",
-   "data": "2026-12-14",
-   "tytul": "Co gdyby Polska dziś wyszła z Unii? Sprawdziłem, ile kosztowałoby to…",
-   "kom": 7,
-   "link": "https://www.instagram.com/reel/Dg71VMoCL5i/",
-   "wysw": 2052,
-   "zapis": 2,
-   "udost": 0,
-   "sr_s": 23
+   "data": "2026-12-15",
+   "tytul": "„Jutro sprawdzian? Weź, to krajówka. Nie zaśniesz do rana.” Tak to cz…",
+   "kom": 1,
+   "link": "https://www.instagram.com/reel/Dg-aNfrCVU6/",
+   "wysw": 3599,
+   "zapis": 22,
+   "udost": 272,
+   "sr_s": 22
+  },
+  {
+   "kanal": "SZ",
+   "platforma": "YT",
+   "data": "2026-12-15",
+   "tytul": "„Weź, to krajówka” przed sprawdzianem. Co robi amfetamina #shorts",
+   "wysw": 142,
+   "kom": 2,
+   "link": "https://youtu.be/FzRfMDac-4k"
   },
   {
    "kanal": "LCB",
    "platforma": "YT",
    "data": "2026-12-14",
    "tytul": "Co gdyby Polska wyszła z Unii? Sprawdziłem Twój portfel #shorts",
-   "wysw": 1894,
-   "kom": 18,
+   "wysw": 2168,
+   "kom": 20,
    "link": "https://youtu.be/21nD8m-3KHc"
   },
   {
@@ -64,6 +76,27 @@
    "zapis": 56,
    "kom": 3,
    "link": "https://www.facebook.com/reel/1873172907035385"
+  },
+  {
+   "kanal": "SZ",
+   "platforma": "IG",
+   "data": "2026-12-11",
+   "tytul": "„Siema mordzia, strzelimy po browarku?” Tak to się często zaczyna 👇",
+   "kom": 3,
+   "link": "https://www.instagram.com/reel/Dg0G9ozFhGb/",
+   "wysw": 2739,
+   "zapis": 6,
+   "udost": 87,
+   "sr_s": 18
+  },
+  {
+   "kanal": "SZ",
+   "platforma": "YT",
+   "data": "2026-12-11",
+   "tytul": "„Strzelimy po browarku?” Tak to się zaczyna #shorts",
+   "wysw": 1180,
+   "kom": 2,
+   "link": "https://youtu.be/1IbTrGRs18Y"
   },
   {
    "kanal": "SZ",
@@ -111,6 +144,18 @@
    "kom": 2
   },
   {
+   "kanal": "SZ",
+   "platforma": "IG",
+   "data": "2026-12-08",
+   "tytul": "Paliłeś zioło w liceum? Twoje dziecko może trafić na coś dużo mocniej…",
+   "kom": 14,
+   "link": "https://www.instagram.com/reel/DgsYiq1iTYR/",
+   "wysw": 5371,
+   "zapis": 19,
+   "udost": 143,
+   "sr_s": 20
+  },
+  {
    "kanal": "TTD",
    "platforma": "FB",
    "data": "2026-12-08",
@@ -122,22 +167,10 @@
   },
   {
    "kanal": "LCB",
-   "platforma": "IG",
-   "data": "2026-12-08",
-   "tytul": "Co gdyby Królewiec należał do Polski? Jeździłbyś tam na weekend jak d…",
-   "kom": 1,
-   "link": "https://www.instagram.com/reel/DgsYooKlEjx/",
-   "wysw": 1519,
-   "zapis": 0,
-   "udost": 0,
-   "sr_s": 20
-  },
-  {
-   "kanal": "LCB",
    "platforma": "YT",
    "data": "2026-12-08",
    "tytul": "Co gdyby Królewiec należał do Polski? Poczdam 1945 #shorts",
-   "wysw": 1299,
+   "wysw": 1300,
    "kom": 1,
    "link": "https://youtu.be/uS9qrn9c6Ww"
   },
@@ -146,7 +179,7 @@
    "platforma": "YT",
    "data": "2026-12-08",
    "tytul": "Statki nad głową, Ty pod dnem. Jak zbudowano tunel pod Świną? #shorts",
-   "wysw": 759,
+   "wysw": 760,
    "kom": 1,
    "link": "https://youtu.be/h9NkMtvsEMY"
   },
@@ -160,6 +193,15 @@
    "udost": 0,
    "zapis": 0,
    "kom": 1
+  },
+  {
+   "kanal": "SZ",
+   "platforma": "YT",
+   "data": "2026-12-08",
+   "tytul": "Marihuana mocniejsza, niż myślisz. Co dziś może trafić do Twojego dzi…",
+   "wysw": 521,
+   "kom": 2,
+   "link": "https://youtu.be/KoDFVe8CV40"
   },
   {
    "kanal": "PF",
@@ -179,7 +221,7 @@
    "tytul": "Emerytura z Norwegii: podatku dwa razy nie zapłacisz. Ale w kwietniu…",
    "kom": 1,
    "link": "https://www.instagram.com/reel/Dgpz0URDyFm/",
-   "wysw": 1179,
+   "wysw": 1182,
    "zapis": 2,
    "udost": 2,
    "sr_s": 17
@@ -211,7 +253,7 @@
    "tytul": "Minimalna stawka na budowie w Norwegii to ok. 34 500 koron na rękę. I…",
    "kom": 1,
    "link": "https://www.instagram.com/reel/DgiFav0HIDI/",
-   "wysw": 1588,
+   "wysw": 1591,
    "zapis": 0,
    "udost": 0,
    "sr_s": 22
@@ -260,30 +302,31 @@
    "wysw": 1563,
    "kom": 1,
    "link": "https://youtu.be/qzkbIh_Tupg"
-  },
-  {
-   "kanal": "LCB",
-   "platforma": "IG",
-   "data": "2026-12-03",
-   "tytul": "Co gdyby Polska po wojnie sama sprzedawała węgiel? Pod filmem o Unii…",
-   "kom": 0,
-   "link": "https://www.instagram.com/reel/DgfgnqPCnL_/",
-   "wysw": 1308,
-   "zapis": 2,
-   "udost": 1,
-   "sr_s": 33
-  },
-  {
-   "kanal": "TTD",
-   "platforma": "YT",
-   "data": "2026-12-01",
-   "tytul": "Telefon zhakowany bez jednego kliknięcia. Jak działa Pegasus? #shorts",
-   "wysw": 45,
-   "kom": 1,
-   "link": "https://youtu.be/4D5I7GRGAOY"
   }
  ],
  "komentarze": [
+  {
+   "kanal": "SZ",
+   "platforma": "YT",
+   "czas": "2026-12-16T03:00:08Z",
+   "autor": "B.",
+   "tekst": "Zioło zapaliłem, i żałuję każdemu odradzam może się wydawać że nikt od tego nie umarł ale gdy się już pali długo widać zmiany, innego scierwa nigdy nie dotkne…",
+   "film": "„Weź, to krajówka” przed sprawdzianem. Co robi am…",
+   "odp": false,
+   "link": "https://www.youtube.com/watch?v=FzRfMDac-4k&lc=UgzgFvAuR9hj7T64cKp4AaABAg",
+   "stan": "czeka"
+  },
+  {
+   "kanal": "LCB",
+   "platforma": "YT",
+   "czas": "2026-12-15T22:32:13Z",
+   "autor": "U.",
+   "tekst": "Ale byłoby dużo lepiej i spokojniej,i rudy by nas nie zadłużał, a tak to obce sklepy nie płacą podatku,to ile to miliardów przez te lata.?",
+   "film": "Co gdyby Polska wyszła z Unii? Sprawdziłem Twój p…",
+   "odp": true,
+   "link": "https://www.youtube.com/watch?v=21nD8m-3KHc&lc=UgyC6yEaRDZBEAYilEB4AaABAg",
+   "stan": "odp"
+  },
   {
    "kanal": "LCB",
    "platforma": "YT",
@@ -525,21 +568,9 @@
    "odp": false,
    "link": "https://www.youtube.com/watch?v=7bnX13oTV7A&lc=UgxytmSjeXp3gD5oZeJ4AaABAg",
    "stan": "czeka"
-  },
-  {
-   "kanal": "PF",
-   "platforma": "YT",
-   "czas": "2026-12-01T08:26:47Z",
-   "autor": "R.",
-   "tekst": "",
-   "film": "Minimalna stawka w Norwegii 2026: ile zostaje na…",
-   "odp": false,
-   "link": "https://www.youtube.com/watch?v=0_7iVQVnUV0&lc=Ugzz8XlSMK5Ebcfpkbl4AaABAg",
-   "stan": "hejt"
   }
  ],
  "bledy": [
-  "YT SZ: URLError <urlopen error [Errno 49] Can't assign requested address>",
-  "IG SZ: IgError GET https://graph.instagram.com/v23.0/me -> blad sieci: [Errno 8] nodename nor s"
+  "IG LCB: IgError GET https://graph.instagram.com/v23.0/me -> timeout polaczenia: The read operati"
  ]
 }
