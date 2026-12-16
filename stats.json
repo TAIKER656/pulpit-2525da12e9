@@ -1,5 +1,5 @@
 {
- "aktualizacja": "2026-12-16 18:10",
+ "aktualizacja": "2026-12-16 23:31",
  "okno_dni": 14,
  "fb_zrodlo": "reczne 12.12 13:10 (Business Suite)",
  "kanaly": {
@@ -15,10 +15,10 @@
   "SZ": {
    "nazwa": "Strażnicy Zdrowia",
    "yt": {
-    "subs": 36
+    "subs": 37
    },
    "ig": {
-    "obserw": 402
+    "obserw": 405
    }
   },
   "LCB": {
@@ -33,11 +33,20 @@
   "TTD": {
    "nazwa": "Tak to działa TV",
    "yt": {
-    "subs": 62
+    "subs": 65
    }
   }
  },
  "rolki": [
+  {
+   "kanal": "TTD",
+   "platforma": "YT",
+   "data": "2026-12-16",
+   "tytul": "Co siedzi w wycięciu MacBooka? Kamera, czujnik i dioda #shorts",
+   "wysw": 431,
+   "kom": 1,
+   "link": "https://youtu.be/UhNeQFvi1fo"
+  },
   {
    "kanal": "PF",
    "platforma": "IG",
@@ -45,26 +54,17 @@
    "tytul": "",
    "kom": 0,
    "link": "https://www.instagram.com/reel/DhA-7SFnKLW/",
-   "wysw": 48,
-   "zapis": 0,
-   "udost": 0,
-   "sr_s": 14
-  },
-  {
-   "kanal": "TTD",
-   "platforma": "YT",
-   "data": "2026-12-16",
-   "tytul": "Co siedzi w wycięciu MacBooka? Kamera, czujnik i dioda #shorts",
-   "wysw": 9,
-   "kom": 1,
-   "link": "https://youtu.be/UhNeQFvi1fo"
+   "wysw": 214,
+   "zapis": 1,
+   "udost": 14,
+   "sr_s": 13
   },
   {
    "kanal": "PF",
    "platforma": "YT",
    "data": "2026-12-16",
    "tytul": "Norgespris wygasa 31.12. Zamów od nowa, nowy termin 20 stycznia #shor…",
-   "wysw": 8,
+   "wysw": 157,
    "kom": 1,
    "link": "https://youtu.be/S1JZRmy88i8"
   },
@@ -75,8 +75,8 @@
    "tytul": "„Jutro sprawdzian? Weź, to krajówka. Nie zaśniesz do rana.” Tak to cz…",
    "kom": 1,
    "link": "https://www.instagram.com/reel/Dg-aNfrCVU6/",
-   "wysw": 4123,
-   "zapis": 23,
+   "wysw": 4240,
+   "zapis": 26,
    "udost": 301,
    "sr_s": 22
   },
@@ -85,7 +85,7 @@
    "platforma": "YT",
    "data": "2026-12-15",
    "tytul": "„Weź, to krajówka” przed sprawdzianem. Co robi amfetamina #shorts",
-   "wysw": 216,
+   "wysw": 327,
    "kom": 2,
    "link": "https://youtu.be/FzRfMDac-4k"
   },
@@ -94,7 +94,7 @@
    "platforma": "YT",
    "data": "2026-12-14",
    "tytul": "Co gdyby Polska wyszła z Unii? Sprawdziłem Twój portfel #shorts",
-   "wysw": 2236,
+   "wysw": 2311,
    "kom": 21,
    "link": "https://youtu.be/21nD8m-3KHc"
   },
@@ -105,7 +105,7 @@
    "tytul": "Co gdyby Polska dziś wyszła z Unii? Sprawdziłem, ile kosztowałoby to…",
    "kom": 7,
    "link": "https://www.instagram.com/reel/Dg71VMoCL5i/",
-   "wysw": 2073,
+   "wysw": 2082,
    "zapis": 2,
    "udost": 0,
    "sr_s": 23
@@ -129,7 +129,7 @@
    "tytul": "„Siema mordzia, strzelimy po browarku?” Tak to się często zaczyna 👇",
    "kom": 3,
    "link": "https://www.instagram.com/reel/Dg0G9ozFhGb/",
-   "wysw": 2759,
+   "wysw": 2772,
    "zapis": 6,
    "udost": 87,
    "sr_s": 18
@@ -195,9 +195,9 @@
    "tytul": "Paliłeś zioło w liceum? Twoje dziecko może trafić na coś dużo mocniej…",
    "kom": 14,
    "link": "https://www.instagram.com/reel/DgsYiq1iTYR/",
-   "wysw": 5395,
+   "wysw": 5418,
    "zapis": 19,
-   "udost": 143,
+   "udost": 144,
    "sr_s": 20
   },
   {
@@ -236,7 +236,7 @@
    "platforma": "YT",
    "data": "2026-12-08",
    "tytul": "Statki nad głową, Ty pod dnem. Jak zbudowano tunel pod Świną? #shorts",
-   "wysw": 760,
+   "wysw": 761,
    "kom": 1,
    "link": "https://youtu.be/h9NkMtvsEMY"
   },
@@ -256,7 +256,7 @@
    "platforma": "YT",
    "data": "2026-12-08",
    "tytul": "Marihuana mocniejsza, niż myślisz. Co dziś może trafić do Twojego dzi…",
-   "wysw": 522,
+   "wysw": 524,
    "kom": 2,
    "link": "https://youtu.be/KoDFVe8CV40"
   },
@@ -278,7 +278,7 @@
    "tytul": "Emerytura z Norwegii: podatku dwa razy nie zapłacisz. Ale w kwietniu…",
    "kom": 1,
    "link": "https://www.instagram.com/reel/Dgpz0URDyFm/",
-   "wysw": 1184,
+   "wysw": 1185,
    "zapis": 2,
    "udost": 2,
    "sr_s": 17
@@ -639,5 +639,7 @@
    "stan": "czeka"
   }
  ],
- "bledy": []
+ "bledy": [
+  "KOM IG PF: ConnectionResetError [Errno 54] Connection reset by peer"
+ ]
 }
