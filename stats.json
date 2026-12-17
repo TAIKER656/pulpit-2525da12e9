@@ -5,6 +5,9 @@
  "kanaly": {
   "PF": {
    "nazwa": "Pasywna fikcja",
+   "yt": {
+    "subs": 48
+   },
    "ig": {
     "obserw": 182
    }
@@ -61,7 +64,7 @@
    "platforma": "YT",
    "data": "2026-12-16",
    "tytul": "Co siedzi w wycięciu MacBooka? Kamera, czujnik i dioda #shorts",
-   "wysw": 926,
+   "wysw": 927,
    "kom": 1,
    "link": "https://youtu.be/UhNeQFvi1fo"
   },
@@ -76,6 +79,15 @@
    "zapis": 8,
    "udost": 31,
    "sr_s": 16
+  },
+  {
+   "kanal": "PF",
+   "platforma": "YT",
+   "data": "2026-12-16",
+   "tytul": "Norgespris wygasa 31.12. Zamów od nowa, nowy termin 20 stycznia #shor…",
+   "wysw": 191,
+   "kom": 1,
+   "link": "https://youtu.be/S1JZRmy88i8"
   },
   {
    "kanal": "SZ",
@@ -294,6 +306,15 @@
   },
   {
    "kanal": "PF",
+   "platforma": "YT",
+   "data": "2026-12-07",
+   "tytul": "Emerytura z Norwegii: podatek dwa razy? Nie. Ale w kwietniu dopłata 1…",
+   "wysw": 116,
+   "kom": 1,
+   "link": "https://youtu.be/c-yyu9enH1w"
+  },
+  {
+   "kanal": "PF",
    "platforma": "FB",
    "data": "2026-12-04",
    "tytul": "Ile zostaje po mieszkaniu",
@@ -316,11 +337,20 @@
    "sr_s": 22
   },
   {
+   "kanal": "PF",
+   "platforma": "YT",
+   "data": "2026-12-04",
+   "tytul": "Ile zostaje z wypłaty w Norwegii po mieszkaniu? Pokój, Bergen, Oslo #…",
+   "wysw": 1168,
+   "kom": 3,
+   "link": "https://youtu.be/NUEwA0c5T68"
+  },
+  {
    "kanal": "TTD",
    "platforma": "YT",
    "data": "2026-12-03",
    "tytul": "Ta rura omija Rosję i niesie ok. 40% polskiego gazu. Jak działa Balti…",
-   "wysw": 31295,
+   "wysw": 31296,
    "kom": 30,
    "link": "https://youtu.be/7bnX13oTV7A"
   },
@@ -652,7 +682,5 @@
    "stan": "czeka"
   }
  ],
- "bledy": [
-  "YT PF: URLError <urlopen error [Errno 8] nodename nor servname provided, or not known>"
- ]
+ "bledy": []
 }
