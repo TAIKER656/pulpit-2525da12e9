@@ -1,13 +1,10 @@
 {
- "aktualizacja": "2026-12-17 18:10",
+ "aktualizacja": "2026-12-17 22:11",
  "okno_dni": 14,
  "fb_zrodlo": "reczne 12.12 13:10 (Business Suite)",
  "kanaly": {
   "PF": {
    "nazwa": "Pasywna fikcja",
-   "yt": {
-    "subs": 48
-   },
    "ig": {
     "obserw": 182
    }
@@ -18,13 +15,13 @@
     "subs": 37
    },
    "ig": {
-    "obserw": 413
+    "obserw": 417
    }
   },
   "LCB": {
    "nazwa": "Linia Czasu B",
    "yt": {
-    "subs": 37
+    "subs": 39
    },
    "ig": {
     "obserw": 24
@@ -40,31 +37,31 @@
  "rolki": [
   {
    "kanal": "LCB",
+   "platforma": "YT",
+   "data": "2026-12-17",
+   "tytul": "Co gdyby Unia nie zamknęła nam zakładów? Sprawdziłem, kto to zrobił #…",
+   "wysw": 431,
+   "kom": 2,
+   "link": "https://youtu.be/al7FHnyr-nk"
+  },
+  {
+   "kanal": "LCB",
    "platforma": "IG",
    "data": "2026-12-17",
    "tytul": "Co gdyby Unia nie zamknęła nam zakładów? Sprawdziłem, kto naprawdę je…",
    "kom": 1,
    "link": "https://www.instagram.com/reel/DhDjvIuE9-L/",
-   "wysw": 130,
+   "wysw": 169,
    "zapis": 1,
    "udost": 0,
-   "sr_s": 17
-  },
-  {
-   "kanal": "LCB",
-   "platforma": "YT",
-   "data": "2026-12-17",
-   "tytul": "Co gdyby Unia nie zamknęła nam zakładów? Sprawdziłem, kto to zrobił #…",
-   "wysw": 0,
-   "kom": 1,
-   "link": "https://youtu.be/al7FHnyr-nk"
+   "sr_s": 20
   },
   {
    "kanal": "TTD",
    "platforma": "YT",
    "data": "2026-12-16",
    "tytul": "Co siedzi w wycięciu MacBooka? Kamera, czujnik i dioda #shorts",
-   "wysw": 898,
+   "wysw": 926,
    "kom": 1,
    "link": "https://youtu.be/UhNeQFvi1fo"
   },
@@ -75,19 +72,10 @@
    "tytul": "",
    "kom": 0,
    "link": "https://www.instagram.com/reel/DhA-7SFnKLW/",
-   "wysw": 809,
+   "wysw": 822,
    "zapis": 8,
    "udost": 31,
    "sr_s": 16
-  },
-  {
-   "kanal": "PF",
-   "platforma": "YT",
-   "data": "2026-12-16",
-   "tytul": "Norgespris wygasa 31.12. Zamów od nowa, nowy termin 20 stycznia #shor…",
-   "wysw": 191,
-   "kom": 1,
-   "link": "https://youtu.be/S1JZRmy88i8"
   },
   {
    "kanal": "SZ",
@@ -96,8 +84,8 @@
    "tytul": "„Jutro sprawdzian? Weź, to krajówka. Nie zaśniesz do rana.” Tak to cz…",
    "kom": 1,
    "link": "https://www.instagram.com/reel/Dg-aNfrCVU6/",
-   "wysw": 4466,
-   "zapis": 26,
+   "wysw": 4537,
+   "zapis": 27,
    "udost": 330,
    "sr_s": 22
   },
@@ -106,7 +94,7 @@
    "platforma": "YT",
    "data": "2026-12-15",
    "tytul": "„Weź, to krajówka” przed sprawdzianem. Co robi amfetamina #shorts",
-   "wysw": 445,
+   "wysw": 450,
    "kom": 3,
    "link": "https://youtu.be/FzRfMDac-4k"
   },
@@ -115,7 +103,7 @@
    "platforma": "YT",
    "data": "2026-12-14",
    "tytul": "Co gdyby Polska wyszła z Unii? Sprawdziłem Twój portfel #shorts",
-   "wysw": 2441,
+   "wysw": 2456,
    "kom": 23,
    "link": "https://youtu.be/21nD8m-3KHc"
   },
@@ -126,7 +114,7 @@
    "tytul": "Co gdyby Polska dziś wyszła z Unii? Sprawdziłem, ile kosztowałoby to…",
    "kom": 7,
    "link": "https://www.instagram.com/reel/Dg71VMoCL5i/",
-   "wysw": 2084,
+   "wysw": 2085,
    "zapis": 2,
    "udost": 0,
    "sr_s": 23
@@ -150,7 +138,7 @@
    "tytul": "„Siema mordzia, strzelimy po browarku?” Tak to się często zaczyna 👇",
    "kom": 3,
    "link": "https://www.instagram.com/reel/Dg0G9ozFhGb/",
-   "wysw": 2803,
+   "wysw": 2819,
    "zapis": 6,
    "udost": 87,
    "sr_s": 19
@@ -216,9 +204,9 @@
    "tytul": "Paliłeś zioło w liceum? Twoje dziecko może trafić na coś dużo mocniej…",
    "kom": 15,
    "link": "https://www.instagram.com/reel/DgsYiq1iTYR/",
-   "wysw": 5544,
+   "wysw": 5564,
    "zapis": 21,
-   "udost": 147,
+   "udost": 150,
    "sr_s": 20
   },
   {
@@ -277,7 +265,7 @@
    "platforma": "YT",
    "data": "2026-12-08",
    "tytul": "Marihuana mocniejsza, niż myślisz. Co dziś może trafić do Twojego dzi…",
-   "wysw": 525,
+   "wysw": 527,
    "kom": 2,
    "link": "https://youtu.be/KoDFVe8CV40"
   },
@@ -306,15 +294,6 @@
   },
   {
    "kanal": "PF",
-   "platforma": "YT",
-   "data": "2026-12-07",
-   "tytul": "Emerytura z Norwegii: podatek dwa razy? Nie. Ale w kwietniu dopłata 1…",
-   "wysw": 116,
-   "kom": 1,
-   "link": "https://youtu.be/c-yyu9enH1w"
-  },
-  {
-   "kanal": "PF",
    "platforma": "FB",
    "data": "2026-12-04",
    "tytul": "Ile zostaje po mieszkaniu",
@@ -335,15 +314,6 @@
    "zapis": 0,
    "udost": 0,
    "sr_s": 22
-  },
-  {
-   "kanal": "PF",
-   "platforma": "YT",
-   "data": "2026-12-04",
-   "tytul": "Ile zostaje z wypłaty w Norwegii po mieszkaniu? Pokój, Bergen, Oslo #…",
-   "wysw": 1168,
-   "kom": 3,
-   "link": "https://youtu.be/NUEwA0c5T68"
   },
   {
    "kanal": "TTD",
@@ -395,6 +365,17 @@
   }
  ],
  "komentarze": [
+  {
+   "kanal": "LCB",
+   "platforma": "YT",
+   "czas": "2026-12-17T21:06:28Z",
+   "autor": "W.",
+   "tekst": "Niebyło przekształcenie tylko rozkradanie przeciębiorstw rozkradli cały majątek",
+   "film": "Co gdyby Unia nie zamknęła nam zakładów? Sprawdzi…",
+   "odp": false,
+   "link": "https://www.youtube.com/watch?v=al7FHnyr-nk&lc=UgyF08TzefpKzWElxLt4AaABAg",
+   "stan": "czeka"
+  },
   {
    "kanal": "LCB",
    "platforma": "YT",
@@ -671,5 +652,7 @@
    "stan": "czeka"
   }
  ],
- "bledy": []
+ "bledy": [
+  "YT PF: URLError <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+ ]
 }
