@@ -1,5 +1,5 @@
 {
- "aktualizacja": "2026-12-17 13:10",
+ "aktualizacja": "2026-12-17 18:10",
  "okno_dni": 14,
  "fb_zrodlo": "reczne 12.12 13:10 (Business Suite)",
  "kanaly": {
@@ -9,7 +9,7 @@
     "subs": 48
    },
    "ig": {
-    "obserw": 181
+    "obserw": 182
    }
   },
   "SZ": {
@@ -18,7 +18,7 @@
     "subs": 37
    },
    "ig": {
-    "obserw": 410
+    "obserw": 413
    }
   },
   "LCB": {
@@ -39,11 +39,32 @@
  },
  "rolki": [
   {
+   "kanal": "LCB",
+   "platforma": "IG",
+   "data": "2026-12-17",
+   "tytul": "Co gdyby Unia nie zamknęła nam zakładów? Sprawdziłem, kto naprawdę je…",
+   "kom": 1,
+   "link": "https://www.instagram.com/reel/DhDjvIuE9-L/",
+   "wysw": 130,
+   "zapis": 1,
+   "udost": 0,
+   "sr_s": 17
+  },
+  {
+   "kanal": "LCB",
+   "platforma": "YT",
+   "data": "2026-12-17",
+   "tytul": "Co gdyby Unia nie zamknęła nam zakładów? Sprawdziłem, kto to zrobił #…",
+   "wysw": 0,
+   "kom": 1,
+   "link": "https://youtu.be/al7FHnyr-nk"
+  },
+  {
    "kanal": "TTD",
    "platforma": "YT",
    "data": "2026-12-16",
    "tytul": "Co siedzi w wycięciu MacBooka? Kamera, czujnik i dioda #shorts",
-   "wysw": 881,
+   "wysw": 897,
    "kom": 1,
    "link": "https://youtu.be/UhNeQFvi1fo"
   },
@@ -54,17 +75,17 @@
    "tytul": "",
    "kom": 0,
    "link": "https://www.instagram.com/reel/DhA-7SFnKLW/",
-   "wysw": 677,
-   "zapis": 4,
-   "udost": 27,
-   "sr_s": 14
+   "wysw": 809,
+   "zapis": 8,
+   "udost": 31,
+   "sr_s": 16
   },
   {
    "kanal": "PF",
    "platforma": "YT",
    "data": "2026-12-16",
    "tytul": "Norgespris wygasa 31.12. Zamów od nowa, nowy termin 20 stycznia #shor…",
-   "wysw": 192,
+   "wysw": 193,
    "kom": 1,
    "link": "https://youtu.be/S1JZRmy88i8"
   },
@@ -75,9 +96,9 @@
    "tytul": "„Jutro sprawdzian? Weź, to krajówka. Nie zaśniesz do rana.” Tak to cz…",
    "kom": 1,
    "link": "https://www.instagram.com/reel/Dg-aNfrCVU6/",
-   "wysw": 4394,
+   "wysw": 4466,
    "zapis": 26,
-   "udost": 315,
+   "udost": 330,
    "sr_s": 22
   },
   {
@@ -85,7 +106,7 @@
    "platforma": "YT",
    "data": "2026-12-15",
    "tytul": "„Weź, to krajówka” przed sprawdzianem. Co robi amfetamina #shorts",
-   "wysw": 413,
+   "wysw": 440,
    "kom": 3,
    "link": "https://youtu.be/FzRfMDac-4k"
   },
@@ -94,8 +115,8 @@
    "platforma": "YT",
    "data": "2026-12-14",
    "tytul": "Co gdyby Polska wyszła z Unii? Sprawdziłem Twój portfel #shorts",
-   "wysw": 2422,
-   "kom": 22,
+   "wysw": 2441,
+   "kom": 23,
    "link": "https://youtu.be/21nD8m-3KHc"
   },
   {
@@ -129,7 +150,7 @@
    "tytul": "„Siema mordzia, strzelimy po browarku?” Tak to się często zaczyna 👇",
    "kom": 3,
    "link": "https://www.instagram.com/reel/Dg0G9ozFhGb/",
-   "wysw": 2788,
+   "wysw": 2803,
    "zapis": 6,
    "udost": 87,
    "sr_s": 19
@@ -195,9 +216,9 @@
    "tytul": "Paliłeś zioło w liceum? Twoje dziecko może trafić na coś dużo mocniej…",
    "kom": 15,
    "link": "https://www.instagram.com/reel/DgsYiq1iTYR/",
-   "wysw": 5472,
-   "zapis": 20,
-   "udost": 144,
+   "wysw": 5544,
+   "zapis": 21,
+   "udost": 147,
    "sr_s": 20
   },
   {
@@ -236,7 +257,7 @@
    "platforma": "YT",
    "data": "2026-12-08",
    "tytul": "Statki nad głową, Ty pod dnem. Jak zbudowano tunel pod Świną? #shorts",
-   "wysw": 761,
+   "wysw": 762,
    "kom": 1,
    "link": "https://youtu.be/h9NkMtvsEMY"
   },
@@ -278,7 +299,7 @@
    "tytul": "Emerytura z Norwegii: podatku dwa razy nie zapłacisz. Ale w kwietniu…",
    "kom": 1,
    "link": "https://www.instagram.com/reel/Dgpz0URDyFm/",
-   "wysw": 1186,
+   "wysw": 1187,
    "zapis": 2,
    "udost": 2,
    "sr_s": 17
@@ -310,7 +331,7 @@
    "tytul": "Minimalna stawka na budowie w Norwegii to ok. 34 500 koron na rękę. I…",
    "kom": 1,
    "link": "https://www.instagram.com/reel/DgiFav0HIDI/",
-   "wysw": 1592,
+   "wysw": 1594,
    "zapis": 0,
    "udost": 0,
    "sr_s": 22
@@ -381,9 +402,9 @@
    "autor": "I.",
    "tekst": "Ile wzięła Unia.  Ile wzięły Niemcy",
    "film": "Co gdyby Polska wyszła z Unii? Sprawdziłem Twój p…",
-   "odp": false,
+   "odp": true,
    "link": "https://www.youtube.com/watch?v=21nD8m-3KHc&lc=UgxI29LWYdRIb3DGym94AaABAg",
-   "stan": "czeka"
+   "stan": "odp"
   },
   {
    "kanal": "SZ",
