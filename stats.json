@@ -1,5 +1,5 @@
 {
- "aktualizacja": "2026-12-17 22:11",
+ "aktualizacja": "2026-12-18 08:17",
  "okno_dni": 14,
  "fb_zrodlo": "reczne 12.12 13:10 (Business Suite)",
  "kanaly": {
@@ -9,7 +9,7 @@
     "subs": 48
    },
    "ig": {
-    "obserw": 182
+    "obserw": 183
    }
   },
   "SZ": {
@@ -18,7 +18,7 @@
     "subs": 37
    },
    "ig": {
-    "obserw": 417
+    "obserw": 421
    }
   },
   "LCB": {
@@ -27,7 +27,7 @@
     "subs": 39
    },
    "ig": {
-    "obserw": 24
+    "obserw": 25
    }
   },
   "TTD": {
@@ -43,8 +43,8 @@
    "platforma": "YT",
    "data": "2026-12-17",
    "tytul": "Co gdyby Unia nie zamknęła nam zakładów? Sprawdziłem, kto to zrobił #…",
-   "wysw": 431,
-   "kom": 2,
+   "wysw": 992,
+   "kom": 4,
    "link": "https://youtu.be/al7FHnyr-nk"
   },
   {
@@ -54,17 +54,17 @@
    "tytul": "Co gdyby Unia nie zamknęła nam zakładów? Sprawdziłem, kto naprawdę je…",
    "kom": 1,
    "link": "https://www.instagram.com/reel/DhDjvIuE9-L/",
-   "wysw": 169,
+   "wysw": 598,
    "zapis": 1,
    "udost": 0,
-   "sr_s": 20
+   "sr_s": 23
   },
   {
    "kanal": "TTD",
    "platforma": "YT",
    "data": "2026-12-16",
    "tytul": "Co siedzi w wycięciu MacBooka? Kamera, czujnik i dioda #shorts",
-   "wysw": 927,
+   "wysw": 952,
    "kom": 1,
    "link": "https://youtu.be/UhNeQFvi1fo"
   },
@@ -75,7 +75,7 @@
    "tytul": "",
    "kom": 0,
    "link": "https://www.instagram.com/reel/DhA-7SFnKLW/",
-   "wysw": 822,
+   "wysw": 827,
    "zapis": 8,
    "udost": 31,
    "sr_s": 16
@@ -96,9 +96,9 @@
    "tytul": "„Jutro sprawdzian? Weź, to krajówka. Nie zaśniesz do rana.” Tak to cz…",
    "kom": 1,
    "link": "https://www.instagram.com/reel/Dg-aNfrCVU6/",
-   "wysw": 4537,
+   "wysw": 4612,
    "zapis": 27,
-   "udost": 330,
+   "udost": 350,
    "sr_s": 22
   },
   {
@@ -106,7 +106,7 @@
    "platforma": "YT",
    "data": "2026-12-15",
    "tytul": "„Weź, to krajówka” przed sprawdzianem. Co robi amfetamina #shorts",
-   "wysw": 450,
+   "wysw": 451,
    "kom": 3,
    "link": "https://youtu.be/FzRfMDac-4k"
   },
@@ -115,7 +115,7 @@
    "platforma": "YT",
    "data": "2026-12-14",
    "tytul": "Co gdyby Polska wyszła z Unii? Sprawdziłem Twój portfel #shorts",
-   "wysw": 2456,
+   "wysw": 2501,
    "kom": 23,
    "link": "https://youtu.be/21nD8m-3KHc"
   },
@@ -150,7 +150,7 @@
    "tytul": "„Siema mordzia, strzelimy po browarku?” Tak to się często zaczyna 👇",
    "kom": 3,
    "link": "https://www.instagram.com/reel/Dg0G9ozFhGb/",
-   "wysw": 2819,
+   "wysw": 2833,
    "zapis": 6,
    "udost": 87,
    "sr_s": 19
@@ -216,9 +216,9 @@
    "tytul": "Paliłeś zioło w liceum? Twoje dziecko może trafić na coś dużo mocniej…",
    "kom": 15,
    "link": "https://www.instagram.com/reel/DgsYiq1iTYR/",
-   "wysw": 5564,
+   "wysw": 5585,
    "zapis": 21,
-   "udost": 150,
+   "udost": 159,
    "sr_s": 20
   },
   {
@@ -248,7 +248,7 @@
    "platforma": "YT",
    "data": "2026-12-08",
    "tytul": "Co gdyby Królewiec należał do Polski? Poczdam 1945 #shorts",
-   "wysw": 1303,
+   "wysw": 1304,
    "kom": 1,
    "link": "https://youtu.be/uS9qrn9c6Ww"
   },
@@ -257,7 +257,7 @@
    "platforma": "YT",
    "data": "2026-12-08",
    "tytul": "Statki nad głową, Ty pod dnem. Jak zbudowano tunel pod Świną? #shorts",
-   "wysw": 762,
+   "wysw": 765,
    "kom": 1,
    "link": "https://youtu.be/h9NkMtvsEMY"
   },
@@ -347,15 +347,6 @@
   },
   {
    "kanal": "TTD",
-   "platforma": "YT",
-   "data": "2026-12-03",
-   "tytul": "Ta rura omija Rosję i niesie ok. 40% polskiego gazu. Jak działa Balti…",
-   "wysw": 31296,
-   "kom": 30,
-   "link": "https://youtu.be/7bnX13oTV7A"
-  },
-  {
-   "kanal": "TTD",
    "platforma": "FB",
    "data": "2026-12-03",
    "tytul": "Baltic Pipe: rura, która omija Rosję",
@@ -371,30 +362,20 @@
    "sr_s": 17,
    "udost": 3,
    "kom": 2
-  },
-  {
-   "kanal": "LCB",
-   "platforma": "YT",
-   "data": "2026-12-03",
-   "tytul": "Co gdyby Polska sama sprzedawała węgiel? Tajny protokół z 1945 #shorts",
-   "wysw": 1563,
-   "kom": 1,
-   "link": "https://youtu.be/qzkbIh_Tupg"
-  },
-  {
-   "kanal": "LCB",
-   "platforma": "IG",
-   "data": "2026-12-03",
-   "tytul": "Co gdyby Polska po wojnie sama sprzedawała węgiel? Pod filmem o Unii…",
-   "kom": 0,
-   "link": "https://www.instagram.com/reel/DgfgnqPCnL_/",
-   "wysw": 1308,
-   "zapis": 2,
-   "udost": 1,
-   "sr_s": 33
   }
  ],
  "komentarze": [
+  {
+   "kanal": "LCB",
+   "platforma": "YT",
+   "czas": "2026-12-18T07:12:14Z",
+   "autor": "G.",
+   "tekst": "Nie my produkujemy tylko obcy my tylko jestesmy siłą roboczą",
+   "film": "Co gdyby Unia nie zamknęła nam zakładów? Sprawdzi…",
+   "odp": false,
+   "link": "https://www.youtube.com/watch?v=al7FHnyr-nk&lc=Ugw8chfWFejAW_F_2wZ4AaABAg",
+   "stan": "czeka"
+  },
   {
    "kanal": "LCB",
    "platforma": "YT",
@@ -402,9 +383,9 @@
    "autor": "W.",
    "tekst": "Niebyło przekształcenie tylko rozkradanie przeciębiorstw rozkradli cały majątek",
    "film": "Co gdyby Unia nie zamknęła nam zakładów? Sprawdzi…",
-   "odp": false,
+   "odp": true,
    "link": "https://www.youtube.com/watch?v=al7FHnyr-nk&lc=UgyF08TzefpKzWElxLt4AaABAg",
-   "stan": "czeka"
+   "stan": "odp"
   },
   {
    "kanal": "LCB",
