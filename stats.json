@@ -1,5 +1,5 @@
 {
- "aktualizacja": "2026-12-18 13:18",
+ "aktualizacja": "2026-12-18 18:10",
  "okno_dni": 14,
  "fb_zrodlo": "reczne 12.12 13:10 (Business Suite)",
  "kanaly": {
@@ -18,7 +18,7 @@
     "subs": 37
    },
    "ig": {
-    "obserw": 423
+    "obserw": 428
    }
   },
   "LCB": {
@@ -39,11 +39,53 @@
  },
  "rolki": [
   {
+   "kanal": "SZ",
+   "platforma": "IG",
+   "data": "2026-12-18",
+   "tytul": "„Weź to. Jak będziesz zmęczony, to ci pomoże.” Kumpel chce pomóc i da…",
+   "kom": 1,
+   "link": "https://www.instagram.com/reel/DhGIjIZD91e/",
+   "wysw": 348,
+   "zapis": 0,
+   "udost": 0,
+   "sr_s": 13
+  },
+  {
+   "kanal": "PF",
+   "platforma": "IG",
+   "data": "2026-12-18",
+   "tytul": "Wysyłasz pieniądze rodzinie na święta? Masz czas do środy 23 grudnia 👇",
+   "kom": 1,
+   "link": "https://www.instagram.com/reel/DhGIlV8lOfB/",
+   "wysw": 41,
+   "zapis": 0,
+   "udost": 0,
+   "sr_s": 9
+  },
+  {
+   "kanal": "PF",
+   "platforma": "YT",
+   "data": "2026-12-18",
+   "tytul": "Przelew z Norwegii do Polski na święta: wyślij do 23 grudnia #shorts",
+   "wysw": 4,
+   "kom": 1,
+   "link": "https://youtu.be/aRQmeCNkTPY"
+  },
+  {
+   "kanal": "SZ",
+   "platforma": "YT",
+   "data": "2026-12-18",
+   "tytul": "„Weź, to ci pomoże”. Lek kumpla na ADHD przed maturą #shorts",
+   "wysw": 1,
+   "kom": 1,
+   "link": "https://youtu.be/Ik9qrxffMFk"
+  },
+  {
    "kanal": "LCB",
    "platforma": "YT",
    "data": "2026-12-17",
    "tytul": "Co gdyby Unia nie zamknęła nam zakładów? Sprawdziłem, kto to zrobił #…",
-   "wysw": 1131,
+   "wysw": 1209,
    "kom": 4,
    "link": "https://youtu.be/al7FHnyr-nk"
   },
@@ -52,9 +94,9 @@
    "platforma": "IG",
    "data": "2026-12-17",
    "tytul": "Co gdyby Unia nie zamknęła nam zakładów? Sprawdziłem, kto naprawdę je…",
-   "kom": 1,
+   "kom": 2,
    "link": "https://www.instagram.com/reel/DhDjvIuE9-L/",
-   "wysw": 1049,
+   "wysw": 1132,
    "zapis": 5,
    "udost": 0,
    "sr_s": 24
@@ -64,7 +106,7 @@
    "platforma": "YT",
    "data": "2026-12-16",
    "tytul": "Co siedzi w wycięciu MacBooka? Kamera, czujnik i dioda #shorts",
-   "wysw": 961,
+   "wysw": 966,
    "kom": 1,
    "link": "https://youtu.be/UhNeQFvi1fo"
   },
@@ -75,7 +117,7 @@
    "tytul": "",
    "kom": 0,
    "link": "https://www.instagram.com/reel/DhA-7SFnKLW/",
-   "wysw": 827,
+   "wysw": 833,
    "zapis": 8,
    "udost": 31,
    "sr_s": 16
@@ -96,9 +138,9 @@
    "tytul": "„Jutro sprawdzian? Weź, to krajówka. Nie zaśniesz do rana.” Tak to cz…",
    "kom": 1,
    "link": "https://www.instagram.com/reel/Dg-aNfrCVU6/",
-   "wysw": 4739,
-   "zapis": 27,
-   "udost": 351,
+   "wysw": 4866,
+   "zapis": 28,
+   "udost": 361,
    "sr_s": 22
   },
   {
@@ -106,7 +148,7 @@
    "platforma": "YT",
    "data": "2026-12-15",
    "tytul": "„Weź, to krajówka” przed sprawdzianem. Co robi amfetamina #shorts",
-   "wysw": 451,
+   "wysw": 454,
    "kom": 3,
    "link": "https://youtu.be/FzRfMDac-4k"
   },
@@ -115,7 +157,7 @@
    "platforma": "YT",
    "data": "2026-12-14",
    "tytul": "Co gdyby Polska wyszła z Unii? Sprawdziłem Twój portfel #shorts",
-   "wysw": 2522,
+   "wysw": 2540,
    "kom": 23,
    "link": "https://youtu.be/21nD8m-3KHc"
   },
@@ -124,9 +166,9 @@
    "platforma": "IG",
    "data": "2026-12-14",
    "tytul": "Co gdyby Polska dziś wyszła z Unii? Sprawdziłem, ile kosztowałoby to…",
-   "kom": 7,
+   "kom": 8,
    "link": "https://www.instagram.com/reel/Dg71VMoCL5i/",
-   "wysw": 2085,
+   "wysw": 2091,
    "zapis": 2,
    "udost": 0,
    "sr_s": 23
@@ -150,7 +192,7 @@
    "tytul": "„Siema mordzia, strzelimy po browarku?” Tak to się często zaczyna 👇",
    "kom": 3,
    "link": "https://www.instagram.com/reel/Dg0G9ozFhGb/",
-   "wysw": 2843,
+   "wysw": 2851,
    "zapis": 6,
    "udost": 87,
    "sr_s": 19
@@ -216,7 +258,7 @@
    "tytul": "Paliłeś zioło w liceum? Twoje dziecko może trafić na coś dużo mocniej…",
    "kom": 15,
    "link": "https://www.instagram.com/reel/DgsYiq1iTYR/",
-   "wysw": 5596,
+   "wysw": 5623,
    "zapis": 21,
    "udost": 159,
    "sr_s": 20
@@ -238,7 +280,7 @@
    "tytul": "Co gdyby Królewiec należał do Polski? Jeździłbyś tam na weekend jak d…",
    "kom": 1,
    "link": "https://www.instagram.com/reel/DgsYooKlEjx/",
-   "wysw": 1519,
+   "wysw": 1520,
    "zapis": 0,
    "udost": 0,
    "sr_s": 20
@@ -299,7 +341,7 @@
    "tytul": "Emerytura z Norwegii: podatku dwa razy nie zapłacisz. Ale w kwietniu…",
    "kom": 1,
    "link": "https://www.instagram.com/reel/Dgpz0URDyFm/",
-   "wysw": 1187,
+   "wysw": 1188,
    "zapis": 2,
    "udost": 2,
    "sr_s": 17
@@ -331,7 +373,7 @@
    "tytul": "Minimalna stawka na budowie w Norwegii to ok. 34 500 koron na rękę. I…",
    "kom": 1,
    "link": "https://www.instagram.com/reel/DgiFav0HIDI/",
-   "wysw": 1594,
+   "wysw": 1595,
    "zapis": 0,
    "udost": 0,
    "sr_s": 22
