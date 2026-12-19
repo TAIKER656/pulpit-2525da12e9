@@ -1,5 +1,5 @@
 {
- "aktualizacja": "2026-12-18 18:10",
+ "aktualizacja": "2026-12-19 08:10",
  "okno_dni": 14,
  "fb_zrodlo": "reczne 12.12 13:10 (Business Suite)",
  "kanaly": {
@@ -9,7 +9,7 @@
     "subs": 48
    },
    "ig": {
-    "obserw": 183
+    "obserw": 184
    }
   },
   "SZ": {
@@ -18,7 +18,7 @@
     "subs": 37
    },
    "ig": {
-    "obserw": 428
+    "obserw": 435
    }
   },
   "LCB": {
@@ -27,7 +27,7 @@
     "subs": 39
    },
    "ig": {
-    "obserw": 26
+    "obserw": 27
    }
   },
   "TTD": {
@@ -43,12 +43,12 @@
    "platforma": "IG",
    "data": "2026-12-18",
    "tytul": "„Weź to. Jak będziesz zmęczony, to ci pomoże.” Kumpel chce pomóc i da…",
-   "kom": 1,
+   "kom": 2,
    "link": "https://www.instagram.com/reel/DhGIjIZD91e/",
-   "wysw": 348,
-   "zapis": 0,
-   "udost": 0,
-   "sr_s": 13
+   "wysw": 2070,
+   "zapis": 6,
+   "udost": 82,
+   "sr_s": 17
   },
   {
    "kanal": "PF",
@@ -57,36 +57,36 @@
    "tytul": "Wysyłasz pieniądze rodzinie na święta? Masz czas do środy 23 grudnia 👇",
    "kom": 1,
    "link": "https://www.instagram.com/reel/DhGIlV8lOfB/",
-   "wysw": 41,
+   "wysw": 164,
    "zapis": 0,
    "udost": 0,
-   "sr_s": 9
-  },
-  {
-   "kanal": "PF",
-   "platforma": "YT",
-   "data": "2026-12-18",
-   "tytul": "Przelew z Norwegii do Polski na święta: wyślij do 23 grudnia #shorts",
-   "wysw": 4,
-   "kom": 1,
-   "link": "https://youtu.be/aRQmeCNkTPY"
+   "sr_s": 10
   },
   {
    "kanal": "SZ",
    "platforma": "YT",
    "data": "2026-12-18",
    "tytul": "„Weź, to ci pomoże”. Lek kumpla na ADHD przed maturą #shorts",
-   "wysw": 1,
+   "wysw": 74,
    "kom": 1,
    "link": "https://youtu.be/Ik9qrxffMFk"
+  },
+  {
+   "kanal": "PF",
+   "platforma": "YT",
+   "data": "2026-12-18",
+   "tytul": "Przelew z Norwegii do Polski na święta: wyślij do 23 grudnia #shorts",
+   "wysw": 45,
+   "kom": 1,
+   "link": "https://youtu.be/aRQmeCNkTPY"
   },
   {
    "kanal": "LCB",
    "platforma": "YT",
    "data": "2026-12-17",
    "tytul": "Co gdyby Unia nie zamknęła nam zakładów? Sprawdziłem, kto to zrobił #…",
-   "wysw": 1209,
-   "kom": 4,
+   "wysw": 1251,
+   "kom": 5,
    "link": "https://youtu.be/al7FHnyr-nk"
   },
   {
@@ -96,8 +96,8 @@
    "tytul": "Co gdyby Unia nie zamknęła nam zakładów? Sprawdziłem, kto naprawdę je…",
    "kom": 2,
    "link": "https://www.instagram.com/reel/DhDjvIuE9-L/",
-   "wysw": 1132,
-   "zapis": 5,
+   "wysw": 1143,
+   "zapis": 6,
    "udost": 0,
    "sr_s": 24
   },
@@ -106,7 +106,7 @@
    "platforma": "YT",
    "data": "2026-12-16",
    "tytul": "Co siedzi w wycięciu MacBooka? Kamera, czujnik i dioda #shorts",
-   "wysw": 965,
+   "wysw": 980,
    "kom": 1,
    "link": "https://youtu.be/UhNeQFvi1fo"
   },
@@ -117,10 +117,10 @@
    "tytul": "",
    "kom": 0,
    "link": "https://www.instagram.com/reel/DhA-7SFnKLW/",
-   "wysw": 833,
+   "wysw": 836,
    "zapis": 8,
    "udost": 31,
-   "sr_s": 16
+   "sr_s": 15
   },
   {
    "kanal": "PF",
@@ -136,11 +136,11 @@
    "platforma": "IG",
    "data": "2026-12-15",
    "tytul": "„Jutro sprawdzian? Weź, to krajówka. Nie zaśniesz do rana.” Tak to cz…",
-   "kom": 1,
+   "kom": 2,
    "link": "https://www.instagram.com/reel/Dg-aNfrCVU6/",
-   "wysw": 4866,
+   "wysw": 5015,
    "zapis": 28,
-   "udost": 361,
+   "udost": 369,
    "sr_s": 22
   },
   {
@@ -157,7 +157,7 @@
    "platforma": "YT",
    "data": "2026-12-14",
    "tytul": "Co gdyby Polska wyszła z Unii? Sprawdziłem Twój portfel #shorts",
-   "wysw": 2540,
+   "wysw": 2543,
    "kom": 23,
    "link": "https://youtu.be/21nD8m-3KHc"
   },
@@ -168,7 +168,7 @@
    "tytul": "Co gdyby Polska dziś wyszła z Unii? Sprawdziłem, ile kosztowałoby to…",
    "kom": 8,
    "link": "https://www.instagram.com/reel/Dg71VMoCL5i/",
-   "wysw": 2091,
+   "wysw": 2092,
    "zapis": 2,
    "udost": 0,
    "sr_s": 23
@@ -192,9 +192,9 @@
    "tytul": "„Siema mordzia, strzelimy po browarku?” Tak to się często zaczyna 👇",
    "kom": 3,
    "link": "https://www.instagram.com/reel/Dg0G9ozFhGb/",
-   "wysw": 2851,
+   "wysw": 2881,
    "zapis": 6,
-   "udost": 87,
+   "udost": 91,
    "sr_s": 19
   },
   {
@@ -258,7 +258,7 @@
    "tytul": "Paliłeś zioło w liceum? Twoje dziecko może trafić na coś dużo mocniej…",
    "kom": 15,
    "link": "https://www.instagram.com/reel/DgsYiq1iTYR/",
-   "wysw": 5623,
+   "wysw": 5658,
    "zapis": 21,
    "udost": 159,
    "sr_s": 20
@@ -299,7 +299,7 @@
    "platforma": "YT",
    "data": "2026-12-08",
    "tytul": "Statki nad głową, Ty pod dnem. Jak zbudowano tunel pod Świną? #shorts",
-   "wysw": 765,
+   "wysw": 766,
    "kom": 1,
    "link": "https://youtu.be/h9NkMtvsEMY"
   },
@@ -341,7 +341,7 @@
    "tytul": "Emerytura z Norwegii: podatku dwa razy nie zapłacisz. Ale w kwietniu…",
    "kom": 1,
    "link": "https://www.instagram.com/reel/Dgpz0URDyFm/",
-   "wysw": 1188,
+   "wysw": 1189,
    "zapis": 2,
    "udost": 2,
    "sr_s": 17
@@ -365,27 +365,6 @@
    "udost": 21,
    "zapis": 0,
    "kom": 77
-  },
-  {
-   "kanal": "PF",
-   "platforma": "IG",
-   "data": "2026-12-04",
-   "tytul": "Minimalna stawka na budowie w Norwegii to ok. 34 500 koron na rękę. I…",
-   "kom": 1,
-   "link": "https://www.instagram.com/reel/DgiFav0HIDI/",
-   "wysw": 1595,
-   "zapis": 0,
-   "udost": 0,
-   "sr_s": 22
-  },
-  {
-   "kanal": "PF",
-   "platforma": "YT",
-   "data": "2026-12-04",
-   "tytul": "Ile zostaje z wypłaty w Norwegii po mieszkaniu? Pokój, Bergen, Oslo #…",
-   "wysw": 1168,
-   "kom": 3,
-   "link": "https://youtu.be/NUEwA0c5T68"
   },
   {
    "kanal": "TTD",
@@ -414,9 +393,9 @@
    "autor": "G.",
    "tekst": "Nie my produkujemy tylko obcy my tylko jestesmy siłą roboczą",
    "film": "Co gdyby Unia nie zamknęła nam zakładów? Sprawdzi…",
-   "odp": false,
+   "odp": true,
    "link": "https://www.youtube.com/watch?v=al7FHnyr-nk&lc=Ugw8chfWFejAW_F_2wZ4AaABAg",
-   "stan": "czeka"
+   "stan": "odp"
   },
   {
    "kanal": "LCB",
@@ -604,105 +583,6 @@
    "odp": false,
    "link": "https://www.youtube.com/watch?v=7bnX13oTV7A&lc=UgwPMiOJS7AZ9E_0CM54AaABAg",
    "stan": "hejt"
-  },
-  {
-   "kanal": "PF",
-   "platforma": "YT",
-   "czas": "2026-12-04T19:44:15Z",
-   "autor": "D.",
-   "tekst": "4.000",
-   "film": "Ile zostaje z wypłaty w Norwegii po mieszkaniu? P…",
-   "odp": true,
-   "link": "https://www.youtube.com/watch?v=NUEwA0c5T68&lc=Ugw5Nc2DMX--9xbVxP54AaABAg",
-   "stan": "odp"
-  },
-  {
-   "kanal": "TTD",
-   "platforma": "YT",
-   "czas": "2026-12-04T19:25:21Z",
-   "autor": "M.",
-   "tekst": "",
-   "film": "Ta rura omija Rosję i niesie ok. 40% polskiego ga…",
-   "odp": false,
-   "link": "https://www.youtube.com/watch?v=7bnX13oTV7A&lc=UgydrOqk9pM0rTgkuot4AaABAg",
-   "stan": "hejt"
-  },
-  {
-   "kanal": "TTD",
-   "platforma": "YT",
-   "czas": "2026-12-04T18:58:09Z",
-   "autor": "A.",
-   "tekst": "",
-   "film": "Ta rura omija Rosję i niesie ok. 40% polskiego ga…",
-   "odp": false,
-   "link": "https://www.youtube.com/watch?v=7bnX13oTV7A&lc=UgweoV7WDckCObq-3dZ4AaABAg",
-   "stan": "hejt"
-  },
-  {
-   "kanal": "TTD",
-   "platforma": "YT",
-   "czas": "2026-12-04T15:51:32Z",
-   "autor": "L.",
-   "tekst": "",
-   "film": "Ta rura omija Rosję i niesie ok. 40% polskiego ga…",
-   "odp": false,
-   "link": "https://www.youtube.com/watch?v=7bnX13oTV7A&lc=UgyuzA2w1zDJ8YQQEVR4AaABAg",
-   "stan": "hejt"
-  },
-  {
-   "kanal": "TTD",
-   "platforma": "YT",
-   "czas": "2026-12-04T11:08:30Z",
-   "autor": "A.",
-   "tekst": "Dlaczego kłamiesz że Rosja zakręciła gaz dla Polski .",
-   "film": "Ta rura omija Rosję i niesie ok. 40% polskiego ga…",
-   "odp": true,
-   "link": "https://www.youtube.com/watch?v=7bnX13oTV7A&lc=UgwYDXtfr7Bxpvo23wN4AaABAg",
-   "stan": "odp"
-  },
-  {
-   "kanal": "TTD",
-   "platforma": "YT",
-   "czas": "2026-12-04T11:02:02Z",
-   "autor": "W.",
-   "tekst": "",
-   "film": "Ta rura omija Rosję i niesie ok. 40% polskiego ga…",
-   "odp": false,
-   "link": "https://www.youtube.com/watch?v=7bnX13oTV7A&lc=Ugxyq58LLim4WuWLrpl4AaABAg",
-   "stan": "hejt"
-  },
-  {
-   "kanal": "TTD",
-   "platforma": "YT",
-   "czas": "2026-12-04T06:40:03Z",
-   "autor": "R.",
-   "tekst": "Wszystko fajnie, tylko czemu nadal płacimy tyle za gaz, że ogrzewanie wychodzi drożej jak węglem?",
-   "film": "Ta rura omija Rosję i niesie ok. 40% polskiego ga…",
-   "odp": true,
-   "link": "https://www.youtube.com/watch?v=7bnX13oTV7A&lc=Ugx3rmgKSTfuXNoiG_54AaABAg",
-   "stan": "odp"
-  },
-  {
-   "kanal": "TTD",
-   "platforma": "YT",
-   "czas": "2026-12-04T05:54:31Z",
-   "autor": "T.",
-   "tekst": "",
-   "film": "Ta rura omija Rosję i niesie ok. 40% polskiego ga…",
-   "odp": false,
-   "link": "https://www.youtube.com/watch?v=7bnX13oTV7A&lc=UgyV8NYgyfgXnRqsLQN4AaABAg",
-   "stan": "hejt"
-  },
-  {
-   "kanal": "TTD",
-   "platforma": "YT",
-   "czas": "2026-12-04T01:57:05Z",
-   "autor": "R.",
-   "tekst": "Tylko ile kosztuje",
-   "film": "Ta rura omija Rosję i niesie ok. 40% polskiego ga…",
-   "odp": false,
-   "link": "https://www.youtube.com/watch?v=7bnX13oTV7A&lc=UgxytmSjeXp3gD5oZeJ4AaABAg",
-   "stan": "czeka"
   }
  ],
  "bledy": []
