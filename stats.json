@@ -1,199 +1,22 @@
 {
- "aktualizacja": "2026-12-20 18:30",
+ "aktualizacja": "2026-12-20 23:18",
  "okno_dni": 14,
  "fb_zrodlo": "reczne 12.12 13:10 (Business Suite)",
  "kanaly": {
   "PF": {
-   "nazwa": "Pasywna fikcja",
-   "yt": {
-    "subs": 48
-   },
-   "ig": {
-    "obserw": 183
-   }
+   "nazwa": "Pasywna fikcja"
   },
   "SZ": {
-   "nazwa": "Strażnicy Zdrowia",
-   "yt": {
-    "subs": 37
-   },
-   "ig": {
-    "obserw": 445
-   }
+   "nazwa": "Strażnicy Zdrowia"
   },
   "LCB": {
-   "nazwa": "Linia Czasu B",
-   "yt": {
-    "subs": 39
-   },
-   "ig": {
-    "obserw": 27
-   }
+   "nazwa": "Linia Czasu B"
   },
   "TTD": {
-   "nazwa": "Tak to działa TV",
-   "yt": {
-    "subs": 65
-   }
+   "nazwa": "Tak to działa TV"
   }
  },
  "rolki": [
-  {
-   "kanal": "PF",
-   "platforma": "IG",
-   "data": "2026-12-20",
-   "tytul": "3 138 kr mniej podatku w roku. Tyle wychodzi od 1 stycznia przy pensj…",
-   "kom": 0,
-   "link": "https://www.instagram.com/reel/DhLSH3SHn1v/",
-   "wysw": 79,
-   "zapis": 0,
-   "udost": 0,
-   "sr_s": 4
-  },
-  {
-   "kanal": "PF",
-   "platforma": "YT",
-   "data": "2026-12-20",
-   "tytul": "Norwegia od 1 stycznia: podatek niższy o ok. 3 100 koron #shorts",
-   "wysw": 27,
-   "kom": 0,
-   "link": "https://youtu.be/2pKR2WoVxMU"
-  },
-  {
-   "kanal": "SZ",
-   "platforma": "IG",
-   "data": "2026-12-18",
-   "tytul": "„Weź to. Jak będziesz zmęczony, to ci pomoże.” Kumpel chce pomóc i da…",
-   "kom": 3,
-   "link": "https://www.instagram.com/reel/DhGIjIZD91e/",
-   "wysw": 2867,
-   "zapis": 10,
-   "udost": 117,
-   "sr_s": 18
-  },
-  {
-   "kanal": "SZ",
-   "platforma": "YT",
-   "data": "2026-12-18",
-   "tytul": "„Weź, to ci pomoże”. Lek kumpla na ADHD przed maturą #shorts",
-   "wysw": 361,
-   "kom": 1,
-   "link": "https://youtu.be/Ik9qrxffMFk"
-  },
-  {
-   "kanal": "PF",
-   "platforma": "IG",
-   "data": "2026-12-18",
-   "tytul": "Wysyłasz pieniądze rodzinie na święta? Masz czas do środy 23 grudnia 👇",
-   "kom": 1,
-   "link": "https://www.instagram.com/reel/DhGIlV8lOfB/",
-   "wysw": 183,
-   "zapis": 0,
-   "udost": 0,
-   "sr_s": 10
-  },
-  {
-   "kanal": "PF",
-   "platforma": "YT",
-   "data": "2026-12-18",
-   "tytul": "Przelew z Norwegii do Polski na święta: wyślij do 23 grudnia #shorts",
-   "wysw": 69,
-   "kom": 1,
-   "link": "https://youtu.be/aRQmeCNkTPY"
-  },
-  {
-   "kanal": "LCB",
-   "platforma": "YT",
-   "data": "2026-12-17",
-   "tytul": "Co gdyby Unia nie zamknęła nam zakładów? Sprawdziłem, kto to zrobił #…",
-   "wysw": 1255,
-   "kom": 5,
-   "link": "https://youtu.be/al7FHnyr-nk"
-  },
-  {
-   "kanal": "LCB",
-   "platforma": "IG",
-   "data": "2026-12-17",
-   "tytul": "Co gdyby Unia nie zamknęła nam zakładów? Sprawdziłem, kto naprawdę je…",
-   "kom": 4,
-   "link": "https://www.instagram.com/reel/DhDjvIuE9-L/",
-   "wysw": 1146,
-   "zapis": 6,
-   "udost": 0,
-   "sr_s": 24
-  },
-  {
-   "kanal": "TTD",
-   "platforma": "YT",
-   "data": "2026-12-16",
-   "tytul": "Co siedzi w wycięciu MacBooka? Kamera, czujnik i dioda #shorts",
-   "wysw": 997,
-   "kom": 1,
-   "link": "https://youtu.be/UhNeQFvi1fo"
-  },
-  {
-   "kanal": "PF",
-   "platforma": "IG",
-   "data": "2026-12-16",
-   "tytul": "",
-   "kom": 0,
-   "link": "https://www.instagram.com/reel/DhA-7SFnKLW/",
-   "wysw": 839,
-   "zapis": 8,
-   "udost": 31,
-   "sr_s": 15
-  },
-  {
-   "kanal": "PF",
-   "platforma": "YT",
-   "data": "2026-12-16",
-   "tytul": "Norgespris wygasa 31.12. Zamów od nowa, nowy termin 20 stycznia #shor…",
-   "wysw": 191,
-   "kom": 1,
-   "link": "https://youtu.be/S1JZRmy88i8"
-  },
-  {
-   "kanal": "SZ",
-   "platforma": "IG",
-   "data": "2026-12-15",
-   "tytul": "„Jutro sprawdzian? Weź, to krajówka. Nie zaśniesz do rana.” Tak to cz…",
-   "kom": 4,
-   "link": "https://www.instagram.com/reel/Dg-aNfrCVU6/",
-   "wysw": 5403,
-   "zapis": 28,
-   "udost": 371,
-   "sr_s": 22
-  },
-  {
-   "kanal": "SZ",
-   "platforma": "YT",
-   "data": "2026-12-15",
-   "tytul": "„Weź, to krajówka” przed sprawdzianem. Co robi amfetamina #shorts",
-   "wysw": 465,
-   "kom": 3,
-   "link": "https://youtu.be/FzRfMDac-4k"
-  },
-  {
-   "kanal": "LCB",
-   "platforma": "YT",
-   "data": "2026-12-14",
-   "tytul": "Co gdyby Polska wyszła z Unii? Sprawdziłem Twój portfel #shorts",
-   "wysw": 2545,
-   "kom": 23,
-   "link": "https://youtu.be/21nD8m-3KHc"
-  },
-  {
-   "kanal": "LCB",
-   "platforma": "IG",
-   "data": "2026-12-14",
-   "tytul": "Co gdyby Polska dziś wyszła z Unii? Sprawdziłem, ile kosztowałoby to…",
-   "kom": 9,
-   "link": "https://www.instagram.com/reel/Dg71VMoCL5i/",
-   "wysw": 2096,
-   "zapis": 2,
-   "udost": 0,
-   "sr_s": 23
-  },
   {
    "kanal": "PF",
    "platforma": "FB",
@@ -205,27 +28,6 @@
    "zapis": 56,
    "kom": 3,
    "link": "https://www.facebook.com/reel/1873172907035385"
-  },
-  {
-   "kanal": "SZ",
-   "platforma": "IG",
-   "data": "2026-12-11",
-   "tytul": "„Siema mordzia, strzelimy po browarku?” Tak to się często zaczyna 👇",
-   "kom": 3,
-   "link": "https://www.instagram.com/reel/Dg0G9ozFhGb/",
-   "wysw": 2931,
-   "zapis": 6,
-   "udost": 91,
-   "sr_s": 19
-  },
-  {
-   "kanal": "SZ",
-   "platforma": "YT",
-   "data": "2026-12-11",
-   "tytul": "„Strzelimy po browarku?” Tak to się zaczyna #shorts",
-   "wysw": 1181,
-   "kom": 2,
-   "link": "https://youtu.be/1IbTrGRs18Y"
   },
   {
    "kanal": "SZ",
@@ -273,18 +75,6 @@
    "kom": 2
   },
   {
-   "kanal": "SZ",
-   "platforma": "IG",
-   "data": "2026-12-08",
-   "tytul": "Paliłeś zioło w liceum? Twoje dziecko może trafić na coś dużo mocniej…",
-   "kom": 15,
-   "link": "https://www.instagram.com/reel/DgsYiq1iTYR/",
-   "wysw": 5752,
-   "zapis": 22,
-   "udost": 162,
-   "sr_s": 20
-  },
-  {
    "kanal": "TTD",
    "platforma": "FB",
    "data": "2026-12-08",
@@ -293,36 +83,6 @@
    "sr_s": 16,
    "udost": 0,
    "kom": 3
-  },
-  {
-   "kanal": "LCB",
-   "platforma": "IG",
-   "data": "2026-12-08",
-   "tytul": "Co gdyby Królewiec należał do Polski? Jeździłbyś tam na weekend jak d…",
-   "kom": 1,
-   "link": "https://www.instagram.com/reel/DgsYooKlEjx/",
-   "wysw": 1520,
-   "zapis": 0,
-   "udost": 0,
-   "sr_s": 20
-  },
-  {
-   "kanal": "LCB",
-   "platforma": "YT",
-   "data": "2026-12-08",
-   "tytul": "Co gdyby Królewiec należał do Polski? Poczdam 1945 #shorts",
-   "wysw": 1305,
-   "kom": 1,
-   "link": "https://youtu.be/uS9qrn9c6Ww"
-  },
-  {
-   "kanal": "TTD",
-   "platforma": "YT",
-   "data": "2026-12-08",
-   "tytul": "Statki nad głową, Ty pod dnem. Jak zbudowano tunel pod Świną? #shorts",
-   "wysw": 767,
-   "kom": 1,
-   "link": "https://youtu.be/h9NkMtvsEMY"
   },
   {
    "kanal": "PF",
@@ -336,15 +96,6 @@
    "kom": 1
   },
   {
-   "kanal": "SZ",
-   "platforma": "YT",
-   "data": "2026-12-08",
-   "tytul": "Marihuana mocniejsza, niż myślisz. Co dziś może trafić do Twojego dzi…",
-   "wysw": 530,
-   "kom": 2,
-   "link": "https://youtu.be/KoDFVe8CV40"
-  },
-  {
    "kanal": "PF",
    "platforma": "FB",
    "data": "2026-12-07",
@@ -354,27 +105,6 @@
    "udost": 108,
    "zapis": 2,
    "kom": 195
-  },
-  {
-   "kanal": "PF",
-   "platforma": "IG",
-   "data": "2026-12-07",
-   "tytul": "Emerytura z Norwegii: podatku dwa razy nie zapłacisz. Ale w kwietniu…",
-   "kom": 1,
-   "link": "https://www.instagram.com/reel/Dgpz0URDyFm/",
-   "wysw": 1189,
-   "zapis": 2,
-   "udost": 2,
-   "sr_s": 17
-  },
-  {
-   "kanal": "PF",
-   "platforma": "YT",
-   "data": "2026-12-07",
-   "tytul": "Emerytura z Norwegii: podatek dwa razy? Nie. Ale w kwietniu dopłata 1…",
-   "wysw": 118,
-   "kom": 1,
-   "link": "https://youtu.be/c-yyu9enH1w"
   },
   {
    "kanal": "PF",
@@ -406,207 +136,21 @@
    "kom": 2
   }
  ],
- "komentarze": [
-  {
-   "kanal": "LCB",
-   "platforma": "YT",
-   "czas": "2026-12-18T07:12:14Z",
-   "autor": "G.",
-   "tekst": "Nie my produkujemy tylko obcy my tylko jestesmy siłą roboczą",
-   "film": "Co gdyby Unia nie zamknęła nam zakładów? Sprawdzi…",
-   "odp": true,
-   "link": "https://www.youtube.com/watch?v=al7FHnyr-nk&lc=Ugw8chfWFejAW_F_2wZ4AaABAg",
-   "stan": "odp"
-  },
-  {
-   "kanal": "LCB",
-   "platforma": "YT",
-   "czas": "2026-12-17T21:06:28Z",
-   "autor": "W.",
-   "tekst": "Niebyło przekształcenie tylko rozkradanie przeciębiorstw rozkradli cały majątek",
-   "film": "Co gdyby Unia nie zamknęła nam zakładów? Sprawdzi…",
-   "odp": true,
-   "link": "https://www.youtube.com/watch?v=al7FHnyr-nk&lc=UgyF08TzefpKzWElxLt4AaABAg",
-   "stan": "odp"
-  },
-  {
-   "kanal": "LCB",
-   "platforma": "YT",
-   "czas": "2026-12-17T06:41:35Z",
-   "autor": "I.",
-   "tekst": "Ile wzięła Unia.  Ile wzięły Niemcy",
-   "film": "Co gdyby Polska wyszła z Unii? Sprawdziłem Twój p…",
-   "odp": true,
-   "link": "https://www.youtube.com/watch?v=21nD8m-3KHc&lc=UgxI29LWYdRIb3DGym94AaABAg",
-   "stan": "odp"
-  },
-  {
-   "kanal": "SZ",
-   "platforma": "YT",
-   "czas": "2026-12-16T03:00:08Z",
-   "autor": "B.",
-   "tekst": "Zioło zapaliłem, i żałuję każdemu odradzam może się wydawać że nikt od tego nie umarł ale gdy się już pali długo widać zmiany, innego scierwa nigdy nie dotkne…",
-   "film": "„Weź, to krajówka” przed sprawdzianem. Co robi am…",
-   "odp": true,
-   "link": "https://www.youtube.com/watch?v=FzRfMDac-4k&lc=UgzgFvAuR9hj7T64cKp4AaABAg",
-   "stan": "odp"
-  },
-  {
-   "kanal": "LCB",
-   "platforma": "YT",
-   "czas": "2026-12-15T22:32:13Z",
-   "autor": "U.",
-   "tekst": "Ale byłoby dużo lepiej i spokojniej,i rudy by nas nie zadłużał, a tak to obce sklepy nie płacą podatku,to ile to miliardów przez te lata.?",
-   "film": "Co gdyby Polska wyszła z Unii? Sprawdziłem Twój p…",
-   "odp": true,
-   "link": "https://www.youtube.com/watch?v=21nD8m-3KHc&lc=UgyC6yEaRDZBEAYilEB4AaABAg",
-   "stan": "odp"
-  },
-  {
-   "kanal": "LCB",
-   "platforma": "YT",
-   "czas": "2026-12-15T11:48:09Z",
-   "autor": "L.",
-   "tekst": "Tylko w Polsce",
-   "film": "Co gdyby Polska wyszła z Unii? Sprawdziłem Twój p…",
-   "odp": true,
-   "link": "https://www.youtube.com/watch?v=21nD8m-3KHc&lc=Ugxrfq8AfnNesXPAiVV4AaABAg",
-   "stan": "odp"
-  },
-  {
-   "kanal": "LCB",
-   "platforma": "YT",
-   "czas": "2026-12-15T08:38:06Z",
-   "autor": "N.",
-   "tekst": "Sciema",
-   "film": "Co gdyby Polska wyszła z Unii? Sprawdziłem Twój p…",
-   "odp": true,
-   "link": "https://www.youtube.com/watch?v=21nD8m-3KHc&lc=UgzpQkSeaR-DCI9X1Xt4AaABAg",
-   "stan": "odp"
-  },
-  {
-   "kanal": "LCB",
-   "platforma": "YT",
-   "czas": "2026-12-15T07:49:55Z",
-   "autor": "W.",
-   "tekst": "Niemcy płacą Reparacje wojenne  i w dupie można mieć Unię.  Polacy wracają do kraju to kto będzie pracował w krajach Unii.  A Polska jest  Niepodległa, Suweren…",
-   "film": "Co gdyby Polska wyszła z Unii? Sprawdziłem Twój p…",
-   "odp": true,
-   "link": "https://www.youtube.com/watch?v=21nD8m-3KHc&lc=UgxP1jScggRgNr-7E0V4AaABAg",
-   "stan": "odp"
-  },
-  {
-   "kanal": "LCB",
-   "platforma": "YT",
-   "czas": "2026-12-15T01:34:04Z",
-   "autor": "K.",
-   "tekst": "",
-   "film": "Co gdyby Polska wyszła z Unii? Sprawdziłem Twój p…",
-   "odp": false,
-   "link": "https://www.youtube.com/watch?v=21nD8m-3KHc&lc=Ugx9Yhl2dfjTx-pQ5jN4AaABAg",
-   "stan": "hejt"
-  },
-  {
-   "kanal": "LCB",
-   "platforma": "YT",
-   "czas": "2026-12-14T21:17:27Z",
-   "autor": "M.",
-   "tekst": "Bzura. Na wyjściu byśmy tylko skorzystali. Ale UNI na to nie stać. Bo to nie my ale oni by nam musieli oddać.",
-   "film": "Co gdyby Polska wyszła z Unii? Sprawdziłem Twój p…",
-   "odp": true,
-   "link": "https://www.youtube.com/watch?v=21nD8m-3KHc&lc=UgztPrGsdLeAbGYFmrV4AaABAg",
-   "stan": "odp"
-  },
-  {
-   "kanal": "LCB",
-   "platforma": "YT",
-   "czas": "2026-12-14T20:28:02Z",
-   "autor": "M.",
-   "tekst": "Zapomniałeś o sponsorowaniu banderowskiej ukrainy",
-   "film": "Co gdyby Polska wyszła z Unii? Sprawdziłem Twój p…",
-   "odp": true,
-   "link": "https://www.youtube.com/watch?v=21nD8m-3KHc&lc=UgyB81W9_eQTeDYss1l4AaABAg",
-   "stan": "odp"
-  },
-  {
-   "kanal": "LCB",
-   "platforma": "YT",
-   "czas": "2026-12-14T19:39:47Z",
-   "autor": "R.",
-   "tekst": "A nie lepiej by nam było mieć z Unią taką umowę jak ma Norwegia i Szwajcaria.Zadnych eteesów,tańsza energii tańsza produkcja, bez emigrantów możemy nakładać po…",
-   "film": "Co gdyby Polska wyszła z Unii? Sprawdziłem Twój p…",
-   "odp": true,
-   "link": "https://www.youtube.com/watch?v=21nD8m-3KHc&lc=Ugw7MiNY4A-mACYaxDN4AaABAg",
-   "stan": "odp"
-  },
-  {
-   "kanal": "LCB",
-   "platforma": "YT",
-   "czas": "2026-12-14T19:30:42Z",
-   "autor": "E.",
-   "tekst": "Polska dałaby radę i tyle w temacie 👍👍👍🇵🇱🇵🇱🇵🇱",
-   "film": "Co gdyby Polska wyszła z Unii? Sprawdziłem Twój p…",
-   "odp": true,
-   "link": "https://www.youtube.com/watch?v=21nD8m-3KHc&lc=UgyABEaR4hAk5RLe2Ph4AaABAg",
-   "stan": "odp"
-  },
-  {
-   "kanal": "LCB",
-   "platforma": "YT",
-   "czas": "2026-12-14T17:14:31Z",
-   "autor": "W.",
-   "tekst": "Podałeś ile otrzymano . Podaj ile zapłacono wraz z karami .Ile rozebrano zakładów pracy, ile sprzedano a ile zniszczono. Ile zadłużenie wzrosło i do czego to d…",
-   "film": "Co gdyby Polska wyszła z Unii? Sprawdziłem Twój p…",
-   "odp": true,
-   "link": "https://www.youtube.com/watch?v=21nD8m-3KHc&lc=Ugzwf9ncs5ucVg7jqgJ4AaABAg",
-   "stan": "odp"
-  },
-  {
-   "kanal": "SZ",
-   "platforma": "YT",
-   "czas": "2026-12-12T12:55:44Z",
-   "autor": "Z.",
-   "tekst": "",
-   "film": "„Strzelimy po browarku?” Tak to się zaczyna #shor…",
-   "odp": false,
-   "link": "https://www.youtube.com/watch?v=1IbTrGRs18Y&lc=UgywNzBd8E_LNhTtPgx4AaABAg",
-   "stan": "hejt"
-  },
-  {
-   "kanal": "TTD",
-   "platforma": "YT",
-   "czas": "2026-12-09T14:41:15Z",
-   "autor": "H.",
-   "tekst": "",
-   "film": "Ta rura omija Rosję i niesie ok. 40% polskiego ga…",
-   "odp": false,
-   "link": "https://www.youtube.com/watch?v=7bnX13oTV7A&lc=UgwrT9d9S8fog3iEloh4AaABAg",
-   "stan": "hejt"
-  },
-  {
-   "kanal": "SZ",
-   "platforma": "YT",
-   "czas": "2026-12-09T07:55:43Z",
-   "autor": "Z.",
-   "tekst": "😂😂😂",
-   "film": "Marihuana mocniejsza, niż myślisz. Co dziś może t…",
-   "odp": false,
-   "link": "https://www.youtube.com/watch?v=KoDFVe8CV40&lc=UgzACd1fQh4PPbaVL0N4AaABAg",
-   "stan": "czeka"
-  },
-  {
-   "kanal": "TTD",
-   "platforma": "YT",
-   "czas": "2026-12-06T19:03:03Z",
-   "autor": "J.",
-   "tekst": "",
-   "film": "Ta rura omija Rosję i niesie ok. 40% polskiego ga…",
-   "odp": false,
-   "link": "https://www.youtube.com/watch?v=7bnX13oTV7A&lc=UgwPMiOJS7AZ9E_0CM54AaABAg",
-   "stan": "hejt"
-  }
- ],
+ "komentarze": [],
  "bledy": [
-  "KOM IG LCB: ConnectionResetError [Errno 54] Connection reset by peer"
+  "YT PF: URLError <urlopen error [Errno 8] nodename nor servname provided, or not known>",
+  "IG PF: IgError GET https://graph.instagram.com/v23.0/me -> blad sieci: [Errno 8] nodename nor s",
+  "YT SZ: URLError <urlopen error [Errno 8] nodename nor servname provided, or not known>",
+  "IG SZ: IgError GET https://graph.instagram.com/v23.0/me -> blad sieci: [Errno 8] nodename nor s",
+  "YT LCB: URLError <urlopen error [Errno 8] nodename nor servname provided, or not known>",
+  "IG LCB: IgError GET https://graph.instagram.com/v23.0/me -> blad sieci: [Errno 8] nodename nor s",
+  "YT TTD: URLError <urlopen error [Errno 8] nodename nor servname provided, or not known>",
+  "KOM YT PF: URLError <urlopen error [Errno 8] nodename nor servname provided, or ",
+  "KOM IG PF: IgError GET https://graph.instagram.com/v23.0/me -> blad sieci: [Err",
+  "KOM YT SZ: URLError <urlopen error [Errno 8] nodename nor servname provided, or ",
+  "KOM IG SZ: IgError GET https://graph.instagram.com/v23.0/me -> blad sieci: [Err",
+  "KOM YT LCB: URLError <urlopen error [Errno 8] nodename nor servname provided, or ",
+  "KOM IG LCB: IgError GET https://graph.instagram.com/v23.0/me -> blad sieci: [Err",
+  "KOM YT TTD: URLError <urlopen error [Errno 8] nodename nor servname provided, or "
  ]
 }
