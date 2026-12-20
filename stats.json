@@ -1,5 +1,5 @@
 {
- "aktualizacja": "2026-12-20 13:22",
+ "aktualizacja": "2026-12-20 18:30",
  "okno_dni": 14,
  "fb_zrodlo": "reczne 12.12 13:10 (Business Suite)",
  "kanaly": {
@@ -18,7 +18,7 @@
     "subs": 37
    },
    "ig": {
-    "obserw": 443
+    "obserw": 445
    }
   },
   "LCB": {
@@ -39,14 +39,35 @@
  },
  "rolki": [
   {
+   "kanal": "PF",
+   "platforma": "IG",
+   "data": "2026-12-20",
+   "tytul": "3 138 kr mniej podatku w roku. Tyle wychodzi od 1 stycznia przy pensj…",
+   "kom": 0,
+   "link": "https://www.instagram.com/reel/DhLSH3SHn1v/",
+   "wysw": 79,
+   "zapis": 0,
+   "udost": 0,
+   "sr_s": 4
+  },
+  {
+   "kanal": "PF",
+   "platforma": "YT",
+   "data": "2026-12-20",
+   "tytul": "Norwegia od 1 stycznia: podatek niższy o ok. 3 100 koron #shorts",
+   "wysw": 27,
+   "kom": 0,
+   "link": "https://youtu.be/2pKR2WoVxMU"
+  },
+  {
    "kanal": "SZ",
    "platforma": "IG",
    "data": "2026-12-18",
    "tytul": "„Weź to. Jak będziesz zmęczony, to ci pomoże.” Kumpel chce pomóc i da…",
    "kom": 3,
    "link": "https://www.instagram.com/reel/DhGIjIZD91e/",
-   "wysw": 2812,
-   "zapis": 9,
+   "wysw": 2867,
+   "zapis": 10,
    "udost": 117,
    "sr_s": 18
   },
@@ -55,7 +76,7 @@
    "platforma": "YT",
    "data": "2026-12-18",
    "tytul": "„Weź, to ci pomoże”. Lek kumpla na ADHD przed maturą #shorts",
-   "wysw": 326,
+   "wysw": 361,
    "kom": 1,
    "link": "https://youtu.be/Ik9qrxffMFk"
   },
@@ -66,7 +87,7 @@
    "tytul": "Wysyłasz pieniądze rodzinie na święta? Masz czas do środy 23 grudnia 👇",
    "kom": 1,
    "link": "https://www.instagram.com/reel/DhGIlV8lOfB/",
-   "wysw": 182,
+   "wysw": 183,
    "zapis": 0,
    "udost": 0,
    "sr_s": 10
@@ -85,7 +106,7 @@
    "platforma": "YT",
    "data": "2026-12-17",
    "tytul": "Co gdyby Unia nie zamknęła nam zakładów? Sprawdziłem, kto to zrobił #…",
-   "wysw": 1254,
+   "wysw": 1255,
    "kom": 5,
    "link": "https://youtu.be/al7FHnyr-nk"
   },
@@ -106,7 +127,7 @@
    "platforma": "YT",
    "data": "2026-12-16",
    "tytul": "Co siedzi w wycięciu MacBooka? Kamera, czujnik i dioda #shorts",
-   "wysw": 993,
+   "wysw": 997,
    "kom": 1,
    "link": "https://youtu.be/UhNeQFvi1fo"
   },
@@ -138,7 +159,7 @@
    "tytul": "„Jutro sprawdzian? Weź, to krajówka. Nie zaśniesz do rana.” Tak to cz…",
    "kom": 4,
    "link": "https://www.instagram.com/reel/Dg-aNfrCVU6/",
-   "wysw": 5366,
+   "wysw": 5403,
    "zapis": 28,
    "udost": 371,
    "sr_s": 22
@@ -192,7 +213,7 @@
    "tytul": "„Siema mordzia, strzelimy po browarku?” Tak to się często zaczyna 👇",
    "kom": 3,
    "link": "https://www.instagram.com/reel/Dg0G9ozFhGb/",
-   "wysw": 2925,
+   "wysw": 2931,
    "zapis": 6,
    "udost": 91,
    "sr_s": 19
@@ -258,7 +279,7 @@
    "tytul": "Paliłeś zioło w liceum? Twoje dziecko może trafić na coś dużo mocniej…",
    "kom": 15,
    "link": "https://www.instagram.com/reel/DgsYiq1iTYR/",
-   "wysw": 5739,
+   "wysw": 5752,
    "zapis": 22,
    "udost": 162,
    "sr_s": 20
@@ -585,5 +606,7 @@
    "stan": "hejt"
   }
  ],
- "bledy": []
+ "bledy": [
+  "KOM IG LCB: ConnectionResetError [Errno 54] Connection reset by peer"
+ ]
 }
