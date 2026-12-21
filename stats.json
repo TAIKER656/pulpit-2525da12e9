@@ -1,5 +1,5 @@
 {
- "aktualizacja": "2026-12-21 13:10",
+ "aktualizacja": "2026-12-21 18:10",
  "okno_dni": 14,
  "fb_zrodlo": "reczne 12.12 13:10 (Business Suite)",
  "kanaly": {
@@ -18,7 +18,7 @@
     "subs": 37
    },
    "ig": {
-    "obserw": 457
+    "obserw": 459
    }
   },
   "LCB": {
@@ -39,11 +39,53 @@
  },
  "rolki": [
   {
+   "kanal": "SZ",
+   "platforma": "IG",
+   "data": "2026-12-21",
+   "tytul": "Ognisko na plaży. „Nitro. Spróbuj, fajny lot.” Ktoś, kogo Kuba prawie…",
+   "kom": 1,
+   "link": "https://www.instagram.com/reel/DhN262SnEC0/",
+   "wysw": 608,
+   "zapis": 0,
+   "udost": 1,
+   "sr_s": 11
+  },
+  {
+   "kanal": "LCB",
+   "platforma": "YT",
+   "data": "2026-12-21",
+   "tytul": "Co gdyby rząd nie zabrał pieniędzy z OFE? Sprawdziłem Twój portfel #s…",
+   "wysw": 3,
+   "kom": 1,
+   "link": "https://youtu.be/aAHcijgSDLY"
+  },
+  {
+   "kanal": "LCB",
+   "platforma": "IG",
+   "data": "2026-12-21",
+   "tytul": "Co gdyby rząd nie zabrał pieniędzy z OFE w 2014? Sprawdziłem Twój por…",
+   "kom": 1,
+   "link": "https://www.instagram.com/reel/DhN25e1k-PF/",
+   "wysw": 2,
+   "zapis": 0,
+   "udost": 0,
+   "sr_s": 2
+  },
+  {
+   "kanal": "SZ",
+   "platforma": "YT",
+   "data": "2026-12-21",
+   "tytul": "„Nitro. Fajny lot.” Co gaz z balonika robi z mózgiem nastolatka #shor…",
+   "wysw": 0,
+   "kom": 1,
+   "link": "https://youtu.be/ILF_OhKHb_k"
+  },
+  {
    "kanal": "PF",
    "platforma": "YT",
    "data": "2026-12-20",
    "tytul": "Norwegia od 1 stycznia: podatek niższy o ok. 3 100 koron #shorts",
-   "wysw": 316,
+   "wysw": 326,
    "kom": 0,
    "link": "https://youtu.be/2pKR2WoVxMU"
   },
@@ -54,7 +96,7 @@
    "tytul": "3 138 kr mniej podatku w roku. Tyle wychodzi od 1 stycznia przy pensj…",
    "kom": 0,
    "link": "https://www.instagram.com/reel/DhLSH3SHn1v/",
-   "wysw": 155,
+   "wysw": 164,
    "zapis": 0,
    "udost": 0,
    "sr_s": 8
@@ -66,9 +108,9 @@
    "tytul": "„Weź to. Jak będziesz zmęczony, to ci pomoże.” Kumpel chce pomóc i da…",
    "kom": 3,
    "link": "https://www.instagram.com/reel/DhGIjIZD91e/",
-   "wysw": 3164,
-   "zapis": 10,
-   "udost": 120,
+   "wysw": 3425,
+   "zapis": 11,
+   "udost": 132,
    "sr_s": 18
   },
   {
@@ -87,7 +129,7 @@
    "tytul": "Wysyłasz pieniądze rodzinie na święta? Masz czas do środy 23 grudnia 👇",
    "kom": 1,
    "link": "https://www.instagram.com/reel/DhGIlV8lOfB/",
-   "wysw": 183,
+   "wysw": 184,
    "zapis": 0,
    "udost": 0,
    "sr_s": 10
@@ -106,7 +148,7 @@
    "platforma": "YT",
    "data": "2026-12-17",
    "tytul": "Co gdyby Unia nie zamknęła nam zakładów? Sprawdziłem, kto to zrobił #…",
-   "wysw": 1261,
+   "wysw": 1263,
    "kom": 6,
    "link": "https://youtu.be/al7FHnyr-nk"
   },
@@ -127,7 +169,7 @@
    "platforma": "YT",
    "data": "2026-12-16",
    "tytul": "Co siedzi w wycięciu MacBooka? Kamera, czujnik i dioda #shorts",
-   "wysw": 1017,
+   "wysw": 1020,
    "kom": 1,
    "link": "https://youtu.be/UhNeQFvi1fo"
   },
@@ -159,7 +201,7 @@
    "tytul": "„Jutro sprawdzian? Weź, to krajówka. Nie zaśniesz do rana.” Tak to cz…",
    "kom": 4,
    "link": "https://www.instagram.com/reel/Dg-aNfrCVU6/",
-   "wysw": 5524,
+   "wysw": 5575,
    "zapis": 32,
    "udost": 375,
    "sr_s": 22
@@ -213,7 +255,7 @@
    "tytul": "„Siema mordzia, strzelimy po browarku?” Tak to się często zaczyna 👇",
    "kom": 3,
    "link": "https://www.instagram.com/reel/Dg0G9ozFhGb/",
-   "wysw": 2959,
+   "wysw": 2972,
    "zapis": 6,
    "udost": 91,
    "sr_s": 19
@@ -279,7 +321,7 @@
    "tytul": "Paliłeś zioło w liceum? Twoje dziecko może trafić na coś dużo mocniej…",
    "kom": 15,
    "link": "https://www.instagram.com/reel/DgsYiq1iTYR/",
-   "wysw": 5802,
+   "wysw": 5824,
    "zapis": 22,
    "udost": 163,
    "sr_s": 20
@@ -340,7 +382,7 @@
    "platforma": "YT",
    "data": "2026-12-08",
    "tytul": "Marihuana mocniejsza, niż myślisz. Co dziś może trafić do Twojego dzi…",
-   "wysw": 532,
+   "wysw": 533,
    "kom": 2,
    "link": "https://youtu.be/KoDFVe8CV40"
   },
