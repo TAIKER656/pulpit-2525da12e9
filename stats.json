@@ -1,5 +1,5 @@
 {
- "aktualizacja": "2026-12-21 07:09",
+ "aktualizacja": "2026-12-21 08:10",
  "okno_dni": 14,
  "fb_zrodlo": "reczne 12.12 13:10 (Business Suite)",
  "kanaly": {
@@ -18,7 +18,7 @@
     "subs": 37
    },
    "ig": {
-    "obserw": 445
+    "obserw": 450
    }
   },
   "LCB": {
@@ -40,24 +40,24 @@
  "rolki": [
   {
    "kanal": "PF",
+   "platforma": "YT",
+   "data": "2026-12-20",
+   "tytul": "Norwegia od 1 stycznia: podatek niższy o ok. 3 100 koron #shorts",
+   "wysw": 308,
+   "kom": 0,
+   "link": "https://youtu.be/2pKR2WoVxMU"
+  },
+  {
+   "kanal": "PF",
    "platforma": "IG",
    "data": "2026-12-20",
    "tytul": "3 138 kr mniej podatku w roku. Tyle wychodzi od 1 stycznia przy pensj…",
    "kom": 0,
    "link": "https://www.instagram.com/reel/DhLSH3SHn1v/",
-   "wysw": 79,
+   "wysw": 147,
    "zapis": 0,
    "udost": 0,
-   "sr_s": 4
-  },
-  {
-   "kanal": "PF",
-   "platforma": "YT",
-   "data": "2026-12-20",
-   "tytul": "Norwegia od 1 stycznia: podatek niższy o ok. 3 100 koron #shorts",
-   "wysw": 27,
-   "kom": 0,
-   "link": "https://youtu.be/2pKR2WoVxMU"
+   "sr_s": 7
   },
   {
    "kanal": "SZ",
@@ -66,9 +66,9 @@
    "tytul": "„Weź to. Jak będziesz zmęczony, to ci pomoże.” Kumpel chce pomóc i da…",
    "kom": 3,
    "link": "https://www.instagram.com/reel/DhGIjIZD91e/",
-   "wysw": 2867,
+   "wysw": 2976,
    "zapis": 10,
-   "udost": 117,
+   "udost": 118,
    "sr_s": 18
   },
   {
@@ -76,7 +76,7 @@
    "platforma": "YT",
    "data": "2026-12-18",
    "tytul": "„Weź, to ci pomoże”. Lek kumpla na ADHD przed maturą #shorts",
-   "wysw": 361,
+   "wysw": 405,
    "kom": 1,
    "link": "https://youtu.be/Ik9qrxffMFk"
   },
@@ -106,8 +106,8 @@
    "platforma": "YT",
    "data": "2026-12-17",
    "tytul": "Co gdyby Unia nie zamknęła nam zakładów? Sprawdziłem, kto to zrobił #…",
-   "wysw": 1255,
-   "kom": 5,
+   "wysw": 1258,
+   "kom": 6,
    "link": "https://youtu.be/al7FHnyr-nk"
   },
   {
@@ -127,7 +127,7 @@
    "platforma": "YT",
    "data": "2026-12-16",
    "tytul": "Co siedzi w wycięciu MacBooka? Kamera, czujnik i dioda #shorts",
-   "wysw": 997,
+   "wysw": 1016,
    "kom": 1,
    "link": "https://youtu.be/UhNeQFvi1fo"
   },
@@ -138,7 +138,7 @@
    "tytul": "",
    "kom": 0,
    "link": "https://www.instagram.com/reel/DhA-7SFnKLW/",
-   "wysw": 839,
+   "wysw": 840,
    "zapis": 8,
    "udost": 31,
    "sr_s": 15
@@ -159,9 +159,9 @@
    "tytul": "„Jutro sprawdzian? Weź, to krajówka. Nie zaśniesz do rana.” Tak to cz…",
    "kom": 4,
    "link": "https://www.instagram.com/reel/Dg-aNfrCVU6/",
-   "wysw": 5403,
-   "zapis": 28,
-   "udost": 371,
+   "wysw": 5475,
+   "zapis": 31,
+   "udost": 375,
    "sr_s": 22
   },
   {
@@ -169,7 +169,7 @@
    "platforma": "YT",
    "data": "2026-12-15",
    "tytul": "„Weź, to krajówka” przed sprawdzianem. Co robi amfetamina #shorts",
-   "wysw": 465,
+   "wysw": 469,
    "kom": 3,
    "link": "https://youtu.be/FzRfMDac-4k"
   },
@@ -189,7 +189,7 @@
    "tytul": "Co gdyby Polska dziś wyszła z Unii? Sprawdziłem, ile kosztowałoby to…",
    "kom": 9,
    "link": "https://www.instagram.com/reel/Dg71VMoCL5i/",
-   "wysw": 2096,
+   "wysw": 2100,
    "zapis": 2,
    "udost": 0,
    "sr_s": 23
@@ -213,7 +213,7 @@
    "tytul": "„Siema mordzia, strzelimy po browarku?” Tak to się często zaczyna 👇",
    "kom": 3,
    "link": "https://www.instagram.com/reel/Dg0G9ozFhGb/",
-   "wysw": 2931,
+   "wysw": 2941,
    "zapis": 6,
    "udost": 91,
    "sr_s": 19
@@ -279,7 +279,7 @@
    "tytul": "Paliłeś zioło w liceum? Twoje dziecko może trafić na coś dużo mocniej…",
    "kom": 15,
    "link": "https://www.instagram.com/reel/DgsYiq1iTYR/",
-   "wysw": 5752,
+   "wysw": 5784,
    "zapis": 22,
    "udost": 162,
    "sr_s": 20
@@ -340,7 +340,7 @@
    "platforma": "YT",
    "data": "2026-12-08",
    "tytul": "Marihuana mocniejsza, niż myślisz. Co dziś może trafić do Twojego dzi…",
-   "wysw": 530,
+   "wysw": 532,
    "kom": 2,
    "link": "https://youtu.be/KoDFVe8CV40"
   },
@@ -410,6 +410,17 @@
   {
    "kanal": "LCB",
    "platforma": "YT",
+   "czas": "2026-12-21T07:02:07Z",
+   "autor": "K.",
+   "tekst": "",
+   "film": "Co gdyby Unia nie zamknęła nam zakładów? Sprawdzi…",
+   "odp": false,
+   "link": "https://www.youtube.com/watch?v=al7FHnyr-nk&lc=Ugx1bwRBVRb6Ixl5q8R4AaABAg",
+   "stan": "hejt"
+  },
+  {
+   "kanal": "LCB",
+   "platforma": "YT",
    "czas": "2026-12-18T07:12:14Z",
    "autor": "G.",
    "tekst": "Nie my produkujemy tylko obcy my tylko jestesmy siłą roboczą",
@@ -438,6 +449,17 @@
    "film": "Co gdyby Polska wyszła z Unii? Sprawdziłem Twój p…",
    "odp": true,
    "link": "https://www.youtube.com/watch?v=21nD8m-3KHc&lc=UgxI29LWYdRIb3DGym94AaABAg",
+   "stan": "odp"
+  },
+  {
+   "kanal": "SZ",
+   "platforma": "YT",
+   "czas": "2026-12-16T03:00:08Z",
+   "autor": "B.",
+   "tekst": "Zioło zapaliłem, i żałuję każdemu odradzam może się wydawać że nikt od tego nie umarł ale gdy się już pali długo widać zmiany, innego scierwa nigdy nie dotkne…",
+   "film": "„Weź, to krajówka” przed sprawdzianem. Co robi am…",
+   "odp": true,
+   "link": "https://www.youtube.com/watch?v=FzRfMDac-4k&lc=UgzgFvAuR9hj7T64cKp4AaABAg",
    "stan": "odp"
   },
   {
@@ -551,6 +573,17 @@
    "stan": "odp"
   },
   {
+   "kanal": "SZ",
+   "platforma": "YT",
+   "czas": "2026-12-12T12:55:44Z",
+   "autor": "Z.",
+   "tekst": "",
+   "film": "„Strzelimy po browarku?” Tak to się zaczyna #shor…",
+   "odp": false,
+   "link": "https://www.youtube.com/watch?v=1IbTrGRs18Y&lc=UgywNzBd8E_LNhTtPgx4AaABAg",
+   "stan": "hejt"
+  },
+  {
    "kanal": "TTD",
    "platforma": "YT",
    "czas": "2026-12-09T14:41:15Z",
@@ -562,18 +595,16 @@
    "stan": "hejt"
   },
   {
-   "kanal": "TTD",
+   "kanal": "SZ",
    "platforma": "YT",
-   "czas": "2026-12-06T19:03:03Z",
-   "autor": "J.",
-   "tekst": "",
-   "film": "Ta rura omija Rosję i niesie ok. 40% polskiego ga…",
+   "czas": "2026-12-09T07:55:43Z",
+   "autor": "Z.",
+   "tekst": "😂😂😂",
+   "film": "Marihuana mocniejsza, niż myślisz. Co dziś może t…",
    "odp": false,
-   "link": "https://www.youtube.com/watch?v=7bnX13oTV7A&lc=UgwPMiOJS7AZ9E_0CM54AaABAg",
-   "stan": "hejt"
+   "link": "https://www.youtube.com/watch?v=KoDFVe8CV40&lc=UgzACd1fQh4PPbaVL0N4AaABAg",
+   "stan": "czeka"
   }
  ],
- "bledy": [
-  "KOM YT SZ: ConnectionResetError [Errno 54] Connection reset by peer"
- ]
+ "bledy": []
 }
