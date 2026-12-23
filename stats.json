@@ -1,45 +1,126 @@
 {
- "aktualizacja": "2026-12-22 09:51",
+ "aktualizacja": "2026-12-23 09:16",
  "okno_dni": 14,
  "fb_zrodlo": "reczne 12.12 13:10 (Business Suite)",
  "kanaly": {
   "PF": {
    "nazwa": "Pasywna fikcja",
-   "yt": {
-    "subs": 48
+   "ig": {
+    "obserw": 183
    }
   },
   "SZ": {
    "nazwa": "Strażnicy Zdrowia",
    "yt": {
     "subs": 37
+   },
+   "ig": {
+    "obserw": 499
    }
   },
   "LCB": {
-   "nazwa": "Linia Czasu B"
+   "nazwa": "Linia Czasu B",
+   "yt": {
+    "subs": 39
+   },
+   "ig": {
+    "obserw": 27
+   }
   },
   "TTD": {
-   "nazwa": "Tak to działa TV"
+   "nazwa": "Tak to działa TV",
+   "yt": {
+    "subs": 66
+   }
   }
  },
  "rolki": [
   {
    "kanal": "SZ",
+   "platforma": "IG",
+   "data": "2026-12-22",
+   "tytul": "Wiedziałeś, że kokaina z alkoholem tworzy w organizmie nową substancj…",
+   "kom": 8,
+   "link": "https://www.instagram.com/reel/DhQbsKDmJCm/",
+   "wysw": 17719,
+   "zapis": 40,
+   "udost": 710,
+   "sr_s": 26
+  },
+  {
+   "kanal": "SZ",
+   "platforma": "YT",
+   "data": "2026-12-22",
+   "tytul": "Kokaina, piwo i tabletka „na sen” od kumpla. Co się dzieje w ciele? #…",
+   "wysw": 32,
+   "kom": 0,
+   "link": "https://youtu.be/xKuAnlOEmsg"
+  },
+  {
+   "kanal": "SZ",
+   "platforma": "IG",
+   "data": "2026-12-21",
+   "tytul": "Ognisko na plaży. „Nitro. Spróbuj, fajny lot.” Ktoś, kogo Kuba prawie…",
+   "kom": 1,
+   "link": "https://www.instagram.com/reel/DhN262SnEC0/",
+   "wysw": 2758,
+   "zapis": 9,
+   "udost": 43,
+   "sr_s": 14
+  },
+  {
+   "kanal": "LCB",
+   "platforma": "YT",
+   "data": "2026-12-21",
+   "tytul": "Co gdyby rząd nie zabrał pieniędzy z OFE? Sprawdziłem Twój portfel #s…",
+   "wysw": 120,
+   "kom": 1,
+   "link": "https://youtu.be/aAHcijgSDLY"
+  },
+  {
+   "kanal": "LCB",
+   "platforma": "IG",
+   "data": "2026-12-21",
+   "tytul": "Co gdyby rząd nie zabrał pieniędzy z OFE w 2014? Sprawdziłem Twój por…",
+   "kom": 1,
+   "link": "https://www.instagram.com/reel/DhN25e1k-PF/",
+   "wysw": 8,
+   "zapis": 0,
+   "udost": 0,
+   "sr_s": 5
+  },
+  {
+   "kanal": "SZ",
    "platforma": "YT",
    "data": "2026-12-21",
    "tytul": "„Nitro. Fajny lot.” Co gaz z balonika robi z mózgiem nastolatka #shor…",
-   "wysw": 1,
+   "wysw": 6,
    "kom": 1,
    "link": "https://youtu.be/ILF_OhKHb_k"
   },
   {
    "kanal": "PF",
-   "platforma": "YT",
+   "platforma": "IG",
    "data": "2026-12-20",
-   "tytul": "Norwegia od 1 stycznia: podatek niższy o ok. 3 100 koron #shorts",
-   "wysw": 346,
+   "tytul": "3 138 kr mniej podatku w roku. Tyle wychodzi od 1 stycznia przy pensj…",
    "kom": 0,
-   "link": "https://youtu.be/2pKR2WoVxMU"
+   "link": "https://www.instagram.com/reel/DhLSH3SHn1v/",
+   "wysw": 172,
+   "zapis": 0,
+   "udost": 0,
+   "sr_s": 9
+  },
+  {
+   "kanal": "SZ",
+   "platforma": "IG",
+   "data": "2026-12-18",
+   "tytul": "„Weź to. Jak będziesz zmęczony, to ci pomoże.” Kumpel chce pomóc i da…",
+   "kom": 5,
+   "link": "https://www.instagram.com/reel/DhGIjIZD91e/",
+   "wysw": 4431,
+   "zapis": 19,
+   "udost": 158,
+   "sr_s": 19
   },
   {
    "kanal": "SZ",
@@ -52,21 +133,69 @@
   },
   {
    "kanal": "PF",
-   "platforma": "YT",
+   "platforma": "IG",
    "data": "2026-12-18",
-   "tytul": "Przelew z Norwegii do Polski na święta: wyślij do 23 grudnia #shorts",
-   "wysw": 69,
+   "tytul": "Wysyłasz pieniądze rodzinie na święta? Masz czas do środy 23 grudnia 👇",
    "kom": 1,
-   "link": "https://youtu.be/aRQmeCNkTPY"
+   "link": "https://www.instagram.com/reel/DhGIlV8lOfB/",
+   "wysw": 187,
+   "zapis": 0,
+   "udost": 0,
+   "sr_s": 10
+  },
+  {
+   "kanal": "LCB",
+   "platforma": "YT",
+   "data": "2026-12-17",
+   "tytul": "Co gdyby Unia nie zamknęła nam zakładów? Sprawdziłem, kto to zrobił #…",
+   "wysw": 1265,
+   "kom": 7,
+   "link": "https://youtu.be/al7FHnyr-nk"
+  },
+  {
+   "kanal": "LCB",
+   "platforma": "IG",
+   "data": "2026-12-17",
+   "tytul": "Co gdyby Unia nie zamknęła nam zakładów? Sprawdziłem, kto naprawdę je…",
+   "kom": 4,
+   "link": "https://www.instagram.com/reel/DhDjvIuE9-L/",
+   "wysw": 1146,
+   "zapis": 6,
+   "udost": 0,
+   "sr_s": 24
+  },
+  {
+   "kanal": "TTD",
+   "platforma": "YT",
+   "data": "2026-12-16",
+   "tytul": "Co siedzi w wycięciu MacBooka? Kamera, czujnik i dioda #shorts",
+   "wysw": 1023,
+   "kom": 1,
+   "link": "https://youtu.be/UhNeQFvi1fo"
   },
   {
    "kanal": "PF",
-   "platforma": "YT",
+   "platforma": "IG",
    "data": "2026-12-16",
-   "tytul": "Norgespris wygasa 31.12. Zamów od nowa, nowy termin 20 stycznia #shor…",
-   "wysw": 191,
-   "kom": 1,
-   "link": "https://youtu.be/S1JZRmy88i8"
+   "tytul": "",
+   "kom": 0,
+   "link": "https://www.instagram.com/reel/DhA-7SFnKLW/",
+   "wysw": 843,
+   "zapis": 8,
+   "udost": 31,
+   "sr_s": 15
+  },
+  {
+   "kanal": "SZ",
+   "platforma": "IG",
+   "data": "2026-12-15",
+   "tytul": "„Jutro sprawdzian? Weź, to krajówka. Nie zaśniesz do rana.” Tak to cz…",
+   "kom": 5,
+   "link": "https://www.instagram.com/reel/Dg-aNfrCVU6/",
+   "wysw": 6108,
+   "zapis": 34,
+   "udost": 392,
+   "sr_s": 22
   },
   {
    "kanal": "SZ",
@@ -76,6 +205,27 @@
    "wysw": 469,
    "kom": 3,
    "link": "https://youtu.be/FzRfMDac-4k"
+  },
+  {
+   "kanal": "LCB",
+   "platforma": "YT",
+   "data": "2026-12-14",
+   "tytul": "Co gdyby Polska wyszła z Unii? Sprawdziłem Twój portfel #shorts",
+   "wysw": 2545,
+   "kom": 23,
+   "link": "https://youtu.be/21nD8m-3KHc"
+  },
+  {
+   "kanal": "LCB",
+   "platforma": "IG",
+   "data": "2026-12-14",
+   "tytul": "Co gdyby Polska dziś wyszła z Unii? Sprawdziłem, ile kosztowałoby to…",
+   "kom": 9,
+   "link": "https://www.instagram.com/reel/Dg71VMoCL5i/",
+   "wysw": 2104,
+   "zapis": 2,
+   "udost": 0,
+   "sr_s": 23
   },
   {
    "kanal": "PF",
@@ -88,6 +238,18 @@
    "zapis": 56,
    "kom": 3,
    "link": "https://www.facebook.com/reel/1873172907035385"
+  },
+  {
+   "kanal": "SZ",
+   "platforma": "IG",
+   "data": "2026-12-11",
+   "tytul": "„Siema mordzia, strzelimy po browarku?” Tak to się często zaczyna 👇",
+   "kom": 3,
+   "link": "https://www.instagram.com/reel/Dg0G9ozFhGb/",
+   "wysw": 3143,
+   "zapis": 6,
+   "udost": 91,
+   "sr_s": 19
   },
   {
    "kanal": "SZ",
@@ -144,6 +306,18 @@
    "kom": 2
   },
   {
+   "kanal": "SZ",
+   "platforma": "IG",
+   "data": "2026-12-08",
+   "tytul": "Paliłeś zioło w liceum? Twoje dziecko może trafić na coś dużo mocniej…",
+   "kom": 15,
+   "link": "https://www.instagram.com/reel/DgsYiq1iTYR/",
+   "wysw": 6009,
+   "zapis": 24,
+   "udost": 164,
+   "sr_s": 20
+  },
+  {
    "kanal": "TTD",
    "platforma": "FB",
    "data": "2026-12-08",
@@ -152,6 +326,36 @@
    "sr_s": 16,
    "udost": 0,
    "kom": 3
+  },
+  {
+   "kanal": "LCB",
+   "platforma": "IG",
+   "data": "2026-12-08",
+   "tytul": "Co gdyby Królewiec należał do Polski? Jeździłbyś tam na weekend jak d…",
+   "kom": 1,
+   "link": "https://www.instagram.com/reel/DgsYooKlEjx/",
+   "wysw": 1520,
+   "zapis": 0,
+   "udost": 0,
+   "sr_s": 20
+  },
+  {
+   "kanal": "LCB",
+   "platforma": "YT",
+   "data": "2026-12-08",
+   "tytul": "Co gdyby Królewiec należał do Polski? Poczdam 1945 #shorts",
+   "wysw": 1307,
+   "kom": 1,
+   "link": "https://youtu.be/uS9qrn9c6Ww"
+  },
+  {
+   "kanal": "TTD",
+   "platforma": "YT",
+   "data": "2026-12-08",
+   "tytul": "Statki nad głową, Ty pod dnem. Jak zbudowano tunel pod Świną? #shorts",
+   "wysw": 768,
+   "kom": 1,
+   "link": "https://youtu.be/h9NkMtvsEMY"
   },
   {
    "kanal": "PF",
@@ -169,7 +373,7 @@
    "platforma": "YT",
    "data": "2026-12-08",
    "tytul": "Marihuana mocniejsza, niż myślisz. Co dziś może trafić do Twojego dzi…",
-   "wysw": 534,
+   "wysw": 535,
    "kom": 2,
    "link": "https://youtu.be/KoDFVe8CV40"
   },
@@ -415,11 +619,6 @@
   }
  ],
  "bledy": [
-  "IG PF: TimeoutError The read operation timed out",
-  "IG SZ: URLError <urlopen error [Errno 60] Operation timed out>",
-  "YT LCB: URLError <urlopen error [Errno 8] nodename nor servname provided, or not known>",
-  "IG LCB: IgError GET https://graph.instagram.com/v23.0/me -> blad sieci: [Errno 8] nodename nor s",
-  "YT TTD: URLError <urlopen error [Errno 8] nodename nor servname provided, or not known>",
-  "KOM YT PF: URLError <urlopen error [Errno 8] nodename nor servname provided, or "
+  "YT PF: URLError <urlopen error [Errno 60] Operation timed out>"
  ]
 }
