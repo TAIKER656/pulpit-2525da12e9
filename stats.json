@@ -1,5 +1,5 @@
 {
- "aktualizacja": "2026-12-23 23:42",
+ "aktualizacja": "2026-12-24 08:20",
  "okno_dni": 14,
  "fb_zrodlo": "reczne 12.12 13:10 (Business Suite)",
  "kanaly": {
@@ -7,6 +7,9 @@
    "nazwa": "Pasywna fikcja",
    "yt": {
     "subs": 48
+   },
+   "ig": {
+    "obserw": 183
    }
   },
   "SZ": {
@@ -37,16 +40,28 @@
    "platforma": "YT",
    "data": "2026-12-23",
    "tytul": "Karta podatkowa 2027 w Norwegii: sprawdź 3 rzeczy, zanim zapłacisz 6…",
-   "wysw": 238,
+   "wysw": 346,
    "kom": 0,
    "link": "https://youtu.be/uAnQVrx4v70"
+  },
+  {
+   "kanal": "PF",
+   "platforma": "IG",
+   "data": "2026-12-23",
+   "tytul": "Karta podatkowa na 2027 już jest. Otwórz ją i sprawdź 3 rzeczy, zanim…",
+   "kom": 0,
+   "link": "https://www.instagram.com/reel/DhTAgv8GQUc/",
+   "wysw": 175,
+   "zapis": 0,
+   "udost": 0,
+   "sr_s": 16
   },
   {
    "kanal": "SZ",
    "platforma": "YT",
    "data": "2026-12-22",
    "tytul": "Kokaina, piwo i tabletka „na sen” od kumpla. Co się dzieje w ciele? #…",
-   "wysw": 78,
+   "wysw": 98,
    "kom": 0,
    "link": "https://youtu.be/xKuAnlOEmsg"
   },
@@ -64,7 +79,7 @@
    "platforma": "YT",
    "data": "2026-12-21",
    "tytul": "„Nitro. Fajny lot.” Co gaz z balonika robi z mózgiem nastolatka #shor…",
-   "wysw": 9,
+   "wysw": 14,
    "kom": 1,
    "link": "https://youtu.be/ILF_OhKHb_k"
   },
@@ -90,6 +105,18 @@
    "link": "https://youtu.be/2pKR2WoVxMU"
   },
   {
+   "kanal": "PF",
+   "platforma": "IG",
+   "data": "2026-12-20",
+   "tytul": "3 138 kr mniej podatku w roku. Tyle wychodzi od 1 stycznia przy pensj…",
+   "kom": 0,
+   "link": "https://www.instagram.com/reel/DhLSH3SHn1v/",
+   "wysw": 172,
+   "zapis": 0,
+   "udost": 0,
+   "sr_s": 9
+  },
+  {
    "kanal": "SZ",
    "platforma": "YT",
    "data": "2026-12-18",
@@ -97,6 +124,18 @@
    "wysw": 406,
    "kom": 1,
    "link": "https://youtu.be/Ik9qrxffMFk"
+  },
+  {
+   "kanal": "PF",
+   "platforma": "IG",
+   "data": "2026-12-18",
+   "tytul": "Wysyłasz pieniądze rodzinie na święta? Masz czas do środy 23 grudnia 👇",
+   "kom": 1,
+   "link": "https://www.instagram.com/reel/DhGIlV8lOfB/",
+   "wysw": 187,
+   "zapis": 0,
+   "udost": 0,
+   "sr_s": 10
   },
   {
    "kanal": "PF",
@@ -136,6 +175,18 @@
    "wysw": 1024,
    "kom": 1,
    "link": "https://youtu.be/UhNeQFvi1fo"
+  },
+  {
+   "kanal": "PF",
+   "platforma": "IG",
+   "data": "2026-12-16",
+   "tytul": "",
+   "kom": 0,
+   "link": "https://www.instagram.com/reel/DhA-7SFnKLW/",
+   "wysw": 844,
+   "zapis": 8,
+   "udost": 31,
+   "sr_s": 15
   },
   {
    "kanal": "PF",
@@ -480,32 +531,10 @@
    "odp": false,
    "link": "https://www.youtube.com/watch?v=1IbTrGRs18Y&lc=UgywNzBd8E_LNhTtPgx4AaABAg",
    "stan": "hejt"
-  },
-  {
-   "kanal": "TTD",
-   "platforma": "YT",
-   "czas": "2026-12-09T14:41:15Z",
-   "autor": "H.",
-   "tekst": "",
-   "film": "Ta rura omija Rosję i niesie ok. 40% polskiego ga…",
-   "odp": false,
-   "link": "https://www.youtube.com/watch?v=7bnX13oTV7A&lc=UgwrT9d9S8fog3iEloh4AaABAg",
-   "stan": "hejt"
-  },
-  {
-   "kanal": "SZ",
-   "platforma": "YT",
-   "czas": "2026-12-09T07:55:43Z",
-   "autor": "Z.",
-   "tekst": "😂😂😂",
-   "film": "Marihuana mocniejsza, niż myślisz. Co dziś może t…",
-   "odp": false,
-   "link": "https://www.youtube.com/watch?v=KoDFVe8CV40&lc=UgzACd1fQh4PPbaVL0N4AaABAg",
-   "stan": "czeka"
   }
  ],
  "bledy": [
-  "IG PF: TimeoutError The read operation timed out",
-  "IG SZ: IgError GET https://graph.instagram.com/v23.0/me -> timeout polaczenia: The read operati"
+  "IG SZ: ConnectionResetError [Errno 54] Connection reset by peer",
+  "KOM IG PF: ConnectionResetError [Errno 54] Connection reset by peer"
  ]
 }
