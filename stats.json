@@ -1,5 +1,5 @@
 {
- "aktualizacja": "2026-12-24 08:20",
+ "aktualizacja": "2026-12-25 12:19",
  "okno_dni": 14,
  "fb_zrodlo": "reczne 12.12 13:10 (Business Suite)",
  "kanaly": {
@@ -22,9 +22,6 @@
    "nazwa": "Linia Czasu B",
    "yt": {
     "subs": 39
-   },
-   "ig": {
-    "obserw": 27
    }
   },
   "TTD": {
@@ -40,7 +37,7 @@
    "platforma": "YT",
    "data": "2026-12-23",
    "tytul": "Karta podatkowa 2027 w Norwegii: sprawdź 3 rzeczy, zanim zapłacisz 6…",
-   "wysw": 346,
+   "wysw": 370,
    "kom": 0,
    "link": "https://youtu.be/uAnQVrx4v70"
   },
@@ -51,17 +48,17 @@
    "tytul": "Karta podatkowa na 2027 już jest. Otwórz ją i sprawdź 3 rzeczy, zanim…",
    "kom": 0,
    "link": "https://www.instagram.com/reel/DhTAgv8GQUc/",
-   "wysw": 175,
+   "wysw": 182,
    "zapis": 0,
    "udost": 0,
-   "sr_s": 16
+   "sr_s": 15
   },
   {
    "kanal": "SZ",
    "platforma": "YT",
    "data": "2026-12-22",
    "tytul": "Kokaina, piwo i tabletka „na sen” od kumpla. Co się dzieje w ciele? #…",
-   "wysw": 98,
+   "wysw": 101,
    "kom": 0,
    "link": "https://youtu.be/xKuAnlOEmsg"
   },
@@ -84,18 +81,6 @@
    "link": "https://youtu.be/ILF_OhKHb_k"
   },
   {
-   "kanal": "LCB",
-   "platforma": "IG",
-   "data": "2026-12-21",
-   "tytul": "Co gdyby rząd nie zabrał pieniędzy z OFE w 2014? Sprawdziłem Twój por…",
-   "kom": 1,
-   "link": "https://www.instagram.com/reel/DhN25e1k-PF/",
-   "wysw": 8,
-   "zapis": 0,
-   "udost": 0,
-   "sr_s": 5
-  },
-  {
    "kanal": "PF",
    "platforma": "YT",
    "data": "2026-12-20",
@@ -111,7 +96,7 @@
    "tytul": "3 138 kr mniej podatku w roku. Tyle wychodzi od 1 stycznia przy pensj…",
    "kom": 0,
    "link": "https://www.instagram.com/reel/DhLSH3SHn1v/",
-   "wysw": 172,
+   "wysw": 173,
    "zapis": 0,
    "udost": 0,
    "sr_s": 9
@@ -154,18 +139,6 @@
    "wysw": 1265,
    "kom": 7,
    "link": "https://youtu.be/al7FHnyr-nk"
-  },
-  {
-   "kanal": "LCB",
-   "platforma": "IG",
-   "data": "2026-12-17",
-   "tytul": "Co gdyby Unia nie zamknęła nam zakładów? Sprawdziłem, kto naprawdę je…",
-   "kom": 4,
-   "link": "https://www.instagram.com/reel/DhDjvIuE9-L/",
-   "wysw": 1146,
-   "zapis": 6,
-   "udost": 0,
-   "sr_s": 24
   },
   {
    "kanal": "TTD",
@@ -214,18 +187,6 @@
    "wysw": 2545,
    "kom": 23,
    "link": "https://youtu.be/21nD8m-3KHc"
-  },
-  {
-   "kanal": "LCB",
-   "platforma": "IG",
-   "data": "2026-12-14",
-   "tytul": "Co gdyby Polska dziś wyszła z Unii? Sprawdziłem, ile kosztowałoby to…",
-   "kom": 9,
-   "link": "https://www.instagram.com/reel/Dg71VMoCL5i/",
-   "wysw": 2105,
-   "zapis": 2,
-   "udost": 0,
-   "sr_s": 23
   },
   {
    "kanal": "PF",
@@ -534,7 +495,8 @@
   }
  ],
  "bledy": [
-  "IG SZ: ConnectionResetError [Errno 54] Connection reset by peer",
-  "KOM IG PF: ConnectionResetError [Errno 54] Connection reset by peer"
+  "IG SZ: TimeoutError The read operation timed out",
+  "IG LCB: TimeoutError The read operation timed out",
+  "KOM YT TTD: TimeoutError [Errno 60] Operation timed out"
  ]
 }
