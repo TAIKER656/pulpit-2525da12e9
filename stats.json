@@ -16,12 +16,18 @@
    "nazwa": "Strażnicy Zdrowia",
    "yt": {
     "subs": 37
+   },
+   "ig": {
+    "obserw": 532
    }
   },
   "LCB": {
    "nazwa": "Linia Czasu B",
    "yt": {
-    "subs": 39
+    "subs": 40
+   },
+   "ig": {
+    "obserw": 27
    }
   },
   "TTD": {
@@ -37,7 +43,7 @@
    "platforma": "YT",
    "data": "2026-12-23",
    "tytul": "Karta podatkowa 2027 w Norwegii: sprawdź 3 rzeczy, zanim zapłacisz 6…",
-   "wysw": 370,
+   "wysw": 382,
    "kom": 0,
    "link": "https://youtu.be/uAnQVrx4v70"
   },
@@ -48,19 +54,43 @@
    "tytul": "Karta podatkowa na 2027 już jest. Otwórz ją i sprawdź 3 rzeczy, zanim…",
    "kom": 0,
    "link": "https://www.instagram.com/reel/DhTAgv8GQUc/",
-   "wysw": 182,
+   "wysw": 197,
    "zapis": 0,
    "udost": 0,
    "sr_s": 15
   },
   {
    "kanal": "SZ",
+   "platforma": "IG",
+   "data": "2026-12-22",
+   "tytul": "Wiedziałeś, że kokaina z alkoholem tworzy w organizmie nową substancj…",
+   "kom": 11,
+   "link": "https://www.instagram.com/reel/DhQbsKDmJCm/",
+   "wysw": 23874,
+   "zapis": 59,
+   "udost": 934,
+   "sr_s": 26
+  },
+  {
+   "kanal": "SZ",
    "platforma": "YT",
    "data": "2026-12-22",
    "tytul": "Kokaina, piwo i tabletka „na sen” od kumpla. Co się dzieje w ciele? #…",
-   "wysw": 101,
+   "wysw": 103,
    "kom": 0,
    "link": "https://youtu.be/xKuAnlOEmsg"
+  },
+  {
+   "kanal": "SZ",
+   "platforma": "IG",
+   "data": "2026-12-21",
+   "tytul": "Ognisko na plaży. „Nitro. Spróbuj, fajny lot.” Ktoś, kogo Kuba prawie…",
+   "kom": 1,
+   "link": "https://www.instagram.com/reel/DhN262SnEC0/",
+   "wysw": 2943,
+   "zapis": 9,
+   "udost": 49,
+   "sr_s": 14
   },
   {
    "kanal": "LCB",
@@ -76,9 +106,21 @@
    "platforma": "YT",
    "data": "2026-12-21",
    "tytul": "„Nitro. Fajny lot.” Co gaz z balonika robi z mózgiem nastolatka #shor…",
-   "wysw": 14,
+   "wysw": 16,
    "kom": 1,
    "link": "https://youtu.be/ILF_OhKHb_k"
+  },
+  {
+   "kanal": "LCB",
+   "platforma": "IG",
+   "data": "2026-12-21",
+   "tytul": "Co gdyby rząd nie zabrał pieniędzy z OFE w 2014? Sprawdziłem Twój por…",
+   "kom": 1,
+   "link": "https://www.instagram.com/reel/DhN25e1k-PF/",
+   "wysw": 9,
+   "zapis": 0,
+   "udost": 0,
+   "sr_s": 7
   },
   {
    "kanal": "PF",
@@ -103,10 +145,22 @@
   },
   {
    "kanal": "SZ",
+   "platforma": "IG",
+   "data": "2026-12-18",
+   "tytul": "„Weź to. Jak będziesz zmęczony, to ci pomoże.” Kumpel chce pomóc i da…",
+   "kom": 6,
+   "link": "https://www.instagram.com/reel/DhGIjIZD91e/",
+   "wysw": 5131,
+   "zapis": 24,
+   "udost": 174,
+   "sr_s": 19
+  },
+  {
+   "kanal": "SZ",
    "platforma": "YT",
    "data": "2026-12-18",
    "tytul": "„Weź, to ci pomoże”. Lek kumpla na ADHD przed maturą #shorts",
-   "wysw": 406,
+   "wysw": 408,
    "kom": 1,
    "link": "https://youtu.be/Ik9qrxffMFk"
   },
@@ -141,11 +195,23 @@
    "link": "https://youtu.be/al7FHnyr-nk"
   },
   {
+   "kanal": "LCB",
+   "platforma": "IG",
+   "data": "2026-12-17",
+   "tytul": "Co gdyby Unia nie zamknęła nam zakładów? Sprawdziłem, kto naprawdę je…",
+   "kom": 4,
+   "link": "https://www.instagram.com/reel/DhDjvIuE9-L/",
+   "wysw": 1146,
+   "zapis": 6,
+   "udost": 0,
+   "sr_s": 24
+  },
+  {
    "kanal": "TTD",
    "platforma": "YT",
    "data": "2026-12-16",
    "tytul": "Co siedzi w wycięciu MacBooka? Kamera, czujnik i dioda #shorts",
-   "wysw": 1024,
+   "wysw": 1025,
    "kom": 1,
    "link": "https://youtu.be/UhNeQFvi1fo"
   },
@@ -156,7 +222,7 @@
    "tytul": "",
    "kom": 0,
    "link": "https://www.instagram.com/reel/DhA-7SFnKLW/",
-   "wysw": 844,
+   "wysw": 845,
    "zapis": 8,
    "udost": 31,
    "sr_s": 15
@@ -172,10 +238,22 @@
   },
   {
    "kanal": "SZ",
+   "platforma": "IG",
+   "data": "2026-12-15",
+   "tytul": "„Jutro sprawdzian? Weź, to krajówka. Nie zaśniesz do rana.” Tak to cz…",
+   "kom": 5,
+   "link": "https://www.instagram.com/reel/Dg-aNfrCVU6/",
+   "wysw": 6589,
+   "zapis": 35,
+   "udost": 432,
+   "sr_s": 23
+  },
+  {
+   "kanal": "SZ",
    "platforma": "YT",
    "data": "2026-12-15",
    "tytul": "„Weź, to krajówka” przed sprawdzianem. Co robi amfetamina #shorts",
-   "wysw": 470,
+   "wysw": 471,
    "kom": 3,
    "link": "https://youtu.be/FzRfMDac-4k"
   },
@@ -187,6 +265,18 @@
    "wysw": 2545,
    "kom": 23,
    "link": "https://youtu.be/21nD8m-3KHc"
+  },
+  {
+   "kanal": "LCB",
+   "platforma": "IG",
+   "data": "2026-12-14",
+   "tytul": "Co gdyby Polska dziś wyszła z Unii? Sprawdziłem, ile kosztowałoby to…",
+   "kom": 9,
+   "link": "https://www.instagram.com/reel/Dg71VMoCL5i/",
+   "wysw": 2105,
+   "zapis": 2,
+   "udost": 0,
+   "sr_s": 23
   },
   {
    "kanal": "PF",
@@ -202,10 +292,22 @@
   },
   {
    "kanal": "SZ",
+   "platforma": "IG",
+   "data": "2026-12-11",
+   "tytul": "„Siema mordzia, strzelimy po browarku?” Tak to się często zaczyna 👇",
+   "kom": 3,
+   "link": "https://www.instagram.com/reel/Dg0G9ozFhGb/",
+   "wysw": 3225,
+   "zapis": 7,
+   "udost": 91,
+   "sr_s": 19
+  },
+  {
+   "kanal": "SZ",
    "platforma": "YT",
    "data": "2026-12-11",
    "tytul": "„Strzelimy po browarku?” Tak to się zaczyna #shorts",
-   "wysw": 1182,
+   "wysw": 1184,
    "kom": 2,
    "link": "https://youtu.be/1IbTrGRs18Y"
   },
@@ -494,9 +596,5 @@
    "stan": "hejt"
   }
  ],
- "bledy": [
-  "IG SZ: TimeoutError The read operation timed out",
-  "IG LCB: TimeoutError The read operation timed out",
-  "KOM YT TTD: TimeoutError [Errno 60] Operation timed out"
- ]
+ "bledy": []
 }
