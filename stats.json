@@ -43,7 +43,7 @@
    "platforma": "YT",
    "data": "2026-12-23",
    "tytul": "Karta podatkowa 2027 w Norwegii: sprawdź 3 rzeczy, zanim zapłacisz 6…",
-   "wysw": 395,
+   "wysw": 396,
    "kom": 0,
    "link": "https://youtu.be/uAnQVrx4v70"
   },
@@ -596,5 +596,7 @@
    "stan": "hejt"
   }
  ],
- "bledy": []
+ "bledy": [
+  "KOM IG LCB: URLError <urlopen error timed out>"
+ ]
 }
