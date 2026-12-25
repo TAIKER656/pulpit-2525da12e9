@@ -1,5 +1,5 @@
 {
- "aktualizacja": "2026-12-25 13:11",
+ "aktualizacja": "2026-12-25 18:14",
  "okno_dni": 14,
  "fb_zrodlo": "reczne 12.12 13:10 (Business Suite)",
  "kanaly": {
@@ -18,7 +18,7 @@
     "subs": 37
    },
    "ig": {
-    "obserw": 536
+    "obserw": 539
    }
   },
   "LCB": {
@@ -43,7 +43,7 @@
    "platforma": "YT",
    "data": "2026-12-23",
    "tytul": "Karta podatkowa 2027 w Norwegii: sprawdź 3 rzeczy, zanim zapłacisz 6…",
-   "wysw": 396,
+   "wysw": 397,
    "kom": 0,
    "link": "https://youtu.be/uAnQVrx4v70"
   },
@@ -66,9 +66,9 @@
    "tytul": "Wiedziałeś, że kokaina z alkoholem tworzy w organizmie nową substancj…",
    "kom": 11,
    "link": "https://www.instagram.com/reel/DhQbsKDmJCm/",
-   "wysw": 24299,
-   "zapis": 59,
-   "udost": 935,
+   "wysw": 24548,
+   "zapis": 58,
+   "udost": 941,
    "sr_s": 26
   },
   {
@@ -87,7 +87,7 @@
    "tytul": "Ognisko na plaży. „Nitro. Spróbuj, fajny lot.” Ktoś, kogo Kuba prawie…",
    "kom": 1,
    "link": "https://www.instagram.com/reel/DhN262SnEC0/",
-   "wysw": 2976,
+   "wysw": 2995,
    "zapis": 9,
    "udost": 49,
    "sr_s": 14
@@ -150,9 +150,9 @@
    "tytul": "„Weź to. Jak będziesz zmęczony, to ci pomoże.” Kumpel chce pomóc i da…",
    "kom": 6,
    "link": "https://www.instagram.com/reel/DhGIjIZD91e/",
-   "wysw": 5197,
-   "zapis": 24,
-   "udost": 174,
+   "wysw": 5314,
+   "zapis": 25,
+   "udost": 178,
    "sr_s": 19
   },
   {
@@ -190,7 +190,7 @@
    "platforma": "YT",
    "data": "2026-12-17",
    "tytul": "Co gdyby Unia nie zamknęła nam zakładów? Sprawdziłem, kto to zrobił #…",
-   "wysw": 1267,
+   "wysw": 1268,
    "kom": 7,
    "link": "https://youtu.be/al7FHnyr-nk"
   },
@@ -243,7 +243,7 @@
    "tytul": "„Jutro sprawdzian? Weź, to krajówka. Nie zaśniesz do rana.” Tak to cz…",
    "kom": 5,
    "link": "https://www.instagram.com/reel/Dg-aNfrCVU6/",
-   "wysw": 6658,
+   "wysw": 6707,
    "zapis": 35,
    "udost": 432,
    "sr_s": 23
@@ -253,7 +253,7 @@
    "platforma": "YT",
    "data": "2026-12-15",
    "tytul": "„Weź, to krajówka” przed sprawdzianem. Co robi amfetamina #shorts",
-   "wysw": 473,
+   "wysw": 472,
    "kom": 3,
    "link": "https://youtu.be/FzRfMDac-4k"
   },
@@ -295,9 +295,9 @@
    "platforma": "IG",
    "data": "2026-12-11",
    "tytul": "„Siema mordzia, strzelimy po browarku?” Tak to się często zaczyna 👇",
-   "kom": 3,
+   "kom": 5,
    "link": "https://www.instagram.com/reel/Dg0G9ozFhGb/",
-   "wysw": 3234,
+   "wysw": 3239,
    "zapis": 7,
    "udost": 91,
    "sr_s": 19
@@ -596,7 +596,5 @@
    "stan": "hejt"
   }
  ],
- "bledy": [
-  "KOM IG LCB: URLError <urlopen error timed out>"
- ]
+ "bledy": []
 }
