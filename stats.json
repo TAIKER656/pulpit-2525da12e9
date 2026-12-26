@@ -1,10 +1,13 @@
 {
- "aktualizacja": "2026-12-25 22:23",
+ "aktualizacja": "2026-12-26 08:11",
  "okno_dni": 14,
  "fb_zrodlo": "reczne 12.12 13:10 (Business Suite)",
  "kanaly": {
   "PF": {
    "nazwa": "Pasywna fikcja",
+   "yt": {
+    "subs": 48
+   },
    "ig": {
     "obserw": 183
    }
@@ -12,10 +15,10 @@
   "SZ": {
    "nazwa": "Strażnicy Zdrowia",
    "yt": {
-    "subs": 37
+    "subs": 38
    },
    "ig": {
-    "obserw": 539
+    "obserw": 552
    }
   },
   "LCB": {
@@ -37,15 +40,24 @@
  "rolki": [
   {
    "kanal": "PF",
+   "platforma": "YT",
+   "data": "2026-12-23",
+   "tytul": "Karta podatkowa 2027 w Norwegii: sprawdź 3 rzeczy, zanim zapłacisz 6…",
+   "wysw": 401,
+   "kom": 0,
+   "link": "https://youtu.be/uAnQVrx4v70"
+  },
+  {
+   "kanal": "PF",
    "platforma": "IG",
    "data": "2026-12-23",
    "tytul": "Karta podatkowa na 2027 już jest. Otwórz ją i sprawdź 3 rzeczy, zanim…",
    "kom": 0,
    "link": "https://www.instagram.com/reel/DhTAgv8GQUc/",
-   "wysw": 200,
+   "wysw": 202,
    "zapis": 0,
    "udost": 0,
-   "sr_s": 15
+   "sr_s": 14
   },
   {
    "kanal": "SZ",
@@ -54,9 +66,9 @@
    "tytul": "Wiedziałeś, że kokaina z alkoholem tworzy w organizmie nową substancj…",
    "kom": 11,
    "link": "https://www.instagram.com/reel/DhQbsKDmJCm/",
-   "wysw": 24548,
-   "zapis": 58,
-   "udost": 944,
+   "wysw": 25100,
+   "zapis": 61,
+   "udost": 949,
    "sr_s": 26
   },
   {
@@ -64,7 +76,7 @@
    "platforma": "YT",
    "data": "2026-12-22",
    "tytul": "Kokaina, piwo i tabletka „na sen” od kumpla. Co się dzieje w ciele? #…",
-   "wysw": 106,
+   "wysw": 110,
    "kom": 0,
    "link": "https://youtu.be/xKuAnlOEmsg"
   },
@@ -75,10 +87,10 @@
    "tytul": "Ognisko na plaży. „Nitro. Spróbuj, fajny lot.” Ktoś, kogo Kuba prawie…",
    "kom": 1,
    "link": "https://www.instagram.com/reel/DhN262SnEC0/",
-   "wysw": 2995,
+   "wysw": 3047,
    "zapis": 9,
    "udost": 49,
-   "sr_s": 14
+   "sr_s": 15
   },
   {
    "kanal": "LCB",
@@ -94,7 +106,7 @@
    "platforma": "YT",
    "data": "2026-12-21",
    "tytul": "„Nitro. Fajny lot.” Co gaz z balonika robi z mózgiem nastolatka #shor…",
-   "wysw": 16,
+   "wysw": 18,
    "kom": 1,
    "link": "https://youtu.be/ILF_OhKHb_k"
   },
@@ -109,6 +121,15 @@
    "zapis": 0,
    "udost": 0,
    "sr_s": 7
+  },
+  {
+   "kanal": "PF",
+   "platforma": "YT",
+   "data": "2026-12-20",
+   "tytul": "Norwegia od 1 stycznia: podatek niższy o ok. 3 100 koron #shorts",
+   "wysw": 372,
+   "kom": 0,
+   "link": "https://youtu.be/2pKR2WoVxMU"
   },
   {
    "kanal": "PF",
@@ -129,9 +150,9 @@
    "tytul": "„Weź to. Jak będziesz zmęczony, to ci pomoże.” Kumpel chce pomóc i da…",
    "kom": 6,
    "link": "https://www.instagram.com/reel/DhGIjIZD91e/",
-   "wysw": 5314,
+   "wysw": 5417,
    "zapis": 25,
-   "udost": 178,
+   "udost": 180,
    "sr_s": 19
   },
   {
@@ -139,7 +160,7 @@
    "platforma": "YT",
    "data": "2026-12-18",
    "tytul": "„Weź, to ci pomoże”. Lek kumpla na ADHD przed maturą #shorts",
-   "wysw": 408,
+   "wysw": 410,
    "kom": 1,
    "link": "https://youtu.be/Ik9qrxffMFk"
   },
@@ -154,6 +175,15 @@
    "zapis": 0,
    "udost": 0,
    "sr_s": 10
+  },
+  {
+   "kanal": "PF",
+   "platforma": "YT",
+   "data": "2026-12-18",
+   "tytul": "Przelew z Norwegii do Polski na święta: wyślij do 23 grudnia #shorts",
+   "wysw": 75,
+   "kom": 1,
+   "link": "https://youtu.be/aRQmeCNkTPY"
   },
   {
    "kanal": "LCB",
@@ -181,7 +211,7 @@
    "platforma": "YT",
    "data": "2026-12-16",
    "tytul": "Co siedzi w wycięciu MacBooka? Kamera, czujnik i dioda #shorts",
-   "wysw": 1027,
+   "wysw": 1028,
    "kom": 1,
    "link": "https://youtu.be/UhNeQFvi1fo"
   },
@@ -198,23 +228,32 @@
    "sr_s": 15
   },
   {
+   "kanal": "PF",
+   "platforma": "YT",
+   "data": "2026-12-16",
+   "tytul": "Norgespris wygasa 31.12. Zamów od nowa, nowy termin 20 stycznia #shor…",
+   "wysw": 191,
+   "kom": 1,
+   "link": "https://youtu.be/S1JZRmy88i8"
+  },
+  {
    "kanal": "SZ",
    "platforma": "IG",
    "data": "2026-12-15",
    "tytul": "„Jutro sprawdzian? Weź, to krajówka. Nie zaśniesz do rana.” Tak to cz…",
    "kom": 5,
    "link": "https://www.instagram.com/reel/Dg-aNfrCVU6/",
-   "wysw": 6707,
+   "wysw": 6844,
    "zapis": 35,
-   "udost": 432,
-   "sr_s": 23
+   "udost": 433,
+   "sr_s": 22
   },
   {
    "kanal": "SZ",
    "platforma": "YT",
    "data": "2026-12-15",
    "tytul": "„Weź, to krajówka” przed sprawdzianem. Co robi amfetamina #shorts",
-   "wysw": 472,
+   "wysw": 476,
    "kom": 3,
    "link": "https://youtu.be/FzRfMDac-4k"
   },
@@ -250,27 +289,6 @@
    "zapis": 56,
    "kom": 3,
    "link": "https://www.facebook.com/reel/1873172907035385"
-  },
-  {
-   "kanal": "SZ",
-   "platforma": "IG",
-   "data": "2026-12-11",
-   "tytul": "„Siema mordzia, strzelimy po browarku?” Tak to się często zaczyna 👇",
-   "kom": 5,
-   "link": "https://www.instagram.com/reel/Dg0G9ozFhGb/",
-   "wysw": 3239,
-   "zapis": 7,
-   "udost": 91,
-   "sr_s": 19
-  },
-  {
-   "kanal": "SZ",
-   "platforma": "YT",
-   "data": "2026-12-11",
-   "tytul": "„Strzelimy po browarku?” Tak to się zaczyna #shorts",
-   "wysw": 1184,
-   "kom": 2,
-   "link": "https://youtu.be/1IbTrGRs18Y"
   },
   {
    "kanal": "SZ",
@@ -557,8 +575,5 @@
    "stan": "hejt"
   }
  ],
- "bledy": [
-  "YT PF: URLError <urlopen error [Errno 60] Operation timed out>",
-  "KOM YT TTD: TimeoutError [Errno 60] Operation timed out"
- ]
+ "bledy": []
 }
