@@ -1,21 +1,21 @@
 {
- "aktualizacja": "2026-12-27 11:30",
+ "aktualizacja": "2026-12-27 13:16",
  "okno_dni": 14,
  "fb_zrodlo": "reczne 12.12 13:10 (Business Suite)",
  "kanaly": {
   "PF": {
    "nazwa": "Pasywna fikcja",
-   "ig": {
-    "obserw": 184
+   "yt": {
+    "subs": 48
    }
   },
   "SZ": {
    "nazwa": "Strażnicy Zdrowia",
    "yt": {
-    "subs": 39
+    "subs": 40
    },
    "ig": {
-    "obserw": 556
+    "obserw": 562
    }
   },
   "LCB": {
@@ -28,7 +28,10 @@
    }
   },
   "TTD": {
-   "nazwa": "Tak to działa TV"
+   "nazwa": "Tak to działa TV",
+   "yt": {
+    "subs": 66
+   }
   }
  },
  "rolki": [
@@ -39,31 +42,28 @@
    "tytul": "Bullying: Kuba ma 12 lat i śmieją się z jego butów. Rodziców nie stać…",
    "kom": 1,
    "link": "https://www.instagram.com/reel/Dhau7E2FZOL/",
-   "wysw": 362,
-   "zapis": 0,
-   "udost": 3,
-   "sr_s": 8
+   "wysw": 1373,
+   "zapis": 1,
+   "udost": 23,
+   "sr_s": 9
   },
   {
    "kanal": "SZ",
    "platforma": "YT",
    "data": "2026-12-26",
    "tytul": "Bullying: Kuba ma 12 lat i śmieją się z jego butów #shorts",
-   "wysw": 3,
+   "wysw": 33,
    "kom": 1,
    "link": "https://youtu.be/wJcCvWHUAWg"
   },
   {
    "kanal": "PF",
-   "platforma": "IG",
+   "platforma": "YT",
    "data": "2026-12-23",
-   "tytul": "Karta podatkowa na 2027 już jest. Otwórz ją i sprawdź 3 rzeczy, zanim…",
+   "tytul": "Karta podatkowa 2027 w Norwegii: sprawdź 3 rzeczy, zanim zapłacisz 6…",
+   "wysw": 406,
    "kom": 0,
-   "link": "https://www.instagram.com/reel/DhTAgv8GQUc/",
-   "wysw": 202,
-   "zapis": 0,
-   "udost": 0,
-   "sr_s": 14
+   "link": "https://youtu.be/uAnQVrx4v70"
   },
   {
    "kanal": "SZ",
@@ -72,9 +72,9 @@
    "tytul": "Wiedziałeś, że kokaina z alkoholem tworzy w organizmie nową substancj…",
    "kom": 11,
    "link": "https://www.instagram.com/reel/DhQbsKDmJCm/",
-   "wysw": 25652,
-   "zapis": 61,
-   "udost": 953,
+   "wysw": 26193,
+   "zapis": 63,
+   "udost": 961,
    "sr_s": 26
   },
   {
@@ -82,7 +82,7 @@
    "platforma": "YT",
    "data": "2026-12-22",
    "tytul": "Kokaina, piwo i tabletka „na sen” od kumpla. Co się dzieje w ciele? #…",
-   "wysw": 111,
+   "wysw": 113,
    "kom": 0,
    "link": "https://youtu.be/xKuAnlOEmsg"
   },
@@ -93,9 +93,9 @@
    "tytul": "Ognisko na plaży. „Nitro. Spróbuj, fajny lot.” Ktoś, kogo Kuba prawie…",
    "kom": 1,
    "link": "https://www.instagram.com/reel/DhN262SnEC0/",
-   "wysw": 3079,
+   "wysw": 3133,
    "zapis": 9,
-   "udost": 49,
+   "udost": 50,
    "sr_s": 15
   },
   {
@@ -112,7 +112,7 @@
    "platforma": "YT",
    "data": "2026-12-21",
    "tytul": "„Nitro. Fajny lot.” Co gaz z balonika robi z mózgiem nastolatka #shor…",
-   "wysw": 18,
+   "wysw": 19,
    "kom": 1,
    "link": "https://youtu.be/ILF_OhKHb_k"
   },
@@ -130,15 +130,12 @@
   },
   {
    "kanal": "PF",
-   "platforma": "IG",
+   "platforma": "YT",
    "data": "2026-12-20",
-   "tytul": "3 138 kr mniej podatku w roku. Tyle wychodzi od 1 stycznia przy pensj…",
+   "tytul": "Norwegia od 1 stycznia: podatek niższy o ok. 3 100 koron #shorts",
+   "wysw": 374,
    "kom": 0,
-   "link": "https://www.instagram.com/reel/DhLSH3SHn1v/",
-   "wysw": 173,
-   "zapis": 0,
-   "udost": 0,
-   "sr_s": 9
+   "link": "https://youtu.be/2pKR2WoVxMU"
   },
   {
    "kanal": "SZ",
@@ -147,8 +144,8 @@
    "tytul": "„Weź to. Jak będziesz zmęczony, to ci pomoże.” Kumpel chce pomóc i da…",
    "kom": 6,
    "link": "https://www.instagram.com/reel/DhGIjIZD91e/",
-   "wysw": 5506,
-   "zapis": 26,
+   "wysw": 5615,
+   "zapis": 27,
    "udost": 183,
    "sr_s": 19
   },
@@ -157,21 +154,18 @@
    "platforma": "YT",
    "data": "2026-12-18",
    "tytul": "„Weź, to ci pomoże”. Lek kumpla na ADHD przed maturą #shorts",
-   "wysw": 410,
+   "wysw": 411,
    "kom": 1,
    "link": "https://youtu.be/Ik9qrxffMFk"
   },
   {
    "kanal": "PF",
-   "platforma": "IG",
+   "platforma": "YT",
    "data": "2026-12-18",
-   "tytul": "Wysyłasz pieniądze rodzinie na święta? Masz czas do środy 23 grudnia 👇",
+   "tytul": "Przelew z Norwegii do Polski na święta: wyślij do 23 grudnia #shorts",
+   "wysw": 75,
    "kom": 1,
-   "link": "https://www.instagram.com/reel/DhGIlV8lOfB/",
-   "wysw": 187,
-   "zapis": 0,
-   "udost": 0,
-   "sr_s": 10
+   "link": "https://youtu.be/aRQmeCNkTPY"
   },
   {
    "kanal": "LCB",
@@ -195,16 +189,22 @@
    "sr_s": 24
   },
   {
-   "kanal": "PF",
-   "platforma": "IG",
+   "kanal": "TTD",
+   "platforma": "YT",
    "data": "2026-12-16",
-   "tytul": "",
-   "kom": 0,
-   "link": "https://www.instagram.com/reel/DhA-7SFnKLW/",
-   "wysw": 845,
-   "zapis": 8,
-   "udost": 31,
-   "sr_s": 15
+   "tytul": "Co siedzi w wycięciu MacBooka? Kamera, czujnik i dioda #shorts",
+   "wysw": 1030,
+   "kom": 1,
+   "link": "https://youtu.be/UhNeQFvi1fo"
+  },
+  {
+   "kanal": "PF",
+   "platforma": "YT",
+   "data": "2026-12-16",
+   "tytul": "Norgespris wygasa 31.12. Zamów od nowa, nowy termin 20 stycznia #shor…",
+   "wysw": 191,
+   "kom": 1,
+   "link": "https://youtu.be/S1JZRmy88i8"
   },
   {
    "kanal": "SZ",
@@ -213,9 +213,9 @@
    "tytul": "„Jutro sprawdzian? Weź, to krajówka. Nie zaśniesz do rana.” Tak to cz…",
    "kom": 5,
    "link": "https://www.instagram.com/reel/Dg-aNfrCVU6/",
-   "wysw": 6982,
+   "wysw": 7119,
    "zapis": 36,
-   "udost": 438,
+   "udost": 443,
    "sr_s": 23
   },
   {
@@ -223,7 +223,7 @@
    "platforma": "YT",
    "data": "2026-12-15",
    "tytul": "„Weź, to krajówka” przed sprawdzianem. Co robi amfetamina #shorts",
-   "wysw": 476,
+   "wysw": 478,
    "kom": 3,
    "link": "https://youtu.be/FzRfMDac-4k"
   },
@@ -232,7 +232,7 @@
    "platforma": "YT",
    "data": "2026-12-14",
    "tytul": "Co gdyby Polska wyszła z Unii? Sprawdziłem Twój portfel #shorts",
-   "wysw": 2545,
+   "wysw": 2547,
    "kom": 23,
    "link": "https://youtu.be/21nD8m-3KHc"
   },
@@ -532,21 +532,9 @@
    "odp": true,
    "link": "https://www.youtube.com/watch?v=21nD8m-3KHc&lc=Ugzwf9ncs5ucVg7jqgJ4AaABAg",
    "stan": "odp"
-  },
-  {
-   "kanal": "SZ",
-   "platforma": "YT",
-   "czas": "2026-12-12T12:55:44Z",
-   "autor": "Z.",
-   "tekst": "",
-   "film": "„Strzelimy po browarku?” Tak to się zaczyna #shor…",
-   "odp": false,
-   "link": "https://www.youtube.com/watch?v=1IbTrGRs18Y&lc=UgywNzBd8E_LNhTtPgx4AaABAg",
-   "stan": "hejt"
   }
  ],
  "bledy": [
-  "YT PF: URLError <urlopen error [Errno 8] nodename nor servname provided, or not known>",
-  "YT TTD: TimeoutError [Errno 60] Operation timed out"
+  "IG PF: TimeoutError The read operation timed out"
  ]
 }
