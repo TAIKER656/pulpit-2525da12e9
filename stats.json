@@ -1,5 +1,5 @@
 {
- "aktualizacja": "2026-12-28 08:46",
+ "aktualizacja": "2026-12-28 13:47",
  "okno_dni": 14,
  "fb_zrodlo": "reczne 28.12 08:45 (Business Suite)",
  "kanaly": {
@@ -16,9 +16,6 @@
    "nazwa": "Strażnicy Zdrowia",
    "yt": {
     "subs": 40
-   },
-   "ig": {
-    "obserw": 564
    }
   },
   "LCB": {
@@ -38,18 +35,6 @@
   }
  },
  "rolki": [
-  {
-   "kanal": "SZ",
-   "platforma": "IG",
-   "data": "2026-12-26",
-   "tytul": "Bullying: Kuba ma 12 lat i śmieją się z jego butów. Rodziców nie stać…",
-   "kom": 1,
-   "link": "https://www.instagram.com/reel/Dhau7E2FZOL/",
-   "wysw": 1587,
-   "zapis": 3,
-   "udost": 23,
-   "sr_s": 8
-  },
   {
    "kanal": "SZ",
    "platforma": "FB",
@@ -104,18 +89,6 @@
   },
   {
    "kanal": "SZ",
-   "platforma": "IG",
-   "data": "2026-12-22",
-   "tytul": "Wiedziałeś, że kokaina z alkoholem tworzy w organizmie nową substancj…",
-   "kom": 13,
-   "link": "https://www.instagram.com/reel/DhQbsKDmJCm/",
-   "wysw": 26939,
-   "zapis": 68,
-   "udost": 969,
-   "sr_s": 26
-  },
-  {
-   "kanal": "SZ",
    "platforma": "FB",
    "data": "2026-12-22",
    "tytul": "Kokaina z alkoholem",
@@ -130,21 +103,9 @@
    "platforma": "YT",
    "data": "2026-12-22",
    "tytul": "Kokaina, piwo i tabletka „na sen” od kumpla. Co się dzieje w ciele? #…",
-   "wysw": 115,
+   "wysw": 116,
    "kom": 0,
    "link": "https://youtu.be/xKuAnlOEmsg"
-  },
-  {
-   "kanal": "SZ",
-   "platforma": "IG",
-   "data": "2026-12-21",
-   "tytul": "Ognisko na plaży. „Nitro. Spróbuj, fajny lot.” Ktoś, kogo Kuba prawie…",
-   "kom": 1,
-   "link": "https://www.instagram.com/reel/DhN262SnEC0/",
-   "wysw": 3181,
-   "zapis": 9,
-   "udost": 50,
-   "sr_s": 15
   },
   {
    "kanal": "SZ",
@@ -218,18 +179,6 @@
    "zapis": 0,
    "udost": 0,
    "sr_s": 9
-  },
-  {
-   "kanal": "SZ",
-   "platforma": "IG",
-   "data": "2026-12-18",
-   "tytul": "„Weź to. Jak będziesz zmęczony, to ci pomoże.” Kumpel chce pomóc i da…",
-   "kom": 6,
-   "link": "https://www.instagram.com/reel/DhGIjIZD91e/",
-   "wysw": 5681,
-   "zapis": 27,
-   "udost": 184,
-   "sr_s": 19
   },
   {
    "kanal": "PF",
@@ -344,18 +293,6 @@
    "wysw": 192,
    "kom": 1,
    "link": "https://youtu.be/S1JZRmy88i8"
-  },
-  {
-   "kanal": "SZ",
-   "platforma": "IG",
-   "data": "2026-12-15",
-   "tytul": "„Jutro sprawdzian? Weź, to krajówka. Nie zaśniesz do rana.” Tak to cz…",
-   "kom": 5,
-   "link": "https://www.instagram.com/reel/Dg-aNfrCVU6/",
-   "wysw": 7273,
-   "zapis": 36,
-   "udost": 446,
-   "sr_s": 22
   },
   {
    "kanal": "SZ",
@@ -684,5 +621,7 @@
    "stan": "odp"
   }
  ],
- "bledy": []
+ "bledy": [
+  "IG SZ: TimeoutError The read operation timed out"
+ ]
 }
