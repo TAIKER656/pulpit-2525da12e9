@@ -1,5 +1,5 @@
 {
- "aktualizacja": "2026-12-28 18:10",
+ "aktualizacja": "2026-12-28 21:01",
  "okno_dni": 14,
  "fb_zrodlo": "reczne 28.12 08:45 (Business Suite)",
  "kanaly": {
@@ -15,17 +15,14 @@
   "SZ": {
    "nazwa": "Strażnicy Zdrowia",
    "yt": {
-    "subs": 42
+    "subs": 40
    },
    "ig": {
-    "obserw": 567
+    "obserw": 559
    }
   },
   "LCB": {
    "nazwa": "Linia Czasu B",
-   "yt": {
-    "subs": 40
-   },
    "ig": {
     "obserw": 27
    }
@@ -39,39 +36,6 @@
  },
  "rolki": [
   {
-   "kanal": "PF",
-   "platforma": "IG",
-   "data": "2026-12-28",
-   "tytul": "3 lata pracy w Norwegii mogą dać około 1 350 kr emerytury co miesiąc.…",
-   "kom": 1,
-   "link": "https://www.instagram.com/reel/Dhf5Wo9SvqM/",
-   "wysw": 133,
-   "zapis": 0,
-   "udost": 0,
-   "sr_s": 17
-  },
-  {
-   "kanal": "PF",
-   "platforma": "YT",
-   "data": "2026-12-28",
-   "tytul": "3 lata pracy w Norwegii = 1 350 kr emerytury miesięcznie? #shorts",
-   "wysw": 4,
-   "kom": 1,
-   "link": "https://youtu.be/VepILNIjAO8"
-  },
-  {
-   "kanal": "SZ",
-   "platforma": "IG",
-   "data": "2026-12-26",
-   "tytul": "Bullying: Kuba ma 12 lat i śmieją się z jego butów. Rodziców nie stać…",
-   "kom": 1,
-   "link": "https://www.instagram.com/reel/Dhau7E2FZOL/",
-   "wysw": 1616,
-   "zapis": 3,
-   "udost": 23,
-   "sr_s": 8
-  },
-  {
    "kanal": "SZ",
    "platforma": "FB",
    "data": "2026-12-26",
@@ -84,10 +48,22 @@
   },
   {
    "kanal": "SZ",
+   "platforma": "IG",
+   "data": "2026-12-26",
+   "tytul": "Bullying: Kuba ma 12 lat i śmieją się z jego butów. Rodziców nie stać…",
+   "kom": 1,
+   "link": "https://www.instagram.com/reel/Dhau7E2FZOL/",
+   "wysw": 1316,
+   "zapis": 1,
+   "udost": 22,
+   "sr_s": 9
+  },
+  {
+   "kanal": "SZ",
    "platforma": "YT",
    "data": "2026-12-26",
    "tytul": "Bullying: Kuba ma 12 lat i śmieją się z jego butów #shorts",
-   "wysw": 73,
+   "wysw": 25,
    "kom": 1,
    "link": "https://youtu.be/wJcCvWHUAWg"
   },
@@ -107,7 +83,7 @@
    "platforma": "YT",
    "data": "2026-12-23",
    "tytul": "Karta podatkowa 2027 w Norwegii: sprawdź 3 rzeczy, zanim zapłacisz 6…",
-   "wysw": 409,
+   "wysw": 404,
    "kom": 0,
    "link": "https://youtu.be/uAnQVrx4v70"
   },
@@ -118,7 +94,7 @@
    "tytul": "Karta podatkowa na 2027 już jest. Otwórz ją i sprawdź 3 rzeczy, zanim…",
    "kom": 0,
    "link": "https://www.instagram.com/reel/DhTAgv8GQUc/",
-   "wysw": 209,
+   "wysw": 202,
    "zapis": 0,
    "udost": 0,
    "sr_s": 14
@@ -128,11 +104,11 @@
    "platforma": "IG",
    "data": "2026-12-22",
    "tytul": "Wiedziałeś, że kokaina z alkoholem tworzy w organizmie nową substancj…",
-   "kom": 14,
+   "kom": 11,
    "link": "https://www.instagram.com/reel/DhQbsKDmJCm/",
-   "wysw": 27147,
-   "zapis": 68,
-   "udost": 973,
+   "wysw": 26080,
+   "zapis": 63,
+   "udost": 961,
    "sr_s": 26
   },
   {
@@ -151,7 +127,7 @@
    "platforma": "YT",
    "data": "2026-12-22",
    "tytul": "Kokaina, piwo i tabletka „na sen” od kumpla. Co się dzieje w ciele? #…",
-   "wysw": 116,
+   "wysw": 113,
    "kom": 0,
    "link": "https://youtu.be/xKuAnlOEmsg"
   },
@@ -162,7 +138,7 @@
    "tytul": "Ognisko na plaży. „Nitro. Spróbuj, fajny lot.” Ktoś, kogo Kuba prawie…",
    "kom": 1,
    "link": "https://www.instagram.com/reel/DhN262SnEC0/",
-   "wysw": 3185,
+   "wysw": 3116,
    "zapis": 9,
    "udost": 50,
    "sr_s": 15
@@ -177,15 +153,6 @@
    "udost": 0,
    "zapis": 0,
    "kom": 1
-  },
-  {
-   "kanal": "LCB",
-   "platforma": "YT",
-   "data": "2026-12-21",
-   "tytul": "Co gdyby rząd nie zabrał pieniędzy z OFE? Sprawdziłem Twój portfel #s…",
-   "wysw": 132,
-   "kom": 1,
-   "link": "https://youtu.be/aAHcijgSDLY"
   },
   {
    "kanal": "SZ",
@@ -224,7 +191,7 @@
    "platforma": "YT",
    "data": "2026-12-20",
    "tytul": "Norwegia od 1 stycznia: podatek niższy o ok. 3 100 koron #shorts",
-   "wysw": 376,
+   "wysw": 373,
    "kom": 0,
    "link": "https://youtu.be/2pKR2WoVxMU"
   },
@@ -235,7 +202,7 @@
    "tytul": "3 138 kr mniej podatku w roku. Tyle wychodzi od 1 stycznia przy pensj…",
    "kom": 0,
    "link": "https://www.instagram.com/reel/DhLSH3SHn1v/",
-   "wysw": 177,
+   "wysw": 173,
    "zapis": 0,
    "udost": 0,
    "sr_s": 9
@@ -247,9 +214,9 @@
    "tytul": "„Weź to. Jak będziesz zmęczony, to ci pomoże.” Kumpel chce pomóc i da…",
    "kom": 6,
    "link": "https://www.instagram.com/reel/DhGIjIZD91e/",
-   "wysw": 5726,
+   "wysw": 5601,
    "zapis": 27,
-   "udost": 189,
+   "udost": 183,
    "sr_s": 19
   },
   {
@@ -290,7 +257,7 @@
    "tytul": "Wysyłasz pieniądze rodzinie na święta? Masz czas do środy 23 grudnia 👇",
    "kom": 1,
    "link": "https://www.instagram.com/reel/DhGIlV8lOfB/",
-   "wysw": 188,
+   "wysw": 187,
    "zapis": 0,
    "udost": 0,
    "sr_s": 10
@@ -300,18 +267,9 @@
    "platforma": "YT",
    "data": "2026-12-18",
    "tytul": "Przelew z Norwegii do Polski na święta: wyślij do 23 grudnia #shorts",
-   "wysw": 76,
+   "wysw": 75,
    "kom": 1,
    "link": "https://youtu.be/aRQmeCNkTPY"
-  },
-  {
-   "kanal": "LCB",
-   "platforma": "YT",
-   "data": "2026-12-17",
-   "tytul": "Co gdyby Unia nie zamknęła nam zakładów? Sprawdziłem, kto to zrobił #…",
-   "wysw": 1270,
-   "kom": 7,
-   "link": "https://youtu.be/al7FHnyr-nk"
   },
   {
    "kanal": "LCB",
@@ -352,7 +310,7 @@
    "tytul": "",
    "kom": 0,
    "link": "https://www.instagram.com/reel/DhA-7SFnKLW/",
-   "wysw": 847,
+   "wysw": 846,
    "zapis": 8,
    "udost": 31,
    "sr_s": 15
@@ -362,7 +320,7 @@
    "platforma": "YT",
    "data": "2026-12-16",
    "tytul": "Norgespris wygasa 31.12. Zamów od nowa, nowy termin 20 stycznia #shor…",
-   "wysw": 192,
+   "wysw": 191,
    "kom": 1,
    "link": "https://youtu.be/S1JZRmy88i8"
   },
@@ -373,10 +331,10 @@
    "tytul": "„Jutro sprawdzian? Weź, to krajówka. Nie zaśniesz do rana.” Tak to cz…",
    "kom": 5,
    "link": "https://www.instagram.com/reel/Dg-aNfrCVU6/",
-   "wysw": 7343,
+   "wysw": 7094,
    "zapis": 36,
-   "udost": 457,
-   "sr_s": 22
+   "udost": 443,
+   "sr_s": 23
   },
   {
    "kanal": "SZ",
@@ -397,15 +355,6 @@
    "udost": 17,
    "zapis": 81,
    "kom": 27
-  },
-  {
-   "kanal": "LCB",
-   "platforma": "YT",
-   "data": "2026-12-14",
-   "tytul": "Co gdyby Polska wyszła z Unii? Sprawdziłem Twój portfel #shorts",
-   "wysw": 2547,
-   "kom": 23,
-   "link": "https://youtu.be/21nD8m-3KHc"
   },
   {
    "kanal": "LCB",
@@ -705,5 +654,7 @@
    "stan": "odp"
   }
  ],
- "bledy": []
+ "bledy": [
+  "YT LCB: TimeoutError [Errno 60] Operation timed out"
+ ]
 }
