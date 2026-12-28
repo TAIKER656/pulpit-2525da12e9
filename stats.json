@@ -1,7 +1,7 @@
 {
- "aktualizacja": "2026-12-28 08:10",
+ "aktualizacja": "2026-12-28 08:46",
  "okno_dni": 14,
- "fb_zrodlo": "reczne 12.12 13:10 (Business Suite)",
+ "fb_zrodlo": "reczne 28.12 08:45 (Business Suite)",
  "kanaly": {
   "PF": {
    "nazwa": "Pasywna fikcja",
@@ -45,10 +45,21 @@
    "tytul": "Bullying: Kuba ma 12 lat i śmieją się z jego butów. Rodziców nie stać…",
    "kom": 1,
    "link": "https://www.instagram.com/reel/Dhau7E2FZOL/",
-   "wysw": 1579,
+   "wysw": 1587,
    "zapis": 3,
    "udost": 23,
    "sr_s": 8
+  },
+  {
+   "kanal": "SZ",
+   "platforma": "FB",
+   "data": "2026-12-26",
+   "tytul": "Bullying: Kuba ma 12 lat",
+   "wysw": 1575,
+   "sr_s": 7,
+   "udost": 0,
+   "zapis": 0,
+   "kom": 1
   },
   {
    "kanal": "SZ",
@@ -58,6 +69,17 @@
    "wysw": 62,
    "kom": 1,
    "link": "https://youtu.be/wJcCvWHUAWg"
+  },
+  {
+   "kanal": "PF",
+   "platforma": "FB",
+   "data": "2026-12-23",
+   "tytul": "Karta podatkowa 2027: 3 rzeczy",
+   "wysw": 27516,
+   "sr_s": 12,
+   "udost": 6,
+   "zapis": 71,
+   "kom": 6
   },
   {
    "kanal": "PF",
@@ -87,10 +109,21 @@
    "tytul": "Wiedziałeś, że kokaina z alkoholem tworzy w organizmie nową substancj…",
    "kom": 13,
    "link": "https://www.instagram.com/reel/DhQbsKDmJCm/",
-   "wysw": 26933,
+   "wysw": 26939,
    "zapis": 68,
    "udost": 969,
    "sr_s": 26
+  },
+  {
+   "kanal": "SZ",
+   "platforma": "FB",
+   "data": "2026-12-22",
+   "tytul": "Kokaina z alkoholem",
+   "wysw": 352,
+   "sr_s": 13,
+   "udost": 0,
+   "zapis": 1,
+   "kom": 0
   },
   {
    "kanal": "SZ",
@@ -112,6 +145,17 @@
    "zapis": 9,
    "udost": 50,
    "sr_s": 15
+  },
+  {
+   "kanal": "SZ",
+   "platforma": "FB",
+   "data": "2026-12-21",
+   "tytul": "Nitro: fajny lot",
+   "wysw": 236,
+   "sr_s": 3,
+   "udost": 0,
+   "zapis": 0,
+   "kom": 1
   },
   {
    "kanal": "LCB",
@@ -145,6 +189,17 @@
   },
   {
    "kanal": "PF",
+   "platforma": "FB",
+   "data": "2026-12-20",
+   "tytul": "3 138 kr mniej podatku",
+   "wysw": 5967,
+   "sr_s": 10,
+   "udost": 2,
+   "zapis": 1,
+   "kom": 0
+  },
+  {
+   "kanal": "PF",
    "platforma": "YT",
    "data": "2026-12-20",
    "tytul": "Norwegia od 1 stycznia: podatek niższy o ok. 3 100 koron #shorts",
@@ -159,7 +214,7 @@
    "tytul": "3 138 kr mniej podatku w roku. Tyle wychodzi od 1 stycznia przy pensj…",
    "kom": 0,
    "link": "https://www.instagram.com/reel/DhLSH3SHn1v/",
-   "wysw": 174,
+   "wysw": 175,
    "zapis": 0,
    "udost": 0,
    "sr_s": 9
@@ -177,6 +232,17 @@
    "sr_s": 19
   },
   {
+   "kanal": "PF",
+   "platforma": "FB",
+   "data": "2026-12-18",
+   "tytul": "Przelew na święta",
+   "wysw": 804,
+   "sr_s": 8,
+   "udost": 0,
+   "zapis": 0,
+   "kom": 1
+  },
+  {
    "kanal": "SZ",
    "platforma": "YT",
    "data": "2026-12-18",
@@ -184,6 +250,17 @@
    "wysw": 411,
    "kom": 1,
    "link": "https://youtu.be/Ik9qrxffMFk"
+  },
+  {
+   "kanal": "SZ",
+   "platforma": "FB",
+   "data": "2026-12-18",
+   "tytul": "Lek kumpla na ADHD",
+   "wysw": 256,
+   "sr_s": 4,
+   "udost": 0,
+   "zapis": 0,
+   "kom": 0
   },
   {
    "kanal": "PF",
@@ -228,6 +305,17 @@
    "sr_s": 24
   },
   {
+   "kanal": "PF",
+   "platforma": "FB",
+   "data": "2026-12-16",
+   "tytul": "Norgespris wygasa 31.12",
+   "wysw": 19840,
+   "sr_s": 14,
+   "udost": 3,
+   "zapis": 95,
+   "kom": 3
+  },
+  {
    "kanal": "TTD",
    "platforma": "YT",
    "data": "2026-12-16",
@@ -264,7 +352,7 @@
    "tytul": "„Jutro sprawdzian? Weź, to krajówka. Nie zaśniesz do rana.” Tak to cz…",
    "kom": 5,
    "link": "https://www.instagram.com/reel/Dg-aNfrCVU6/",
-   "wysw": 7271,
+   "wysw": 7273,
    "zapis": 36,
    "udost": 446,
    "sr_s": 22
@@ -277,6 +365,17 @@
    "wysw": 478,
    "kom": 3,
    "link": "https://youtu.be/FzRfMDac-4k"
+  },
+  {
+   "kanal": "PF",
+   "platforma": "FB",
+   "data": "2026-12-14",
+   "tytul": "Emerytura z Norwegii od 62 lat",
+   "wysw": 47431,
+   "sr_s": 18,
+   "udost": 17,
+   "zapis": 81,
+   "kom": 27
   },
   {
    "kanal": "LCB",
