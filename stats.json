@@ -1,5 +1,5 @@
 {
- "aktualizacja": "2026-12-28 13:47",
+ "aktualizacja": "2026-12-28 18:10",
  "okno_dni": 14,
  "fb_zrodlo": "reczne 28.12 08:45 (Business Suite)",
  "kanaly": {
@@ -15,7 +15,10 @@
   "SZ": {
    "nazwa": "Strażnicy Zdrowia",
    "yt": {
-    "subs": 40
+    "subs": 42
+   },
+   "ig": {
+    "obserw": 567
    }
   },
   "LCB": {
@@ -36,6 +39,39 @@
  },
  "rolki": [
   {
+   "kanal": "PF",
+   "platforma": "IG",
+   "data": "2026-12-28",
+   "tytul": "3 lata pracy w Norwegii mogą dać około 1 350 kr emerytury co miesiąc.…",
+   "kom": 1,
+   "link": "https://www.instagram.com/reel/Dhf5Wo9SvqM/",
+   "wysw": 133,
+   "zapis": 0,
+   "udost": 0,
+   "sr_s": 17
+  },
+  {
+   "kanal": "PF",
+   "platforma": "YT",
+   "data": "2026-12-28",
+   "tytul": "3 lata pracy w Norwegii = 1 350 kr emerytury miesięcznie? #shorts",
+   "wysw": 4,
+   "kom": 1,
+   "link": "https://youtu.be/VepILNIjAO8"
+  },
+  {
+   "kanal": "SZ",
+   "platforma": "IG",
+   "data": "2026-12-26",
+   "tytul": "Bullying: Kuba ma 12 lat i śmieją się z jego butów. Rodziców nie stać…",
+   "kom": 1,
+   "link": "https://www.instagram.com/reel/Dhau7E2FZOL/",
+   "wysw": 1616,
+   "zapis": 3,
+   "udost": 23,
+   "sr_s": 8
+  },
+  {
    "kanal": "SZ",
    "platforma": "FB",
    "data": "2026-12-26",
@@ -51,7 +87,7 @@
    "platforma": "YT",
    "data": "2026-12-26",
    "tytul": "Bullying: Kuba ma 12 lat i śmieją się z jego butów #shorts",
-   "wysw": 62,
+   "wysw": 73,
    "kom": 1,
    "link": "https://youtu.be/wJcCvWHUAWg"
   },
@@ -82,10 +118,22 @@
    "tytul": "Karta podatkowa na 2027 już jest. Otwórz ją i sprawdź 3 rzeczy, zanim…",
    "kom": 0,
    "link": "https://www.instagram.com/reel/DhTAgv8GQUc/",
-   "wysw": 208,
+   "wysw": 209,
    "zapis": 0,
    "udost": 0,
    "sr_s": 14
+  },
+  {
+   "kanal": "SZ",
+   "platforma": "IG",
+   "data": "2026-12-22",
+   "tytul": "Wiedziałeś, że kokaina z alkoholem tworzy w organizmie nową substancj…",
+   "kom": 14,
+   "link": "https://www.instagram.com/reel/DhQbsKDmJCm/",
+   "wysw": 27147,
+   "zapis": 68,
+   "udost": 973,
+   "sr_s": 26
   },
   {
    "kanal": "SZ",
@@ -106,6 +154,18 @@
    "wysw": 116,
    "kom": 0,
    "link": "https://youtu.be/xKuAnlOEmsg"
+  },
+  {
+   "kanal": "SZ",
+   "platforma": "IG",
+   "data": "2026-12-21",
+   "tytul": "Ognisko na plaży. „Nitro. Spróbuj, fajny lot.” Ktoś, kogo Kuba prawie…",
+   "kom": 1,
+   "link": "https://www.instagram.com/reel/DhN262SnEC0/",
+   "wysw": 3185,
+   "zapis": 9,
+   "udost": 50,
+   "sr_s": 15
   },
   {
    "kanal": "SZ",
@@ -175,10 +235,22 @@
    "tytul": "3 138 kr mniej podatku w roku. Tyle wychodzi od 1 stycznia przy pensj…",
    "kom": 0,
    "link": "https://www.instagram.com/reel/DhLSH3SHn1v/",
-   "wysw": 175,
+   "wysw": 177,
    "zapis": 0,
    "udost": 0,
    "sr_s": 9
+  },
+  {
+   "kanal": "SZ",
+   "platforma": "IG",
+   "data": "2026-12-18",
+   "tytul": "„Weź to. Jak będziesz zmęczony, to ci pomoże.” Kumpel chce pomóc i da…",
+   "kom": 6,
+   "link": "https://www.instagram.com/reel/DhGIjIZD91e/",
+   "wysw": 5726,
+   "zapis": 27,
+   "udost": 189,
+   "sr_s": 19
   },
   {
    "kanal": "PF",
@@ -218,7 +290,7 @@
    "tytul": "Wysyłasz pieniądze rodzinie na święta? Masz czas do środy 23 grudnia 👇",
    "kom": 1,
    "link": "https://www.instagram.com/reel/DhGIlV8lOfB/",
-   "wysw": 187,
+   "wysw": 188,
    "zapis": 0,
    "udost": 0,
    "sr_s": 10
@@ -237,7 +309,7 @@
    "platforma": "YT",
    "data": "2026-12-17",
    "tytul": "Co gdyby Unia nie zamknęła nam zakładów? Sprawdziłem, kto to zrobił #…",
-   "wysw": 1269,
+   "wysw": 1270,
    "kom": 7,
    "link": "https://youtu.be/al7FHnyr-nk"
   },
@@ -280,7 +352,7 @@
    "tytul": "",
    "kom": 0,
    "link": "https://www.instagram.com/reel/DhA-7SFnKLW/",
-   "wysw": 846,
+   "wysw": 847,
    "zapis": 8,
    "udost": 31,
    "sr_s": 15
@@ -293,6 +365,18 @@
    "wysw": 192,
    "kom": 1,
    "link": "https://youtu.be/S1JZRmy88i8"
+  },
+  {
+   "kanal": "SZ",
+   "platforma": "IG",
+   "data": "2026-12-15",
+   "tytul": "„Jutro sprawdzian? Weź, to krajówka. Nie zaśniesz do rana.” Tak to cz…",
+   "kom": 5,
+   "link": "https://www.instagram.com/reel/Dg-aNfrCVU6/",
+   "wysw": 7343,
+   "zapis": 36,
+   "udost": 457,
+   "sr_s": 22
   },
   {
    "kanal": "SZ",
@@ -621,7 +705,5 @@
    "stan": "odp"
   }
  ],
- "bledy": [
-  "IG SZ: TimeoutError The read operation timed out"
- ]
+ "bledy": []
 }
