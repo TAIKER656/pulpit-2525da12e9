@@ -1,5 +1,5 @@
 {
- "aktualizacja": "2026-12-29 13:10",
+ "aktualizacja": "2026-12-29 18:10",
  "okno_dni": 14,
  "fb_zrodlo": "reczne 28.12 08:45 (Business Suite)",
  "kanaly": {
@@ -18,7 +18,7 @@
     "subs": 42
    },
    "ig": {
-    "obserw": 572
+    "obserw": 571
    }
   },
   "LCB": {
@@ -39,13 +39,34 @@
  },
  "rolki": [
   {
+   "kanal": "SZ",
+   "platforma": "IG",
+   "data": "2026-12-29",
+   "tytul": "9 nieodebranych. „Odbierz, stary!” A w jego ciele właśnie gaśnie ster…",
+   "kom": 1,
+   "link": "https://www.instagram.com/reel/DhidThVnEJ2/",
+   "wysw": 448,
+   "zapis": 0,
+   "udost": 1,
+   "sr_s": 11
+  },
+  {
+   "kanal": "SZ",
+   "platforma": "YT",
+   "data": "2026-12-29",
+   "tytul": "„Odbierz, stary!” To nie był Xanax. Co dzieje się w jego ciele? #shor…",
+   "wysw": 0,
+   "kom": 1,
+   "link": "https://youtu.be/94zFKvd6dOg"
+  },
+  {
    "kanal": "PF",
    "platforma": "IG",
    "data": "2026-12-28",
    "tytul": "3 lata pracy w Norwegii mogą dać około 1 350 kr emerytury co miesiąc.…",
    "kom": 1,
    "link": "https://www.instagram.com/reel/Dhf5Wo9SvqM/",
-   "wysw": 2156,
+   "wysw": 2231,
    "zapis": 3,
    "udost": 4,
    "sr_s": 25
@@ -55,7 +76,7 @@
    "platforma": "YT",
    "data": "2026-12-28",
    "tytul": "3 lata pracy w Norwegii = 1 350 kr emerytury miesięcznie? #shorts",
-   "wysw": 415,
+   "wysw": 484,
    "kom": 2,
    "link": "https://youtu.be/VepILNIjAO8"
   },
@@ -66,7 +87,7 @@
    "tytul": "Bullying: Kuba ma 12 lat i śmieją się z jego butów. Rodziców nie stać…",
    "kom": 1,
    "link": "https://www.instagram.com/reel/Dhau7E2FZOL/",
-   "wysw": 1634,
+   "wysw": 1639,
    "zapis": 3,
    "udost": 23,
    "sr_s": 8
@@ -107,7 +128,7 @@
    "platforma": "YT",
    "data": "2026-12-23",
    "tytul": "Karta podatkowa 2027 w Norwegii: sprawdź 3 rzeczy, zanim zapłacisz 6…",
-   "wysw": 409,
+   "wysw": 410,
    "kom": 0,
    "link": "https://youtu.be/uAnQVrx4v70"
   },
@@ -118,7 +139,7 @@
    "tytul": "Karta podatkowa na 2027 już jest. Otwórz ją i sprawdź 3 rzeczy, zanim…",
    "kom": 0,
    "link": "https://www.instagram.com/reel/DhTAgv8GQUc/",
-   "wysw": 210,
+   "wysw": 211,
    "zapis": 0,
    "udost": 0,
    "sr_s": 14
@@ -130,9 +151,9 @@
    "tytul": "Wiedziałeś, że kokaina z alkoholem tworzy w organizmie nową substancj…",
    "kom": 14,
    "link": "https://www.instagram.com/reel/DhQbsKDmJCm/",
-   "wysw": 27591,
-   "zapis": 70,
-   "udost": 983,
+   "wysw": 27727,
+   "zapis": 71,
+   "udost": 990,
    "sr_s": 26
   },
   {
@@ -162,7 +183,7 @@
    "tytul": "Ognisko na plaży. „Nitro. Spróbuj, fajny lot.” Ktoś, kogo Kuba prawie…",
    "kom": 1,
    "link": "https://www.instagram.com/reel/DhN262SnEC0/",
-   "wysw": 3207,
+   "wysw": 3210,
    "zapis": 9,
    "udost": 50,
    "sr_s": 15
@@ -247,9 +268,9 @@
    "tytul": "„Weź to. Jak będziesz zmęczony, to ci pomoże.” Kumpel chce pomóc i da…",
    "kom": 6,
    "link": "https://www.instagram.com/reel/DhGIjIZD91e/",
-   "wysw": 5789,
+   "wysw": 5830,
    "zapis": 27,
-   "udost": 190,
+   "udost": 195,
    "sr_s": 19
   },
   {
@@ -352,7 +373,7 @@
    "tytul": "",
    "kom": 0,
    "link": "https://www.instagram.com/reel/DhA-7SFnKLW/",
-   "wysw": 847,
+   "wysw": 848,
    "zapis": 8,
    "udost": 31,
    "sr_s": 15
@@ -373,9 +394,9 @@
    "tytul": "„Jutro sprawdzian? Weź, to krajówka. Nie zaśniesz do rana.” Tak to cz…",
    "kom": 5,
    "link": "https://www.instagram.com/reel/Dg-aNfrCVU6/",
-   "wysw": 7459,
-   "zapis": 38,
-   "udost": 459,
+   "wysw": 7512,
+   "zapis": 39,
+   "udost": 460,
    "sr_s": 22
   },
   {
