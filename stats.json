@@ -1,5 +1,5 @@
 {
- "aktualizacja": "2026-12-28 22:10",
+ "aktualizacja": "2026-12-29 08:34",
  "okno_dni": 14,
  "fb_zrodlo": "reczne 28.12 08:45 (Business Suite)",
  "kanaly": {
@@ -9,16 +9,13 @@
     "subs": 48
    },
    "ig": {
-    "obserw": 190
+    "obserw": 192
    }
   },
   "SZ": {
    "nazwa": "Strażnicy Zdrowia",
    "yt": {
     "subs": 42
-   },
-   "ig": {
-    "obserw": 569
    }
   },
   "LCB": {
@@ -45,31 +42,19 @@
    "tytul": "3 lata pracy w Norwegii mogą dać około 1 350 kr emerytury co miesiąc.…",
    "kom": 1,
    "link": "https://www.instagram.com/reel/Dhf5Wo9SvqM/",
-   "wysw": 1530,
+   "wysw": 2053,
    "zapis": 1,
-   "udost": 0,
-   "sr_s": 19
+   "udost": 4,
+   "sr_s": 26
   },
   {
    "kanal": "PF",
    "platforma": "YT",
    "data": "2026-12-28",
    "tytul": "3 lata pracy w Norwegii = 1 350 kr emerytury miesięcznie? #shorts",
-   "wysw": 200,
-   "kom": 1,
+   "wysw": 369,
+   "kom": 2,
    "link": "https://youtu.be/VepILNIjAO8"
-  },
-  {
-   "kanal": "SZ",
-   "platforma": "IG",
-   "data": "2026-12-26",
-   "tytul": "Bullying: Kuba ma 12 lat i śmieją się z jego butów. Rodziców nie stać…",
-   "kom": 1,
-   "link": "https://www.instagram.com/reel/Dhau7E2FZOL/",
-   "wysw": 1621,
-   "zapis": 3,
-   "udost": 23,
-   "sr_s": 8
   },
   {
    "kanal": "SZ",
@@ -125,18 +110,6 @@
   },
   {
    "kanal": "SZ",
-   "platforma": "IG",
-   "data": "2026-12-22",
-   "tytul": "Wiedziałeś, że kokaina z alkoholem tworzy w organizmie nową substancj…",
-   "kom": 14,
-   "link": "https://www.instagram.com/reel/DhQbsKDmJCm/",
-   "wysw": 27326,
-   "zapis": 69,
-   "udost": 973,
-   "sr_s": 26
-  },
-  {
-   "kanal": "SZ",
    "platforma": "FB",
    "data": "2026-12-22",
    "tytul": "Kokaina z alkoholem",
@@ -151,21 +124,9 @@
    "platforma": "YT",
    "data": "2026-12-22",
    "tytul": "Kokaina, piwo i tabletka „na sen” od kumpla. Co się dzieje w ciele? #…",
-   "wysw": 116,
+   "wysw": 120,
    "kom": 0,
    "link": "https://youtu.be/xKuAnlOEmsg"
-  },
-  {
-   "kanal": "SZ",
-   "platforma": "IG",
-   "data": "2026-12-21",
-   "tytul": "Ognisko na plaży. „Nitro. Spróbuj, fajny lot.” Ktoś, kogo Kuba prawie…",
-   "kom": 1,
-   "link": "https://www.instagram.com/reel/DhN262SnEC0/",
-   "wysw": 3191,
-   "zapis": 9,
-   "udost": 50,
-   "sr_s": 15
   },
   {
    "kanal": "SZ",
@@ -235,22 +196,10 @@
    "tytul": "3 138 kr mniej podatku w roku. Tyle wychodzi od 1 stycznia przy pensj…",
    "kom": 0,
    "link": "https://www.instagram.com/reel/DhLSH3SHn1v/",
-   "wysw": 177,
+   "wysw": 178,
    "zapis": 0,
    "udost": 0,
    "sr_s": 9
-  },
-  {
-   "kanal": "SZ",
-   "platforma": "IG",
-   "data": "2026-12-18",
-   "tytul": "„Weź to. Jak będziesz zmęczony, to ci pomoże.” Kumpel chce pomóc i da…",
-   "kom": 6,
-   "link": "https://www.instagram.com/reel/DhGIjIZD91e/",
-   "wysw": 5759,
-   "zapis": 27,
-   "udost": 190,
-   "sr_s": 19
   },
   {
    "kanal": "PF",
@@ -368,18 +317,6 @@
   },
   {
    "kanal": "SZ",
-   "platforma": "IG",
-   "data": "2026-12-15",
-   "tytul": "„Jutro sprawdzian? Weź, to krajówka. Nie zaśniesz do rana.” Tak to cz…",
-   "kom": 5,
-   "link": "https://www.instagram.com/reel/Dg-aNfrCVU6/",
-   "wysw": 7374,
-   "zapis": 37,
-   "udost": 457,
-   "sr_s": 22
-  },
-  {
-   "kanal": "SZ",
    "platforma": "YT",
    "data": "2026-12-15",
    "tytul": "„Weź, to krajówka” przed sprawdzianem. Co robi amfetamina #shorts",
@@ -397,27 +334,6 @@
    "udost": 17,
    "zapis": 81,
    "kom": 27
-  },
-  {
-   "kanal": "LCB",
-   "platforma": "YT",
-   "data": "2026-12-14",
-   "tytul": "Co gdyby Polska wyszła z Unii? Sprawdziłem Twój portfel #shorts",
-   "wysw": 2547,
-   "kom": 23,
-   "link": "https://youtu.be/21nD8m-3KHc"
-  },
-  {
-   "kanal": "LCB",
-   "platforma": "IG",
-   "data": "2026-12-14",
-   "tytul": "Co gdyby Polska dziś wyszła z Unii? Sprawdziłem, ile kosztowałoby to…",
-   "kom": 9,
-   "link": "https://www.instagram.com/reel/Dg71VMoCL5i/",
-   "wysw": 2110,
-   "zapis": 2,
-   "udost": 0,
-   "sr_s": 23
   },
   {
    "kanal": "PF",
@@ -540,6 +456,17 @@
  ],
  "komentarze": [
   {
+   "kanal": "PF",
+   "platforma": "YT",
+   "czas": "2026-12-28T22:47:23Z",
+   "autor": "J.",
+   "tekst": "❤❤❤❤❤❤❤❤❤❤",
+   "film": "3 lata pracy w Norwegii = 1 350 kr emerytury mies…",
+   "odp": false,
+   "link": "https://www.youtube.com/watch?v=VepILNIjAO8&lc=Ugyk5epeENtSpztM4f94AaABAg",
+   "stan": "czeka"
+  },
+  {
    "kanal": "LCB",
    "platforma": "YT",
    "czas": "2026-12-21T07:02:07Z",
@@ -648,62 +575,9 @@
    "odp": false,
    "link": "https://www.youtube.com/watch?v=21nD8m-3KHc&lc=Ugx9Yhl2dfjTx-pQ5jN4AaABAg",
    "stan": "hejt"
-  },
-  {
-   "kanal": "LCB",
-   "platforma": "YT",
-   "czas": "2026-12-14T21:17:27Z",
-   "autor": "M.",
-   "tekst": "Bzura. Na wyjściu byśmy tylko skorzystali. Ale UNI na to nie stać. Bo to nie my ale oni by nam musieli oddać.",
-   "film": "Co gdyby Polska wyszła z Unii? Sprawdziłem Twój p…",
-   "odp": true,
-   "link": "https://www.youtube.com/watch?v=21nD8m-3KHc&lc=UgztPrGsdLeAbGYFmrV4AaABAg",
-   "stan": "odp"
-  },
-  {
-   "kanal": "LCB",
-   "platforma": "YT",
-   "czas": "2026-12-14T20:28:02Z",
-   "autor": "M.",
-   "tekst": "Zapomniałeś o sponsorowaniu banderowskiej ukrainy",
-   "film": "Co gdyby Polska wyszła z Unii? Sprawdziłem Twój p…",
-   "odp": true,
-   "link": "https://www.youtube.com/watch?v=21nD8m-3KHc&lc=UgyB81W9_eQTeDYss1l4AaABAg",
-   "stan": "odp"
-  },
-  {
-   "kanal": "LCB",
-   "platforma": "YT",
-   "czas": "2026-12-14T19:39:47Z",
-   "autor": "R.",
-   "tekst": "A nie lepiej by nam było mieć z Unią taką umowę jak ma Norwegia i Szwajcaria.Zadnych eteesów,tańsza energii tańsza produkcja, bez emigrantów możemy nakładać po…",
-   "film": "Co gdyby Polska wyszła z Unii? Sprawdziłem Twój p…",
-   "odp": true,
-   "link": "https://www.youtube.com/watch?v=21nD8m-3KHc&lc=Ugw7MiNY4A-mACYaxDN4AaABAg",
-   "stan": "odp"
-  },
-  {
-   "kanal": "LCB",
-   "platforma": "YT",
-   "czas": "2026-12-14T19:30:42Z",
-   "autor": "E.",
-   "tekst": "Polska dałaby radę i tyle w temacie 👍👍👍🇵🇱🇵🇱🇵🇱",
-   "film": "Co gdyby Polska wyszła z Unii? Sprawdziłem Twój p…",
-   "odp": true,
-   "link": "https://www.youtube.com/watch?v=21nD8m-3KHc&lc=UgyABEaR4hAk5RLe2Ph4AaABAg",
-   "stan": "odp"
-  },
-  {
-   "kanal": "LCB",
-   "platforma": "YT",
-   "czas": "2026-12-14T17:14:31Z",
-   "autor": "W.",
-   "tekst": "Podałeś ile otrzymano . Podaj ile zapłacono wraz z karami .Ile rozebrano zakładów pracy, ile sprzedano a ile zniszczono. Ile zadłużenie wzrosło i do czego to d…",
-   "film": "Co gdyby Polska wyszła z Unii? Sprawdziłem Twój p…",
-   "odp": true,
-   "link": "https://www.youtube.com/watch?v=21nD8m-3KHc&lc=Ugzwf9ncs5ucVg7jqgJ4AaABAg",
-   "stan": "odp"
   }
  ],
- "bledy": []
+ "bledy": [
+  "IG SZ: TimeoutError The read operation timed out"
+ ]
 }
