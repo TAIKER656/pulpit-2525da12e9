@@ -1,5 +1,5 @@
 {
- "aktualizacja": "2026-12-30 21:37",
+ "aktualizacja": "2026-12-30 22:10",
  "okno_dni": 14,
  "fb_zrodlo": "reczne 28.12 08:45 (Business Suite)",
  "kanaly": {
@@ -16,6 +16,9 @@
    "nazwa": "Strażnicy Zdrowia",
    "yt": {
     "subs": 42
+   },
+   "ig": {
+    "obserw": 578
    }
   },
   "LCB": {
@@ -36,11 +39,44 @@
  },
  "rolki": [
   {
+   "kanal": "PF",
+   "platforma": "IG",
+   "data": "2026-12-30",
+   "tytul": "23 000 zł. Tyle możesz stracić, jeśli spóźnisz się rok z wnioskiem o…",
+   "kom": 1,
+   "link": "https://www.instagram.com/reel/DhlCDK8jNc2/",
+   "wysw": 264,
+   "zapis": 0,
+   "udost": 0,
+   "sr_s": 9
+  },
+  {
+   "kanal": "PF",
+   "platforma": "YT",
+   "data": "2026-12-30",
+   "tytul": "Rok spóźnienia = 23 000 zł mniej. Emerytura z Norwegii #shorts",
+   "wysw": 48,
+   "kom": 1,
+   "link": "https://youtu.be/kfl8RSi1PAs"
+  },
+  {
+   "kanal": "SZ",
+   "platforma": "IG",
+   "data": "2026-12-29",
+   "tytul": "9 nieodebranych. „Odbierz, stary!” A w jego ciele właśnie gaśnie ster…",
+   "kom": 1,
+   "link": "https://www.instagram.com/reel/DhidThVnEJ2/",
+   "wysw": 2072,
+   "zapis": 2,
+   "udost": 25,
+   "sr_s": 14
+  },
+  {
    "kanal": "SZ",
    "platforma": "YT",
    "data": "2026-12-29",
    "tytul": "„Odbierz, stary!” To nie był Xanax. Co dzieje się w jego ciele? #shor…",
-   "wysw": 8,
+   "wysw": 25,
    "kom": 1,
    "link": "https://youtu.be/94zFKvd6dOg"
   },
@@ -51,9 +87,9 @@
    "tytul": "3 lata pracy w Norwegii mogą dać około 1 350 kr emerytury co miesiąc.…",
    "kom": 1,
    "link": "https://www.instagram.com/reel/Dhf5Wo9SvqM/",
-   "wysw": 2258,
+   "wysw": 2303,
    "zapis": 3,
-   "udost": 4,
+   "udost": 5,
    "sr_s": 25
   },
   {
@@ -61,9 +97,21 @@
    "platforma": "YT",
    "data": "2026-12-28",
    "tytul": "3 lata pracy w Norwegii = 1 350 kr emerytury miesięcznie? #shorts",
-   "wysw": 565,
+   "wysw": 622,
    "kom": 2,
    "link": "https://youtu.be/VepILNIjAO8"
+  },
+  {
+   "kanal": "SZ",
+   "platforma": "IG",
+   "data": "2026-12-26",
+   "tytul": "Bullying: Kuba ma 12 lat i śmieją się z jego butów. Rodziców nie stać…",
+   "kom": 1,
+   "link": "https://www.instagram.com/reel/Dhau7E2FZOL/",
+   "wysw": 1664,
+   "zapis": 3,
+   "udost": 23,
+   "sr_s": 8
   },
   {
    "kanal": "SZ",
@@ -119,6 +167,18 @@
   },
   {
    "kanal": "SZ",
+   "platforma": "IG",
+   "data": "2026-12-22",
+   "tytul": "Wiedziałeś, że kokaina z alkoholem tworzy w organizmie nową substancj…",
+   "kom": 14,
+   "link": "https://www.instagram.com/reel/DhQbsKDmJCm/",
+   "wysw": 28312,
+   "zapis": 75,
+   "udost": 1005,
+   "sr_s": 26
+  },
+  {
+   "kanal": "SZ",
    "platforma": "FB",
    "data": "2026-12-22",
    "tytul": "Kokaina z alkoholem",
@@ -133,9 +193,21 @@
    "platforma": "YT",
    "data": "2026-12-22",
    "tytul": "Kokaina, piwo i tabletka „na sen” od kumpla. Co się dzieje w ciele? #…",
-   "wysw": 121,
+   "wysw": 123,
    "kom": 0,
    "link": "https://youtu.be/xKuAnlOEmsg"
+  },
+  {
+   "kanal": "SZ",
+   "platforma": "IG",
+   "data": "2026-12-21",
+   "tytul": "Ognisko na plaży. „Nitro. Spróbuj, fajny lot.” Ktoś, kogo Kuba prawie…",
+   "kom": 1,
+   "link": "https://www.instagram.com/reel/DhN262SnEC0/",
+   "wysw": 3241,
+   "zapis": 9,
+   "udost": 51,
+   "sr_s": 15
   },
   {
    "kanal": "SZ",
@@ -209,6 +281,18 @@
    "zapis": 0,
    "udost": 0,
    "sr_s": 9
+  },
+  {
+   "kanal": "SZ",
+   "platforma": "IG",
+   "data": "2026-12-18",
+   "tytul": "„Weź to. Jak będziesz zmęczony, to ci pomoże.” Kumpel chce pomóc i da…",
+   "kom": 6,
+   "link": "https://www.instagram.com/reel/DhGIjIZD91e/",
+   "wysw": 5948,
+   "zapis": 27,
+   "udost": 195,
+   "sr_s": 19
   },
   {
    "kanal": "PF",
@@ -323,15 +407,6 @@
    "wysw": 192,
    "kom": 1,
    "link": "https://youtu.be/S1JZRmy88i8"
-  },
-  {
-   "kanal": "SZ",
-   "platforma": "YT",
-   "data": "2026-12-15",
-   "tytul": "„Weź, to krajówka” przed sprawdzianem. Co robi amfetamina #shorts",
-   "wysw": 479,
-   "kom": 3,
-   "link": "https://youtu.be/FzRfMDac-4k"
   },
   {
    "kanal": "PF",
@@ -518,65 +593,7 @@
    "odp": true,
    "link": "https://www.youtube.com/watch?v=21nD8m-3KHc&lc=UgxI29LWYdRIb3DGym94AaABAg",
    "stan": "odp"
-  },
-  {
-   "kanal": "LCB",
-   "platforma": "YT",
-   "czas": "2026-12-15T22:32:13Z",
-   "autor": "U.",
-   "tekst": "Ale byłoby dużo lepiej i spokojniej,i rudy by nas nie zadłużał, a tak to obce sklepy nie płacą podatku,to ile to miliardów przez te lata.?",
-   "film": "Co gdyby Polska wyszła z Unii? Sprawdziłem Twój p…",
-   "odp": true,
-   "link": "https://www.youtube.com/watch?v=21nD8m-3KHc&lc=UgyC6yEaRDZBEAYilEB4AaABAg",
-   "stan": "odp"
-  },
-  {
-   "kanal": "LCB",
-   "platforma": "YT",
-   "czas": "2026-12-15T11:48:09Z",
-   "autor": "L.",
-   "tekst": "Tylko w Polsce",
-   "film": "Co gdyby Polska wyszła z Unii? Sprawdziłem Twój p…",
-   "odp": true,
-   "link": "https://www.youtube.com/watch?v=21nD8m-3KHc&lc=Ugxrfq8AfnNesXPAiVV4AaABAg",
-   "stan": "odp"
-  },
-  {
-   "kanal": "LCB",
-   "platforma": "YT",
-   "czas": "2026-12-15T08:38:06Z",
-   "autor": "N.",
-   "tekst": "Sciema",
-   "film": "Co gdyby Polska wyszła z Unii? Sprawdziłem Twój p…",
-   "odp": true,
-   "link": "https://www.youtube.com/watch?v=21nD8m-3KHc&lc=UgzpQkSeaR-DCI9X1Xt4AaABAg",
-   "stan": "odp"
-  },
-  {
-   "kanal": "LCB",
-   "platforma": "YT",
-   "czas": "2026-12-15T07:49:55Z",
-   "autor": "W.",
-   "tekst": "Niemcy płacą Reparacje wojenne  i w dupie można mieć Unię.  Polacy wracają do kraju to kto będzie pracował w krajach Unii.  A Polska jest  Niepodległa, Suweren…",
-   "film": "Co gdyby Polska wyszła z Unii? Sprawdziłem Twój p…",
-   "odp": true,
-   "link": "https://www.youtube.com/watch?v=21nD8m-3KHc&lc=UgxP1jScggRgNr-7E0V4AaABAg",
-   "stan": "odp"
-  },
-  {
-   "kanal": "LCB",
-   "platforma": "YT",
-   "czas": "2026-12-15T01:34:04Z",
-   "autor": "K.",
-   "tekst": "",
-   "film": "Co gdyby Polska wyszła z Unii? Sprawdziłem Twój p…",
-   "odp": false,
-   "link": "https://www.youtube.com/watch?v=21nD8m-3KHc&lc=Ugx9Yhl2dfjTx-pQ5jN4AaABAg",
-   "stan": "hejt"
   }
  ],
- "bledy": [
-  "IG SZ: URLError <urlopen error [Errno 54] Connection reset by peer>",
-  "KOM YT SZ: TimeoutError [Errno 60] Operation timed out"
- ]
+ "bledy": []
 }
